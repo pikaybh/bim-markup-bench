@@ -9,6 +9,7 @@ No model/provider invocation. No external files, raw STEP or command lists.
 from __future__ import annotations
 from collections import Counter
 from hashlib import sha256
+import json
 import math
 import re
 from pathlib import Path
@@ -365,3 +366,229 @@ def compile_standalone_graph(raw:bytes,destination:Path):
     return {"entity_count":len(list(model)),"schema":model.schema_identifier,
             "native_schema_validation_passed":True,"reopened_graph_equal":True,
             "original_ifc_required":False,"official_tasks_scored":0}
+
+
+# v2: named XML entity elements and attributes, with a closed typed-value
+# syntax. This is a lossless alternative serialization of the v1 graph,
+# not gzip/base64, a source-dependent overlay, a BIM command language or
+# a changed trial budget.
+COMPACT_VERSION="2"
+
+
+def _compact_value(node):
+    tag=node.tag[len(Q):]
+    if tag in ("Null","Derived"):
+        _shape(node,tag,(),children=0)
+        need(tag=="Null","Derived value cannot occur inside an aggregate")
+        return None
+    if tag=="Ref":
+        _shape(node,tag,("id",),children=0)
+        return "#"+str(_id(node.get("id")))
+    if tag=="Typed":
+        _shape(node,tag,("type",),children=1)
+        return {node.get("type"):_compact_value(node[0])}
+    if tag=="Aggregate":
+        _shape(node,tag,())
+        return [_compact_value(c) for c in node]
+    need(tag in {"Text","Boolean","Integer","Real"},"Unknown compact value")
+    _shape(node,tag,(),children=0,text=True)
+    text=node.text or ""
+    if tag=="Text":
+        return "s:"+text
+    try:
+        value=json.loads(text)
+    except (ValueError,RecursionError) as exc:
+        raise StandaloneGraphError("Invalid expanded scalar") from exc
+    kind={"Boolean":bool,"Integer":int,"Real":float}[tag]
+    need(type(value) is kind,"Incorrect expanded scalar kind")
+    if kind is float:
+        need(math.isfinite(value),"Nonfinite expanded scalar")
+    return value
+
+
+def _compact_lexical(value):
+    # XML escaping is handled by lxml, including tabs/newlines in strings.
+    # Top-level strings use a literal s: or # prefix; nested strings use
+    # the same prefixes inside a bounded JSON aggregate/typed value.
+    if isinstance(value,str):
+        return value
+    return json.dumps(value,ensure_ascii=False,separators=(",",":"),allow_nan=False)
+
+
+def _unique_json_object(pairs):
+    obj={}
+    for key,value in pairs:
+        need(key not in obj,"Duplicate typed-value key")
+        obj[key]=value
+    return obj
+
+
+def _compact_int(text):
+    need(len(text)<=20,"Integer literal too long")
+    n=int(text)
+    need(abs(n)<=2**63-1,"Integer outside supported bounds")
+    return n
+
+
+def _compact_real(text):
+    need(len(text)<=64,"Real literal too long")
+    n=float(text)
+    need(math.isfinite(n),"Nonfinite real")
+    return n
+
+
+def _reject_constant(text):
+    raise StandaloneGraphError("Nonfinite JSON number")
+
+
+def _read_compact_value(text):
+    if text.startswith(("s:","#")):
+        return text
+    # The only structured syntax is JSON scalar/array or one IFC typed
+    # value object. No evaluation, embedded code, or external lookup.
+    try:
+        return json.loads(text,object_pairs_hook=_unique_json_object,
+                          parse_int=_compact_int,parse_float=_compact_real,
+                          parse_constant=_reject_constant)
+    except (ValueError,RecursionError) as exc:
+        raise StandaloneGraphError("Invalid compact attribute value") from exc
+
+
+def _expand_value(parent,value,quota,depth=0):
+    quota[0]+=1
+    need(quota[0]<=MAX_NODES and depth<=MAX_DEPTH-4,
+         "Expanded graph exceeds node/depth quota")
+    if value is None:
+        _node(parent,"Null")
+    elif type(value) is str:
+        if value.startswith("#"):
+            _node(parent,"Ref",id=str(_id(value[1:])))
+        else:
+            need(value.startswith("s:") and len(value[2:])<=MAX_TEXT,
+                 "Text requires s: prefix")
+            _node(parent,"Text").text=value[2:]
+    elif type(value) is bool:
+        _node(parent,"Boolean").text="true" if value else "false"
+    elif type(value) is int:
+        need(abs(value)<=2**63-1,"Integer outside supported bounds")
+        _node(parent,"Integer").text=str(value)
+    elif type(value) is float:
+        need(math.isfinite(value),"Nonfinite real")
+        _node(parent,"Real").text=repr(value)
+    elif type(value) is list:
+        n=_node(parent,"Aggregate")
+        for item in value:
+            _expand_value(n,item,quota,depth+1)
+    elif type(value) is dict:
+        need(len(value)==1,"Typed value requires exactly one IFC type")
+        name,inner=next(iter(value.items()))
+        need(re.fullmatch(r"Ifc[A-Za-z0-9]{1,100}",name) is not None,
+             "Invalid inline IFC type name")
+        n=_node(parent,"Typed",type=name)
+        _expand_value(n,inner,quota,depth+1)
+    else:
+        raise StandaloneGraphError("Unsupported compact value")
+
+
+def expand_compact_graph_xml(raw:bytes)->bytes:
+    """Expand explicit v2 state to v1 using only the installed IFC schema.
+
+    Missing optional attributes mean Null; derived attributes cannot be
+    supplied. No original model, source-specific dictionary or data lookup.
+    Semantic/native validation remains the existing compiler's responsibility.
+    """
+    root=_parse(raw)
+    _shape(root,"IfcGraph",("version","schema"))
+    schema_name=root.get("schema")
+    need(root.get("version")==COMPACT_VERSION and schema_name in SCHEMAS,
+         "Unsupported compact graph version/schema")
+    need(0<len(root)<=MAX_ENTITIES,"Entity count exceeds prototype budget")
+    schema=ifcopenshell.ifcopenshell_wrapper.schema_by_name(schema_name)
+    expanded=etree.Element(Q+"IfcGraph",nsmap={None:NS},
+                           attrib={"version":"1","schema":schema_name})
+    quota=[1]
+    seen=set()
+    for node in root:
+        need(len(node)==0 and not (node.text or "").strip(),
+             "Compact entity must be a declarative leaf")
+        cls=node.tag[len(Q):]
+        try:
+            decl=schema.declaration_by_name(cls).as_entity()
+        except Exception as exc:
+            raise StandaloneGraphError("Unknown compact IFC class") from exc
+        need(decl is not None and decl.name()==cls and not decl.is_abstract(),
+             "Invalid concrete compact IFC class")
+        idx=_id(node.get("id"))
+        need(idx not in seen,"Duplicate entity ID")
+        seen.add(idx)
+        attrs=decl.all_attributes()
+        derived=decl.derived()
+        allowed={a.name() for a,d in zip(attrs,derived) if not d}
+        need("id" not in allowed and set(node.attrib)-{"id"}<=allowed,
+             "Unknown or derived compact attribute")
+        entity=_node(expanded,"Entity",id=str(idx),type=cls)
+        quota[0]+=1
+        for a,d in zip(attrs,derived):
+            name=a.name()
+            field=_node(entity,"Attribute",name=name)
+            quota[0]+=1
+            need(quota[0]<=MAX_NODES,"Expanded graph exceeds node quota")
+            if d:
+                _node(field,"Derived")
+                quota[0]+=1
+            elif name not in node.attrib:
+                need(a.optional(),"Missing required compact attribute")
+                _expand_value(field,None,quota)
+            else:
+                value=_read_compact_value(node.get(name))
+                need(value is not None,"Use absence for optional Null")
+                _expand_value(field,value,quota)
+    need(quota[0]<=MAX_NODES,"Expanded graph exceeds node quota")
+    result=etree.tostring(expanded,encoding="utf-8",xml_declaration=True)
+    # Reuse existing strict size/depth/grammar-bound parser before native
+    # reconstruction. The v2 format does not enlarge the v1 budget.
+    _parse(result)
+    return result
+
+
+def compact_graph_xml(expanded:bytes)->bytes:
+    """Encode canonical v1 export and verify exact byte-for-byte inverse."""
+    root=_parse(expanded)
+    _shape(root,"IfcGraph",("version","schema"))
+    need(root.get("version")=="1" and root.get("schema") in SCHEMAS,
+         "Expected canonical v1 source graph")
+    compact=etree.Element(Q+"IfcGraph",nsmap={None:NS},
+                          attrib={"version":COMPACT_VERSION,"schema":root.get("schema")})
+    for entity in root:
+        _shape(entity,"Entity",("id","type"))
+        node=_node(compact,entity.get("type"),id=entity.get("id"))
+        for attr in entity:
+            _shape(attr,"Attribute",("name",),children=1)
+            value=attr[0]
+            if value.tag in (Q+"Null",Q+"Derived"):
+                continue
+            name=attr.get("name")
+            need(name not in node.attrib,"Duplicate compact attribute")
+            node.set(name,_compact_lexical(_compact_value(value)))
+    result=etree.tostring(compact,encoding="utf-8",xml_declaration=True)
+    need(expand_compact_graph_xml(result)==expanded,
+         "Compact encoding must reproduce exact canonical v1 state")
+    return result
+
+
+def export_compact_source(source:Path)->bytes:
+    return compact_graph_xml(export_source(source))
+
+
+def compile_compact_graph(raw:bytes,destination:Path):
+    """Strict source-independent compilation using the existing native gate."""
+    return compile_standalone_graph(expand_compact_graph_xml(raw),destination)
+
+
+def compile_compact_graph_source_delta(
+    raw:bytes,destination:Path,*,trusted_source:Path,source_sha256:str,
+):
+    """Host-only calibration; inherited source findings policy is unchanged."""
+    return compile_standalone_graph_source_delta(
+        expand_compact_graph_xml(raw),destination,
+        trusted_source=trusted_source,source_sha256=source_sha256)
