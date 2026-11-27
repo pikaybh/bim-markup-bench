@@ -7,6 +7,8 @@ language or a claim of complete support for all IFC schemas/constructs.
 No model/provider invocation. No external files, raw STEP or command lists.
 """
 from __future__ import annotations
+from collections import Counter
+from hashlib import sha256
 import math
 import re
 from pathlib import Path
@@ -178,8 +180,8 @@ def _decode(n,model,entities,schema):
     need(math.isfinite(value),"Nonfinite real")
     return value
 
-def import_graph(raw:bytes):
-    """Two-pass typed IFC reconstruction, requiring no original source."""
+def _reconstruct_graph(raw:bytes,validate_native):
+    """Private reconstruction; all public entry points enforce a native gate."""
     root=_parse(raw)
     _shape(root,"IfcGraph",("version","schema"))
     name=root.get("schema")
@@ -217,9 +219,7 @@ def import_graph(raw:bytes):
                     e[i]=value
         guids=[e.GlobalId for e in model.by_type("IfcRoot")]
         need(len(guids)==len(set(guids)),"Duplicate IFC GlobalId")
-        logger=ifcopenshell.validate.json_logger()
-        ifcopenshell.validate.validate(model,logger,express_rules=False)
-        need(not logger.statements,"Native IFC schema validation rejected graph")
+        validate_native(model)
     except StandaloneGraphError:
         raise
     except Exception as exc:
@@ -239,6 +239,118 @@ def import_graph(raw:bytes):
         return records
     need(state(root)==state(_parse(normalized)),"Native state differs from requested XML")
     return model
+
+def _strict_native(model):
+    logger=ifcopenshell.validate.json_logger()
+    ifcopenshell.validate.validate(model,logger,express_rules=False)
+    need(not logger.statements,"Native IFC schema validation rejected graph")
+
+
+def import_graph(raw:bytes):
+    """Strict public importer; no source-defect allowance."""
+    return _reconstruct_graph(raw,_strict_native)
+
+
+def _inherited_owner_history_findings(model):
+    """Conservative versioned exception for the observed source defect ONLY.
+
+    Bind exact native validator message, affected record, referenced record and
+    incoming references. Unknown/unattributable findings always fail closed.
+    Do not count merely the number of errors or permit arbitrary old errors.
+    The findings are host-private; no IFC record is exposed in the report.
+    """
+    logger=ifcopenshell.validate.json_logger()
+    ifcopenshell.validate.validate(model,logger,express_rules=False)
+    findings=Counter()
+    for item in logger.statements:
+        owner=item.get("instance")
+        need(item.get("level")=="error" and item.get("type")=="schema"
+             and item.get("attribute")=="LastModifyingApplication"
+             and isinstance(owner,ifcopenshell.entity_instance)
+             and owner.id()>0 and owner.is_a()=="IfcOwnerHistory",
+             "Unapproved native schema finding")
+        target=owner.LastModifyingApplication
+        need(isinstance(target,ifcopenshell.entity_instance)
+             and target.id()>0 and not target.is_a("IfcApplication"),
+             "Unapproved owner-history finding")
+        message=item.get("message")
+        need(isinstance(message,str) and bool(message),
+             "Unattributable native schema finding")
+        # Bind inbound usage of the defective record as well: an existing
+        # bad owner history may not be silently assigned to a new object.
+        def contains(v):
+            if isinstance(v,ifcopenshell.entity_instance):
+                return v.id()==owner.id()
+            return isinstance(v,tuple) and any(contains(x) for x in v)
+        usage=tuple(sorted((e.id(),e.is_a(),e.attribute_name(i))
+                           for e in model.get_inverse(owner)
+                           for i,v in enumerate(e) if contains(v)))
+        key=(owner.id(),target.id(),target.is_a(),
+             sha256(message.encode("utf8")).hexdigest(),
+             sha256(str(owner).encode("utf8")).hexdigest(),
+             sha256(str(target).encode("utf8")).hexdigest(),usage)
+        findings[key]+=1
+    return findings
+
+
+def compile_standalone_graph_source_delta(
+    raw:bytes,destination:Path,*,trusted_source:Path,source_sha256:str,
+):
+    """Offline calibration variant, not the strict standalone public path.
+
+    Source is used ONLY to independently audit inherited schema defects; it
+    does not supply any geometry, attributes or entities to reconstruction.
+    A source must be a host-selected SHA-pinned file, never a model argument.
+    No general schema-error waiver, original task evaluator, or trial launch.
+    """
+    from src.runtime.ifc_snapshot import snapshot_source
+    trusted_source=Path(trusted_source)
+    destination=Path(destination)
+    need(re.fullmatch(r"[0-9a-f]{64}",source_sha256) is not None,
+         "Source SHA256 required")
+    need(trusted_source.resolve()!=destination.resolve(),
+         "Source/result alias forbidden")
+    source=snapshot_source(trusted_source)
+    need(source.source_sha256==source_sha256,"Original source SHA mismatch")
+    original=ifcopenshell.open(str(trusted_source))
+    need(original.schema_identifier in SCHEMAS,"Unsupported source schema")
+    initial=_inherited_owner_history_findings(original)
+    need(snapshot_source(trusted_source).source_sha256==source_sha256,
+         "Source changed during defect admission")
+    def audit(model):
+        need(model.schema_identifier==original.schema_identifier,
+             "Source/result schema mismatch")
+        final=_inherited_owner_history_findings(model)
+        need(not(final-initial),"New or altered native schema finding")
+        return final
+    model=_reconstruct_graph(raw,audit)
+    final=audit(model)
+    expected=export_model(model)
+    def writer(path):
+        model.write(str(path))
+    def validator(path):
+        reopened=ifcopenshell.open(str(path))
+        need(export_model(reopened)==expected,"Reopened IFC lost entity state")
+        need(audit(reopened)==final,"Schema findings changed on native reopen")
+        need(snapshot_source(trusted_source).source_sha256==source_sha256,
+             "Original source changed before commit")
+    stage_and_commit(destination,writer,validator)
+    return {
+        "status":"PASS_NO_NEW_OR_ALTERED_SCHEMA_FINDINGS",
+        "policy":"offline-owner-history-reference-delta-v1",
+        "validator_version":ifcopenshell.version,
+        "source_schema_findings":sum(initial.values()),
+        "candidate_schema_findings":sum(final.values()),
+        "introduced_schema_findings":0,
+        "resolved_schema_findings":sum((initial-final).values()),
+        "native_schema_validation_passed":not final,
+        "reopened_graph_equal":True,
+        "source_required_for_audit_only":True,
+        "original_ifc_used_to_reconstruct":False,
+        "model_launch_allowed":False,
+        "official_tasks_scored":0,
+    }
+
 
 def compile_standalone_graph(raw:bytes,destination:Path):
     """Commit a new native IFC only after re-open and exact entity-state check."""
