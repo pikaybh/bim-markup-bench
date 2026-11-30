@@ -96,14 +96,14 @@ def _micro(amount):
     return int((amount*1000000).to_integral_value(rounding=ROUND_CEILING))
 
 
-def priced_receipt(bundle,arm,count,body,prior_hashes=()):
+def priced_receipt(bundle,arm,count,body,prior_hashes=(),*,source=None):
     """Account exact observed receipt, never dispatch, repair or grade it."""
     need(type(body) is bytes and 0<len(body)<=d.MAX_RESPONSE_BYTES,"Bounded receipt required")
     data=json.loads(body.decode("utf8","strict"),object_pairs_hook=_pairs,
                     parse_int=d.response_integer,parse_constant=_constant)
     need(type(data) is dict and data.get("object")=="response" and
          data.get("service_tier")=="default","Unsupported receipt tier")
-    replay=p.ReceiptReplay(bundle)
+    replay=p.ReceiptReplay(bundle,source=source)
     replay.next=p.ORDER.index(arm)
     replay.admit(arm,count)
     row=replay.receive(arm,data)
@@ -362,9 +362,12 @@ class LiveTransport:
     A wire guard verifies exact frozen body and one-use stage claim before the
     request is sent. No arbitrary request method is exported by the CLI.
     """
+    def _require_ledger(self,ledger):
+        need(type(ledger) is LiveLedger,"Approved live ledger required")
+
     def __init__(self,ledger):
         import openai,httpx
-        need(type(ledger) is LiveLedger,"Approved live ledger required")
+        self._require_ledger(ledger)
         ledger.recheck()
         need(openai.__version__==d.SDK_VERSION and httpx.__version__==d.HTTPX_VERSION,
              "SDK version not verified")

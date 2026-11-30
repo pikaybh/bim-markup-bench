@@ -61,13 +61,22 @@ class Ledger:
     Only the original owning process can finish its in-flight transition,
     via a random token held in memory; no token recovery or retry interface.
     """
+    # Defaults preserve the historical three-slot ledger policy and bytes.
+    order=p.ORDER
+    cap_micro=CAP_MICRO
+    reserve_micro=RESERVE_MICRO
+    manifest_sha=MANIFEST_SHA
+
+    def _frozen_requests(self,bundle):
+        return frozen_requests(bundle)
+
     def __init__(self,path,bundle):
         self.path=Path(path)
         need(self.path.is_absolute() and self.path.suffix==".sqlite3"
              and self.path.parent.is_dir() and not self.path.parent.is_symlink()
              and not self.path.is_symlink() and not self.path.is_dir(),"Unsafe ledger path")
         self.bundle=bundle
-        self.requests,m=frozen_requests(bundle)
+        self.requests,m=self._frozen_requests(bundle)
         self.policy=self._policy_body()
         self._claims={}
         with closing(self._connect()) as c:
@@ -93,10 +102,10 @@ class Ledger:
             if row is None:
                 need(c.execute("SELECT COUNT(*) FROM slots").fetchone()[0]==0,"Partial ledger")
                 c.execute("INSERT INTO policy VALUES(1,?)",(self.policy,))
-                for i,a in enumerate(p.ORDER):
+                for i,a in enumerate(self.order):
                     c.execute("INSERT INTO slots(ordinal,arm,request_sha,count_sha,state,held_micro) VALUES(?,?,?,?,?,?)",
                         (i,a,m["arms"][a]["request_sha256"],m["arms"][a]["count_request_sha256"],
-                         "RESERVED_UNSENT",RESERVE_MICRO))
+                         "RESERVED_UNSENT",self.reserve_micro))
             else:need(row[0]==self.policy,"Stale ledger policy")
             self._validate(c)
             c.commit()
@@ -118,7 +127,7 @@ class Ledger:
         row=c.execute("SELECT body FROM policy WHERE id=1").fetchone()
         need(row is not None and row[0]==self.policy,"Ledger policy mismatch")
         rows=c.execute("SELECT * FROM slots ORDER BY ordinal").fetchall()
-        need(tuple(r["arm"] for r in rows)==p.ORDER,"Slot roster mismatch")
+        need(tuple(r["arm"] for r in rows)==self.order,"Slot roster mismatch")
         for r in rows:
             req=self.requests[r["arm"]]
             need(r["request_sha"]==digest(render(req).encode()) and
@@ -130,7 +139,7 @@ class Ledger:
             if r["state"] in TERMINAL:
                 need(r["held_micro"]==0 and r["receipt"] is not None
                      and r["response_sha"] is not None,"Incomplete terminal receipt")
-            else:need(r["held_micro"]>=RESERVE_MICRO and r["accounted_micro"]==0,
+            else:need(r["held_micro"]>=self.reserve_micro and r["accounted_micro"]==0,
                       "Unsettled reserve missing")
         for artifact in c.execute("SELECT * FROM count_artifacts"):
             slot=next((r for r in rows if r["arm"]==artifact["arm"]),None)
@@ -192,13 +201,13 @@ class Ledger:
             counts=[dict(x) for x in c.execute(
                 "SELECT arm,body_sha,request_sha,length(body) AS body_bytes FROM count_artifacts ORDER BY arm")]
             return {"count_artifacts":counts,"response_artifacts":artifacts,"evaluation_artifacts":evaluations,
-                    "mode":MODE,"manifest_sha256":MANIFEST_SHA,
+                    "mode":MODE,"manifest_sha256":self.manifest_sha,
                     "rows":[{k:r[k] for k in ("arm","request_sha","count_sha","state","count",
                            "response_sha","held_micro","accounted_micro")} |
                             {"receipt":json.loads(r["receipt"]) if r["receipt"] else None}
                             for r in rows],
                     "held_hypothetical_micro_usd":held,"accounted_hypothetical_micro_usd":accounted,
-                    "cap_micro_usd":CAP_MICRO,
+                    "cap_micro_usd":self.cap_micro,
                     "blocked":any(r["state"] in PENDING+("UNKNOWN_COUNT","UNKNOWN_GENERATION") for r in rows),
                     "actual_provider_charge_usd":None,"real_provider_calls":0,
                     "approved_spend_usd":"0","model_launch_allowed":False,
@@ -215,7 +224,7 @@ class Ledger:
                  "Ordered slot unavailable; no replay after dispatch")
             need(not any(r["state"] in PENDING+("UNKNOWN_COUNT","UNKNOWN_GENERATION") for r in rows),
                  "Uncertain prior attempt")
-            need(sum(r["held_micro"]+r["accounted_micro"] for r in rows)<=CAP_MICRO,
+            need(sum(r["held_micro"]+r["accounted_micro"] for r in rows)<=self.cap_micro,
                  "Reservation exceeds cap")
             c.execute("UPDATE slots SET state=?,claim_sha=? WHERE arm=?",
                       (stage+"_IN_FLIGHT",digest(token.encode()),arm))

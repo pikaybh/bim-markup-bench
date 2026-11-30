@@ -108,8 +108,9 @@ class ReceiptReplay:
     or incomplete responses still consume reported usage and the attempt.
     No answer or grading data is returned to a model. Not durable live ledger.
     """
-    def __init__(self,bundle):
+    def __init__(self,bundle,*,source=None):
         self.b=bundle
+        self.source=own.OWN_SOURCE if source is None else source
         self.rows={a:{"status":"UNSENT","usage":None,"reserved_usd":str(
             estimated_cost(INPUT_CAP,OUTPUT_CAP))} for a in ORDER}
         self.halted=False
@@ -188,7 +189,7 @@ class ReceiptReplay:
             if arm=="I_NATIVE":
                 preflight_generated_python(final)
             else:
-                session=OfflineDeclarativeDocument(arm,own.OWN_SOURCE,source_sha=self.b.source_sha)
+                session=OfflineDeclarativeDocument(arm,self.source,source_sha=self.b.source_sha)
                 need(session.base==self.b.base(arm),"Base mismatch")
                 session.submit(raw)
             row["status"]="TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED"
