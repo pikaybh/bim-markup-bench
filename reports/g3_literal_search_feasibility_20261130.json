@@ -1,0 +1,471 @@
+{
+  "actual_model_calls": 0,
+  "actual_provider_tokens": null,
+  "cases": {
+    "DOR-DEL-DIR-A-001": {
+      "arms": {
+        "D_FULL": {
+          "edit_footprint_required_lines": 37,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 14029,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2435,
+                4439,
+                7155
+              ],
+              "input_total_if_two_searches": 14029,
+              "observed_required_lines": 14,
+              "output_search_responses": [
+                253,
+                94
+              ],
+              "search_output_total_if_two_searches": 347
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 13854,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2410,
+                4378,
+                7066
+              ],
+              "input_total_if_two_searches": 13854,
+              "observed_required_lines": 14,
+              "output_search_responses": [
+                243,
+                96
+              ],
+              "search_output_total_if_two_searches": 339
+            }
+          }
+        },
+        "D_MANAGED": {
+          "edit_footprint_required_lines": 2,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 14032,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2436,
+                4440,
+                7156
+              ],
+              "input_total_if_two_searches": 14032,
+              "observed_required_lines": 2,
+              "output_search_responses": [
+                253,
+                94
+              ],
+              "search_output_total_if_two_searches": 347
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 13857,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2411,
+                4379,
+                7067
+              ],
+              "input_total_if_two_searches": 13857,
+              "observed_required_lines": 2,
+              "output_search_responses": [
+                243,
+                96
+              ],
+              "search_output_total_if_two_searches": 339
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 14821,
+              "admitted_searches": 2,
+              "input_requests": [
+                2699,
+                4703,
+                7419
+              ],
+              "input_total_if_two_searches": 14821,
+              "output_search_responses": [
+                253,
+                94
+              ],
+              "search_output_total_if_two_searches": 347
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 14637,
+              "admitted_searches": 2,
+              "input_requests": [
+                2671,
+                4639,
+                7327
+              ],
+              "input_total_if_two_searches": 14637,
+              "output_search_responses": [
+                243,
+                96
+              ],
+              "search_output_total_if_two_searches": 339
+            }
+          }
+        }
+      },
+      "pages": [
+        [
+          {
+            "filename": "full.xml",
+            "has_more": false,
+            "matches": 6,
+            "returned": 6
+          },
+          {
+            "filename": "managed.xml",
+            "has_more": false,
+            "matches": 3,
+            "returned": 3
+          },
+          {
+            "filename": "input.ifc",
+            "has_more": false,
+            "matches": 6,
+            "returned": 6
+          }
+        ],
+        [
+          {
+            "filename": "full.xml",
+            "has_more": true,
+            "matches": 33,
+            "returned": 32
+          }
+        ]
+      ],
+      "public_guid_count": 4,
+      "second_hop_available_terms": 17,
+      "second_hop_terms_capped": false,
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    "WAL-CRE-SPA-A-003": {
+      "arms": {
+        "D_FULL": {
+          "edit_footprint_required_lines": 5,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 15074,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2454,
+                4677,
+                7943
+              ],
+              "input_total_if_two_searches": 15074,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                208,
+                92
+              ],
+              "search_output_total_if_two_searches": 300
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 14883,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2428,
+                4599,
+                7856
+              ],
+              "input_total_if_two_searches": 14883,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                198,
+                94
+              ],
+              "search_output_total_if_two_searches": 292
+            }
+          }
+        },
+        "D_MANAGED": {
+          "edit_footprint_required_lines": 4,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 15089,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2459,
+                4682,
+                7948
+              ],
+              "input_total_if_two_searches": 15089,
+              "observed_required_lines": 0,
+              "output_search_responses": [
+                208,
+                92
+              ],
+              "search_output_total_if_two_searches": 300
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 14898,
+              "admitted_searches": 2,
+              "all_required_lines_observed": false,
+              "input_requests": [
+                2433,
+                4604,
+                7861
+              ],
+              "input_total_if_two_searches": 14898,
+              "observed_required_lines": 0,
+              "output_search_responses": [
+                198,
+                94
+              ],
+              "search_output_total_if_two_searches": 292
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 15863,
+              "admitted_searches": 2,
+              "input_requests": [
+                2717,
+                4940,
+                8206
+              ],
+              "input_total_if_two_searches": 15863,
+              "output_search_responses": [
+                208,
+                92
+              ],
+              "search_output_total_if_two_searches": 300
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 15663,
+              "admitted_searches": 2,
+              "input_requests": [
+                2688,
+                4859,
+                8116
+              ],
+              "input_total_if_two_searches": 15663,
+              "output_search_responses": [
+                198,
+                94
+              ],
+              "search_output_total_if_two_searches": 292
+            }
+          }
+        }
+      },
+      "pages": [
+        [
+          {
+            "filename": "full.xml",
+            "has_more": false,
+            "matches": 7,
+            "returned": 7
+          },
+          {
+            "filename": "managed.xml",
+            "has_more": false,
+            "matches": 3,
+            "returned": 3
+          },
+          {
+            "filename": "input.ifc",
+            "has_more": false,
+            "matches": 7,
+            "returned": 7
+          }
+        ],
+        [
+          {
+            "filename": "full.xml",
+            "has_more": true,
+            "matches": 47,
+            "returned": 32
+          }
+        ]
+      ],
+      "public_guid_count": 3,
+      "second_hop_available_terms": 18,
+      "second_hop_terms_capped": false,
+      "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de"
+    },
+    "WIN-UPD-DIR-A-002": {
+      "arms": {
+        "D_FULL": {
+          "edit_footprint_required_lines": 1,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 10176,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2387,
+                3333,
+                4456
+              ],
+              "input_total_if_two_searches": 10176,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                154,
+                54
+              ],
+              "search_output_total_if_two_searches": 208
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 10128,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2367,
+                3319,
+                4442
+              ],
+              "input_total_if_two_searches": 10128,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                153,
+                56
+              ],
+              "search_output_total_if_two_searches": 209
+            }
+          }
+        },
+        "D_MANAGED": {
+          "edit_footprint_required_lines": 1,
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 10173,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2386,
+                3332,
+                4455
+              ],
+              "input_total_if_two_searches": 10173,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                154,
+                54
+              ],
+              "search_output_total_if_two_searches": 208
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 10125,
+              "admitted_searches": 2,
+              "all_required_lines_observed": true,
+              "input_requests": [
+                2366,
+                3318,
+                4441
+              ],
+              "input_total_if_two_searches": 10125,
+              "observed_required_lines": 1,
+              "output_search_responses": [
+                153,
+                56
+              ],
+              "search_output_total_if_two_searches": 209
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "admitted_input_tokens": 10962,
+              "admitted_searches": 2,
+              "input_requests": [
+                2649,
+                3595,
+                4718
+              ],
+              "input_total_if_two_searches": 10962,
+              "output_search_responses": [
+                154,
+                54
+              ],
+              "search_output_total_if_two_searches": 208
+            },
+            "o200k_base": {
+              "admitted_input_tokens": 10902,
+              "admitted_searches": 2,
+              "input_requests": [
+                2625,
+                3577,
+                4700
+              ],
+              "input_total_if_two_searches": 10902,
+              "output_search_responses": [
+                153,
+                56
+              ],
+              "search_output_total_if_two_searches": 209
+            }
+          }
+        }
+      },
+      "pages": [
+        [
+          {
+            "filename": "full.xml",
+            "has_more": false,
+            "matches": 2,
+            "returned": 2
+          },
+          {
+            "filename": "managed.xml",
+            "has_more": false,
+            "matches": 2,
+            "returned": 2
+          },
+          {
+            "filename": "input.ifc",
+            "has_more": false,
+            "matches": 2,
+            "returned": 2
+          }
+        ],
+        [
+          {
+            "filename": "full.xml",
+            "has_more": false,
+            "matches": 14,
+            "returned": 14
+          }
+        ]
+      ],
+      "public_guid_count": 2,
+      "second_hop_available_terms": 7,
+      "second_hop_terms_capped": false,
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    }
+  },
+  "footprint_is_sufficiency_proof": false,
+  "ground_truth_opened": false,
+  "model_launch_allowed": false,
+  "official_tasks_scored": 0,
+  "protocol_registered": false,
+  "reference_input_cap": 20000,
+  "reference_output_cap": 6000,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "status": "OFFLINE_SEARCH_FEASIBILITY_NOT_MODEL_APPROVAL"
+}
