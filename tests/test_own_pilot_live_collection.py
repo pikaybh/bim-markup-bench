@@ -28,16 +28,20 @@ class LiveCollectionTests(unittest.TestCase):
     def setUp(self):
         self.temp=TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.env=patch.dict(os.environ,{"LOCALAPPDATA":self.temp.name,
-                        l.KEY_ENV:"mock-key-not-a-real-secret"})
+        self.env=patch.dict(os.environ,{"LOCALAPPDATA":self.temp.name,"OPENAI_MODEL":"","OPENAI_ORG_ID":"","OPENAI_PROJECT_ID":""})
         self.env.start();self.addCleanup(self.env.stop)
+        os.environ.pop("OPENAI_MODEL",None)
+        self.credential_path=Path(self.temp.name)/".env"
+        self.credential_path.write_text("OPENAI_MODEL="+p.MODEL+"\nOPENAI_API_KEY=mock-key-not-a-real-secret\nOPENAI_ORG_ID=org-mockfixture\nOPENAI_PROJECT_ID=proj_mockfixture\n",encoding="utf8")
+        cp=patch.object(l,"_credential_path",return_value=self.credential_path)
+        cp.start();self.addCleanup(cp.stop)
         self.root=l.local_root();self.root.mkdir()
         now=datetime.now(timezone.utc)
         fmt=lambda t:t.strftime("%Y-%m-%dT%H:%M:%SZ")
-        self.data={"protocol_id":"OWN-G3-PILOT-PROPOSED-V1","manifest_sha256":d.MANIFEST_SHA,
+        self.data={"protocol_id":p.PROTOCOL_ID,"manifest_sha256":d.MANIFEST_SHA,
                    "source_sha256":self.bundle.source_sha,"model":p.MODEL,
-                   "max_token_cost_usd":"0.15","input_usd_per_million":"0.75",
-                   "output_usd_per_million":"4.50",
+                   "max_token_cost_usd":str(p.PROPOSED_CAP),"input_usd_per_million":str(p.INPUT_RATE),
+                   "output_usd_per_million":str(p.OUTPUT_RATE),
                    "approved_scope":"OWN_SYNTHETIC_THREE_ARM_COLLECTION_ONLY",
                    "operator":"OFFLINE_TEST_FIXTURE_ONLY",
                    "approved_at_utc":fmt(now-timedelta(minutes=1)),
@@ -59,8 +63,8 @@ class LiveCollectionTests(unittest.TestCase):
             matches=[a for a in p.ORDER if body==(p.count_request(self.reqs[a]) if path==d.COUNT_PATH else self.reqs[a])]
             self.assertEqual(len(matches),1)
             a=matches[0]
-            self.assertEqual(req.headers["OpenAI-Organization"],self.data["organization"])
-            self.assertEqual(req.headers["OpenAI-Project"],self.data["project"])
+            self.assertEqual(req.headers.get("OpenAI-Organization"),self.data["organization"])
+            self.assertEqual(req.headers.get("OpenAI-Project"),self.data["project"])
             calls.append((a,path))
             if path==d.COUNT_PATH:
                 if mode=="bad_count":return httpx.Response(200,json={"object":"response.input_tokens","input_tokens":20001})
@@ -87,6 +91,23 @@ class LiveCollectionTests(unittest.TestCase):
             with self.assertRaises(TextSubmissionBlocked):l.LiveLedger(self.root,self.bundle,"0"*64)
             self.assertFalse((self.root/"collection.sqlite3").exists())
             create.assert_not_called()
+
+    def test_existing_dotenv_default_project_and_model_mismatch(self):
+        self.credential_path.write_text("OPENAI_MODEL="+p.MODEL+"\nOPENAI_API_KEY=mock-key-not-a-real-secret\n",encoding="utf8")
+        self.data.update(organization=None,project=None)
+        sha=self.approve()
+        self.assertTrue(l.preflight()["existing_dotenv_model_and_key_valid"])
+        ledger=l.LiveLedger(self.root,self.bundle,sha)
+        mock,calls=self.mock()
+        with mock:
+            tr=l.LiveTransport(ledger)
+            try:
+                self.assertEqual(l.collect_next(ledger,tr)["rows"][0]["state"],d.TERMINAL[0])
+                self.assertEqual(len(calls),2)
+            finally:tr.close()
+        self.credential_path.write_text("OPENAI_MODEL=gpt-5.4-mini-2026-03-17\nOPENAI_API_KEY=mock-key-not-a-real-secret\n",encoding="utf8")
+        self.assertFalse(l.preflight()["existing_dotenv_model_and_key_valid"])
+        with self.assertRaises(TextSubmissionBlocked):l.LiveTransport(ledger)
 
     def test_scope_timestamp_and_digest_rejected(self):
         for changes in ({"model":"alias"},{"max_token_cost_usd":"1.0"},
@@ -116,7 +137,7 @@ class LiveCollectionTests(unittest.TestCase):
             result=ledger.snapshot()
             self.assertEqual(len(result["count_artifacts"]),3)
             self.assertEqual(len(result["response_artifacts"]),3)
-            self.assertEqual(result["reported_standard_token_estimate_micro_usd"],32400)
+            self.assertEqual(result["reported_standard_token_estimate_micro_usd"],4200)
             self.assertFalse(result["provider_invoice_reconciled"])
             self.assertFalse(result["candidate_execution_authorized"])
             # mock-only evaluation entry point must reject actual collection ledger.
@@ -127,7 +148,7 @@ class LiveCollectionTests(unittest.TestCase):
         sha=self.approve();ledger=l.LiveLedger(self.root,self.bundle,sha)
         mock,calls=self.mock()
         with mock:
-            with patch.dict(os.environ,{l.KEY_ENV:""}):
+            with patch.object(l,"_credential_path",return_value=Path(self.temp.name)/"missing.env"):
                 with self.assertRaises(TextSubmissionBlocked):l.LiveTransport(ledger)
             tr=l.LiveTransport(ledger)
             try:
@@ -152,7 +173,7 @@ class LiveCollectionTests(unittest.TestCase):
                             r=l.collect_next(ledger,tr)
                             self.assertEqual(r["rows"][0]["state"],expected)
                             self.assertTrue(r["blocked"])
-                            self.assertGreaterEqual(r["reserved_estimated_micro_usd"],126000)
+                            self.assertGreaterEqual(r["reserved_estimated_micro_usd"],15000)
                             l.collect_next(ledger,tr)
                             self.assertEqual(len(calls),n)
                         finally:tr.close()

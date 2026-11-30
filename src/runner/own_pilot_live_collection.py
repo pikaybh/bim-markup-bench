@@ -19,10 +19,9 @@ from src.runner import own_pilot_protocol_candidate as p
 from src.runner import own_common_runner as own
 from src.runner.one_shot_text_transport import need,digest,_pairs,_constant
 
-LIVE_MODE="OWN_APPROVED_COLLECTION_V1"
+LIVE_MODE="OWN_APPROVED_LUNA_COLLECTION_V2"
 API="https://api.openai.com/v1"
-KEY_ENV="OWN_PILOT_OPENAI_API_KEY"
-DIRECTORY="bim-markup-bench-own-pilot-v1"
+DIRECTORY="bim-markup-bench-own-pilot-luna-v2"
 APPROVAL_FIELDS={"protocol_id","manifest_sha256","source_sha256","model","max_token_cost_usd",
                  "input_usd_per_million","output_usd_per_million","approved_scope",
                  "operator","approved_at_utc","expires_at_utc","organization","project",
@@ -51,6 +50,38 @@ def local_root():
     return path
 
 
+def _credential_path():
+    return own.ROOT/".env"
+
+
+def configured_credentials():
+    """The existing Git-ignored repository .env is authoritative.
+
+    Never print the values or load arbitrary endpoint/proxy configuration.
+    Optional organization/project headers may be absent, as in the original
+    working P0 configuration. Conflicting environment settings fail closed.
+    """
+    from dotenv import dotenv_values
+    path=_credential_path()
+    need(path.is_file() and _ordinary(path) and 0<path.stat().st_size<=65536,
+         "Existing repository .env missing or unsafe")
+    cfg=dotenv_values(path,interpolate=False)
+    model=cfg.get("OPENAI_MODEL")
+    key=cfg.get("OPENAI_API_KEY")
+    need(model==p.MODEL and type(key) is str and bool(key.strip()),
+         "Existing configured model or credential mismatch")
+    need(os.environ.get("OPENAI_MODEL",model)==model,
+         "Process model differs from repository configuration")
+    need(not cfg.get("OPENAI_BASE_URL") or cfg["OPENAI_BASE_URL"].rstrip("/")==API,
+         "Unexpected configured API endpoint")
+    org=cfg.get("OPENAI_ORG_ID") or cfg.get("OPENAI_ORGANIZATION") or None
+    project=cfg.get("OPENAI_PROJECT_ID") or cfg.get("OPENAI_PROJECT") or None
+    for name,wanted in (("OPENAI_ORG_ID",org),("OPENAI_PROJECT_ID",project)):
+        need(not os.environ.get(name) or os.environ[name]==wanted,
+             "Process organization/project differs from repository configuration")
+    return {"model":model,"api_key":key,"organization":org,"project":project}
+
+
 def _date(text):
     need(type(text) is str and re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ",text),
          "UTC timestamp required")
@@ -67,10 +98,10 @@ def approval(root,sha,bundle,*,now=None):
     obj=json.loads(raw.decode("utf8","strict"),object_pairs_hook=_pairs,
                    parse_int=d.response_integer,parse_constant=_constant)
     need(type(obj) is dict and set(obj)==APPROVAL_FIELDS,"Unexpected approval schema")
-    exact={"protocol_id":"OWN-G3-PILOT-PROPOSED-V1","manifest_sha256":d.MANIFEST_SHA,
+    exact={"protocol_id":p.PROTOCOL_ID,"manifest_sha256":d.MANIFEST_SHA,
            "source_sha256":bundle.source_sha,"model":p.MODEL,
-           "max_token_cost_usd":"0.15","input_usd_per_million":"0.75",
-           "output_usd_per_million":"4.50","approved_scope":"OWN_SYNTHETIC_THREE_ARM_COLLECTION_ONLY"}
+           "max_token_cost_usd":str(p.PROPOSED_CAP),"input_usd_per_million":str(p.INPUT_RATE),
+           "output_usd_per_million":str(p.OUTPUT_RATE),"approved_scope":"OWN_SYNTHETIC_THREE_ARM_COLLECTION_ONLY"}
     need(all(obj[k]==v for k,v in exact.items()),"Approval scope/model/price mismatch")
     need(all(obj[k] is True for k in ("authorize_own_source_transfer","authorize_collection",
                "count_endpoint_cost_reviewed","non_token_costs_reviewed")) and
@@ -78,8 +109,11 @@ def approval(root,sha,bundle,*,now=None):
     need(type(obj["operator"]) is str and 0<len(obj["operator"].strip())<=100,
          "Named operator required")
     for field,prefix in (("organization","org-"),("project","proj_")):
-        need(type(obj[field]) is str and re.fullmatch(re.escape(prefix)+r"[A-Za-z0-9_-]{4,120}",obj[field]),
-             "Explicit organization and project required")
+        need(obj[field] is None or (type(obj[field]) is str and re.fullmatch(re.escape(prefix)+r"[A-Za-z0-9_-]{4,120}",obj[field])),
+             "Configured organization/project or null required")
+    cfg=configured_credentials()
+    need(all(obj[k]==cfg[k] for k in ("organization","project")),
+         "Approval routing differs from existing credentials")
     start,end=_date(obj["approved_at_utc"]),_date(obj["expires_at_utc"])
     current=now or datetime.now(timezone.utc)
     need(start<=current<end and end-start<=timedelta(hours=24),
@@ -109,7 +143,7 @@ class LiveLedger(d.Ledger):
         d.frozen_requests(self.bundle)
         need(digest(own.OWN_SOURCE.read_bytes())==own.EXPECTED_OWN_SOURCE_SHA256,
              "OWN source drift")
-        need(os.environ.get(KEY_ENV,"").strip(),"Dedicated API credential missing")
+        configured_credentials()
 
     def claim(self,arm,stage):
         self.recheck()
@@ -157,7 +191,7 @@ class LiveLedger(d.Ledger):
         s=super().snapshot()
         s["mode"]=LIVE_MODE
         s["approval_sha256"]=self.approval_sha
-        s["approved_spend_usd"]="0.15"
+        s["approved_spend_usd"]=str(p.PROPOSED_CAP)
         s["reserved_estimated_micro_usd"]=s.pop("held_hypothetical_micro_usd")
         s["reported_standard_token_estimate_micro_usd"]=s.pop("accounted_hypothetical_micro_usd")
         s.pop("real_provider_calls")
@@ -186,9 +220,14 @@ class LiveTransport:
         self.expected=None
         self.http=self._make_http_client(trust_env=False,follow_redirects=False,timeout=90,
                                event_hooks={"request":[self._guard]})
-        self.client=openai.OpenAI(api_key=os.environ[KEY_ENV],
+        self._credentials=configured_credentials()
+        self.client=openai.OpenAI(api_key=self._credentials["api_key"],
             organization=ledger.approval["organization"],project=ledger.approval["project"],
             base_url=API,max_retries=0,timeout=90,http_client=self.http)
+        # SDK treats an explicitly empty ambient env string as a header value.
+        # Restore the resolved .env routing, including absent headers.
+        self.client.organization=self._credentials["organization"]
+        self.client.project=self._credentials["project"]
 
     @staticmethod
     def _make_http_client(**kwargs):
@@ -201,6 +240,7 @@ class LiveTransport:
         # Consume before send, including transport failure.
         self.expected=None
         self.ledger.recheck()
+        need(configured_credentials()==self._credentials,"Credential changed after client initialization")
         with self.ledger._tx() as (c,_):
             self.ledger._claimed(c,arm,stage)
         need(req.method=="POST" and req.url.scheme=="https" and req.url.host=="api.openai.com"
@@ -260,11 +300,16 @@ def preflight():
     d.frozen_requests(bundle)
     root=local_root()
     import openai,httpx
+    try:
+        configured_credentials()
+        configured=True
+    except (ValueError,OSError,RuntimeError):
+        configured=False
     return {"mode":"LOCAL_PREFLIGHT_ONLY","proposal_manifest_verified":True,
-            "model_candidate":p.MODEL,"max_standard_generation_estimate_usd":"0.126",
-            "proposed_token_budget_usd":"0.15",
+            "model_candidate":p.MODEL,"max_standard_generation_estimate_usd":str(p.estimated_cost(d.INPUT_CAP,d.OUTPUT_CAP)*len(p.ORDER)),
+            "proposed_token_budget_usd":str(p.PROPOSED_CAP),
             "approval_file_present":(root/"approval.json").is_file(),
-            "dedicated_api_key_present":bool(os.environ.get(KEY_ENV,"").strip()),
+            "existing_dotenv_model_and_key_valid":configured,
             "sdk_verified":openai.__version__==d.SDK_VERSION and httpx.__version__==d.HTTPX_VERSION,
             "private_run_exists":(root/"collection.sqlite3").exists(),
             "provider_calls":0,"candidate_execution_authorized":False,
@@ -284,7 +329,7 @@ def main():
     b=own.prepare()
     # No real client or new DB until consent and credential checked.
     approval(root,args.approval_sha256,b)
-    need(bool(os.environ.get(KEY_ENV,"").strip()),"Dedicated API credential missing")
+    configured_credentials()
     ledger=LiveLedger(root,b,args.approval_sha256)
     transport=LiveTransport(ledger)
     try:

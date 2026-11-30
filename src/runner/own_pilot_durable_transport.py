@@ -17,9 +17,9 @@ from src.runner import own_common_runner as own
 from src.runner.one_shot_text_transport import need,digest,_pairs,_constant
 from src.runner.matched_source_access_candidate import render,INPUT_CAP,OUTPUT_CAP
 
-MANIFEST_SHA="5e892a3abd3161cbcd769db564324c86d8d073a16f94a21a3a621669b360fdd7"
-CAP_MICRO=150000
-RESERVE_MICRO=42000
+MANIFEST_SHA="d920f8e7e82dcb18db2b2d17422ac316387aecf01555a4f23836ea391c8cd53b"
+CAP_MICRO=int(p.PROPOSED_CAP*1000000)
+RESERVE_MICRO=int(p.estimated_cost(INPUT_CAP,OUTPUT_CAP)*1000000)
 SDK_VERSION="2.48.0"
 HTTPX_VERSION="0.28.1"
 TERMINAL=("TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
@@ -40,7 +40,7 @@ def response_integer(text):
 
 
 def frozen_requests(bundle):
-    path=own.ROOT/"configs/own_g3_pilot_proposed_v1.json"
+    path=own.ROOT/p.MANIFEST_PATH
     raw=path.read_bytes()
     need(digest(raw)==MANIFEST_SHA,"Frozen proposal drift")
     m=json.loads(raw)

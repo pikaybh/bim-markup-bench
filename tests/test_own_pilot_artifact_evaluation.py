@@ -52,7 +52,7 @@ class ArtifactEvaluationTests(unittest.TestCase):
                 self.assertEqual(e.export_graded(l,arm,dest),result["result_sha256"])
                 with self.assertRaises(FileExistsError):e.export_graded(l,arm,dest)
                 with self.assertRaises(TextSubmissionBlocked):e.evaluate_once(l,arm)
-            self.assertEqual(l.snapshot()["accounted_hypothetical_micro_usd"],32400)
+            self.assertEqual(l.snapshot()["accounted_hypothetical_micro_usd"],4200)
 
     def test_wrong_xml_noncontrol_python_and_no_export(self):
         with TemporaryDirectory() as t:

@@ -36,7 +36,7 @@ class PilotCandidateTests(unittest.TestCase):
             self.assertEqual(p.count_request(r)["input"],r["input"])
         self.assertTrue(all(json.loads(r["input"])["shared"]==
                             json.loads(requests[0]["input"])["shared"] for r in requests))
-        self.assertEqual(p.estimated_cost(20000,6000)*3,Decimal("0.126"))
+        self.assertEqual(p.estimated_cost(20000,6000)*3,Decimal("0.015"))
         self.assertNotIn(own.NATIVE_CONTROL.decode(),requests[1]["input"])
 
     def test_all_three_replay_valid_no_execution(self):
@@ -72,7 +72,7 @@ class PilotCandidateTests(unittest.TestCase):
                 report=s.report()
                 self.assertTrue(report["halted"])
                 self.assertEqual(report["rows"][a]["status"],"UNKNOWN_USAGE_HOLD_FULL_RESERVE")
-                self.assertGreaterEqual(Decimal(report["simulated_reserved_usd"]),Decimal(".126"))
+                self.assertGreaterEqual(Decimal(report["simulated_reserved_usd"]),Decimal(".015"))
                 with self.assertRaises(TextSubmissionBlocked):s.admit(p.ORDER[1],12000)
 
     def test_incomplete_or_invalid_response_still_counts_usage(self):

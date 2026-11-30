@@ -1,0 +1,90 @@
+{
+  "actual_provider_tokens": null,
+  "approved": false,
+  "approved_spend_usd": "0",
+  "arms": {
+    "D_FULL": {
+      "count_request_sha256": "c95c878b02a3d3b5bef4f0c1d1b2044906f4f7a0559f3ff69880592aeddaebda",
+      "local_reference_tokens": {
+        "cl100k_base": 11843,
+        "o200k_base": 11740
+      },
+      "local_render_sha256": "83210ee5e4872437deb531ea0d289cf402b691d6c94b7050978081c1a85caa08",
+      "provider_input_count": null,
+      "request_sha256": "e4b9a0baab89f014726f97b47763fa6d6aed6db2fb700705264fa3c83767060a"
+    },
+    "D_MANAGED": {
+      "count_request_sha256": "9eead9609c2833862a920e15b8aef70e1fe176e0816cabea6a6b8658e007df5d",
+      "local_reference_tokens": {
+        "cl100k_base": 11850,
+        "o200k_base": 11746
+      },
+      "local_render_sha256": "71e2b767281fb8d133289f138ee552b738b1a0d204e4d4c445a6677945b723c0",
+      "provider_input_count": null,
+      "request_sha256": "d7d6fe8d77fb17383ff2e8e392e303c548dc7a170d8158d1f1c5d0b6c57791a7"
+    },
+    "I_NATIVE": {
+      "count_request_sha256": "73672f0803877c5fd5ca7cd933c2705a3904d65365b12cc1290dc6cc8c30829e",
+      "local_reference_tokens": {
+        "cl100k_base": 11863,
+        "o200k_base": 11759
+      },
+      "local_render_sha256": "f1ca416a2dfb0f57bbfcb8d5d0ac4f861ec3a417a942204a455b06ea2effa38c",
+      "provider_input_count": null,
+      "request_sha256": "b91cd6ffbe653ff2d5ecec63aee0a8fce95dfa734702019078553f62f6196063"
+    }
+  },
+  "concurrency": 1,
+  "configured_model_candidate": "gpt-6-luna",
+  "feedback_rounds": 0,
+  "frozen_original_plan_changed": false,
+  "generation_attempts_per_arm": 1,
+  "generation_timeout_seconds": 90,
+  "input_cap": 20000,
+  "input_usd_per_million": "0.10",
+  "live_transport_implemented": true,
+  "local_evaluation_admission_seconds": 180,
+  "max_standard_token_cost_usd": "0.015",
+  "model_access_verified_at_manifest_build": false,
+  "model_generated_python_authorized": false,
+  "model_launch_allowed": false,
+  "official_tasks_scored": 0,
+  "order": [
+    "D_MANAGED",
+    "I_NATIVE",
+    "D_FULL"
+  ],
+  "output_cap_including_reasoning": 6000,
+  "output_usd_per_million": "0.50",
+  "price_quote_date": "2026-11-30",
+  "price_reference": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "proposed_cap_usd": "0.02",
+  "protocol_id": "OWN-G3-PILOT-LUNA-PROPOSED-V2",
+  "provider_calls": 0,
+  "provider_token_count_calls": 0,
+  "python_worker_timeout_seconds": 15,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "required_before_collection": [
+    "OWNER_APPROVAL_MODEL_BUDGET_AND_OWN_SOURCE_TRANSFER",
+    "VERIFY_MODEL_ACCESS_AND_SDK",
+    "EXACT_PROVIDER_INPUT_COUNT"
+  ],
+  "required_before_evaluation": [
+    "MODEL_GENERATED_PYTHON_EXECUTION_GATE",
+    "MODEL_OUTPUT_COMPILATION_AND_GRADING"
+  ],
+  "retries": 0,
+  "runtime_environment_matched": false,
+  "scope": "ONE_OWN_SYNTHETIC_TASK_SMOKE_TEST",
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "source_tool_calls": 0,
+  "status": "PROPOSED_NOT_APPROVED_COLLECTION_IMPLEMENTED",
+  "submission_byte_cap": 32768,
+  "task_id": "OWN-G3-WALL-HEIGHT-001"
+}

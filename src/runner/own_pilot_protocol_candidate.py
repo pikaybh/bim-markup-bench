@@ -17,12 +17,14 @@ from src.runner.matched_source_access_candidate import INPUT_CAP,OUTPUT_CAP,rend
 from src.imperative_control.tool_policy import preflight_generated_python
 from src.direct_markup.document_edit_candidate import OfflineDeclarativeDocument
 
-MODEL="gpt-5.4-mini-2026-03-17"
-INPUT_RATE=Decimal("0.75")
-OUTPUT_RATE=Decimal("4.50")
-PROPOSED_CAP=Decimal("0.15")
+MODEL="gpt-6-luna"
+PROTOCOL_ID="OWN-G3-PILOT-LUNA-PROPOSED-V2"
+MANIFEST_PATH="configs/own_g3_pilot_luna_proposed_v2.json"
+INPUT_RATE=Decimal("0.10")
+OUTPUT_RATE=Decimal("0.50")
+PROPOSED_CAP=Decimal("0.02")
 QUOTE_DATE="2026-11-30"
-PRICE_URL="https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+PRICE_URL="https://developers.openai.com/api/docs/models/gpt-6-luna"
 SYSTEM=("Use only the supplied public OWN task and source text. Return exactly one "
         "literal JSON file-edit envelope, no Markdown fences or explanation. "
         "No external tools, feedback, or additional requests.")
@@ -71,11 +73,11 @@ def make_manifest(tokenizer_python):
     reserve=estimated_cost(INPUT_CAP,OUTPUT_CAP)*len(ORDER)
     need(reserve<=PROPOSED_CAP,"Proposed budget below reserve")
     return {
-        "protocol_id":"OWN-G3-PILOT-PROPOSED-V1",
-        "status":"PROPOSED_NOT_APPROVED_NO_LIVE_TRANSPORT",
+        "protocol_id":PROTOCOL_ID,
+        "status":"PROPOSED_NOT_APPROVED_COLLECTION_IMPLEMENTED",
         "scope":"ONE_OWN_SYNTHETIC_TASK_SMOKE_TEST",
         "task_id":own.TASK["task_id"],"source_sha256":b.source_sha,
-        "model_snapshot_candidate":MODEL,"model_access_verified":False,
+        "configured_model_candidate":MODEL,"model_access_verified_at_manifest_build":False,
         "price_quote_date":QUOTE_DATE,"price_reference":PRICE_URL,
         "input_usd_per_million":str(INPUT_RATE),"output_usd_per_million":str(OUTPUT_RATE),
         "proposed_cap_usd":str(PROPOSED_CAP),"max_standard_token_cost_usd":str(reserve),
@@ -89,12 +91,12 @@ def make_manifest(tokenizer_python):
         "python_worker_timeout_seconds":15,"runtime_environment_matched":False,
         "reference_tokenizer":{k:v for k,v in measured.items() if k!="counts"},
         "arms":arms,"model_generated_python_authorized":False,
-        "live_transport_implemented":False,"model_launch_allowed":False,
+        "live_transport_implemented":True,"model_launch_allowed":False,
         "official_tasks_scored":0,"frozen_original_plan_changed":False,
-        "required_before_live":["OWNER_APPROVAL_MODEL_BUDGET_AND_OWN_SOURCE_TRANSFER",
-          "VERIFY_MODEL_ACCESS_AND_SDK","EXACT_PROVIDER_INPUT_COUNT",
-          "DURABLE_LIVE_RESERVATION_AND_RECEIPT_RECONCILIATION",
-          "MODEL_GENERATED_PYTHON_EXECUTION_GATE","MODEL_OUTPUT_COMPILATION_AND_GRADING"],
+        "required_before_collection":["OWNER_APPROVAL_MODEL_BUDGET_AND_OWN_SOURCE_TRANSFER",
+          "VERIFY_MODEL_ACCESS_AND_SDK","EXACT_PROVIDER_INPUT_COUNT"],
+        "required_before_evaluation":["MODEL_GENERATED_PYTHON_EXECUTION_GATE",
+          "MODEL_OUTPUT_COMPILATION_AND_GRADING"],
     }
 
 

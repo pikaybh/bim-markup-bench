@@ -1,0 +1,20 @@
+{
+  "protocol_id": "OWN-G3-PILOT-LUNA-PROPOSED-V2",
+  "manifest_sha256": "d920f8e7e82dcb18db2b2d17422ac316387aecf01555a4f23836ea391c8cd53b",
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "model": "gpt-6-luna",
+  "max_token_cost_usd": "0.02",
+  "input_usd_per_million": "0.10",
+  "output_usd_per_million": "0.50",
+  "approved_scope": "OWN_SYNTHETIC_THREE_ARM_COLLECTION_ONLY",
+  "operator": "",
+  "approved_at_utc": "",
+  "expires_at_utc": "",
+  "organization": null,
+  "project": null,
+  "count_endpoint_cost_reviewed": false,
+  "non_token_costs_reviewed": false,
+  "authorize_own_source_transfer": false,
+  "authorize_collection": false,
+  "authorize_candidate_execution": false
+}

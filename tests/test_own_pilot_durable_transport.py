@@ -74,7 +74,7 @@ class DurableTransportTests(unittest.TestCase):
                 r=d.rehearse_next(d.Ledger(path,self.bundle),tr)
                 self.assertEqual(calls,[(a,path) for a in p.ORDER for path in (d.COUNT_PATH,d.GEN_PATH)])
                 self.assertEqual(r["held_hypothetical_micro_usd"],0)
-                self.assertEqual(r["accounted_hypothetical_micro_usd"],32400)
+                self.assertEqual(r["accounted_hypothetical_micro_usd"],4200)
                 self.assertEqual(r["real_provider_calls"],0)
                 self.assertFalse(r["model_launch_allowed"])
                 self.assertFalse(r["native_execution_authorized"])
@@ -100,7 +100,7 @@ class DurableTransportTests(unittest.TestCase):
                     r=d.rehearse_next(d.Ledger(path,self.bundle),tr)
                     self.assertEqual(r["rows"][0]["state"],expected)
                     self.assertTrue(r["blocked"])
-                    self.assertGreaterEqual(r["held_hypothetical_micro_usd"],126000)
+                    self.assertGreaterEqual(r["held_hypothetical_micro_usd"],15000)
                     r=d.rehearse_next(d.Ledger(path,self.bundle),tr)
                     self.assertEqual(len(calls),n)
                     if mode=="overrun":
@@ -157,7 +157,7 @@ class DurableTransportTests(unittest.TestCase):
                     result=d.rehearse_next(l,tr)
                     self.assertTrue(result["blocked"])
                     self.assertEqual(calls,[])
-                    self.assertEqual(result["held_hypothetical_micro_usd"],126000)
+                    self.assertEqual(result["held_hypothetical_micro_usd"],15000)
                 finally:tr.close()
 
     def test_concurrent_claim_only_one(self):
@@ -178,7 +178,7 @@ class DurableTransportTests(unittest.TestCase):
                 r=d.rehearse_next(d.Ledger(path,self.bundle),tr)
                 self.assertEqual(r["rows"][0]["state"],"RESPONSE_REJECTED_USAGE_ACCOUNTED")
                 self.assertFalse(r["blocked"])
-                self.assertEqual(r["rows"][0]["accounted_micro"],10800)
+                self.assertEqual(r["rows"][0]["accounted_micro"],1400)
             finally:tr.close()
         with TemporaryDirectory() as t:
             path=Path(t)/"run.sqlite3";tr,calls=self.fixture("duplicate")
