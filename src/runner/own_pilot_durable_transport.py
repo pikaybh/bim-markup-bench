@@ -68,8 +68,7 @@ class Ledger:
              and not self.path.is_symlink() and not self.path.is_dir(),"Unsafe ledger path")
         self.bundle=bundle
         self.requests,m=frozen_requests(bundle)
-        self.policy=render({"mode":MODE,"manifest_sha256":MANIFEST_SHA,
-                            "cap_micro":CAP_MICRO,"reserve_micro":RESERVE_MICRO})
+        self.policy=self._policy_body()
         self._claims={}
         with closing(self._connect()) as c:
             c.execute("BEGIN IMMEDIATE")
@@ -81,6 +80,9 @@ class Ledger:
                 response_sha TEXT UNIQUE, receipt TEXT, held_micro INTEGER NOT NULL,
                 accounted_micro INTEGER NOT NULL DEFAULT 0, claim_sha TEXT,
                 CHECK(held_micro>=0),CHECK(accounted_micro>=0))""")
+            c.execute("""CREATE TABLE IF NOT EXISTS count_artifacts (
+                arm TEXT PRIMARY KEY, body BLOB NOT NULL, body_sha TEXT NOT NULL,
+                request_sha TEXT NOT NULL, CHECK(length(body)>0))""")
             c.execute("""CREATE TABLE IF NOT EXISTS response_artifacts (
                 arm TEXT PRIMARY KEY, body BLOB NOT NULL, body_sha TEXT NOT NULL,
                 request_sha TEXT NOT NULL, CHECK(length(body)>0))""")
@@ -98,6 +100,10 @@ class Ledger:
             else:need(row[0]==self.policy,"Stale ledger policy")
             self._validate(c)
             c.commit()
+
+    def _policy_body(self):
+        return render({"mode":MODE,"manifest_sha256":MANIFEST_SHA,
+                       "cap_micro":CAP_MICRO,"reserve_micro":RESERVE_MICRO})
 
     def _connect(self):
         need(not self.path.is_symlink(),"Unsafe ledger path")
@@ -126,6 +132,12 @@ class Ledger:
                      and r["response_sha"] is not None,"Incomplete terminal receipt")
             else:need(r["held_micro"]>=RESERVE_MICRO and r["accounted_micro"]==0,
                       "Unsettled reserve missing")
+        for artifact in c.execute("SELECT * FROM count_artifacts"):
+            slot=next((r for r in rows if r["arm"]==artifact["arm"]),None)
+            need(slot is not None and slot["count_sha"]==artifact["request_sha"] and
+                 slot["state"] not in ("RESERVED_UNSENT","COUNT_IN_FLIGHT") and
+                 0<len(artifact["body"])<=MAX_RESPONSE_BYTES and
+                 digest(artifact["body"])==artifact["body_sha"],"Count artifact binding invalid")
         for artifact in c.execute("SELECT * FROM response_artifacts"):
             slot=next((r for r in rows if r["arm"]==artifact["arm"]),None)
             need(slot is not None and slot["request_sha"]==artifact["request_sha"] and
@@ -177,7 +189,9 @@ class Ledger:
                 "SELECT arm,body_sha,request_sha,length(body) AS body_bytes FROM response_artifacts ORDER BY arm")]
             evaluations=[dict(x) for x in c.execute(
                 "SELECT arm,response_body_sha,state,result_sha,length(result) AS result_bytes FROM evaluation_artifacts ORDER BY arm")]
-            return {"response_artifacts":artifacts,"evaluation_artifacts":evaluations,
+            counts=[dict(x) for x in c.execute(
+                "SELECT arm,body_sha,request_sha,length(body) AS body_bytes FROM count_artifacts ORDER BY arm")]
+            return {"count_artifacts":counts,"response_artifacts":artifacts,"evaluation_artifacts":evaluations,
                     "mode":MODE,"manifest_sha256":MANIFEST_SHA,
                     "rows":[{k:r[k] for k in ("arm","request_sha","count_sha","state","count",
                            "response_sha","held_micro","accounted_micro")} |
@@ -240,6 +254,12 @@ class Ledger:
             response={}
         if type(response) is not dict or response.get("object")!="response" or response.get("service_tier")!="default":
             response={}
+        # Separately billed cache writes have no verified price in this proposal.
+        if type(response) is dict and type(response.get("usage")) is dict:
+            details=response["usage"].get("input_tokens_details")
+            if type(details) is dict and "cache_write_tokens" in details:
+                value=details["cache_write_tokens"]
+                if type(value) is not int or value!=0:response={}
         # The accounting/validation engine is reused, but reconstructed from
         # persisted prior receipts, not a resettable in-memory dispatch state.
         with self._tx() as (c,rows):
@@ -304,7 +324,7 @@ class MockSDKTransport:
 
 def rehearse_next(ledger,transport):
     """One slot; a crash after durable claim cannot be retried on reopen."""
-    need(type(transport) is MockSDKTransport,"Live or arbitrary transport forbidden")
+    need(type(ledger) is Ledger and type(transport) is MockSDKTransport,"Live or arbitrary transport forbidden")
     snapshot=ledger.snapshot()
     if snapshot["blocked"]:return snapshot
     row=next((r for r in snapshot["rows"] if r["state"] not in TERMINAL),None)
