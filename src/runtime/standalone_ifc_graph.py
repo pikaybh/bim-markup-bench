@@ -22,7 +22,13 @@ from src.runtime.transaction import stage_and_commit
 
 NS="urn:bim-markup-bench:experimental:standalone-ifc-graph:v1"
 Q="{"+NS+"}"
-SCHEMAS={"IFC4","IFC4X3_ADD2"}
+SCHEMAS={"IFC4","IFC4X3","IFC4X3_ADD2"}
+LEGACY_NULL_FIELDS={("IfcCurveBoundedPlane","InnerBoundaries"),
+                    ("IfcRelSpaceBoundary","RelatedBuildingElement")}
+
+
+def _legacy_null_field(schema,cls,field):
+    return schema=="IFC4X3" and (cls,field) in LEGACY_NULL_FIELDS
 MAX_BYTES=2_000_000
 MAX_ENTITIES=10000
 MAX_NODES=100000
@@ -181,7 +187,7 @@ def _decode(n,model,entities,schema):
     need(math.isfinite(value),"Nonfinite real")
     return value
 
-def _reconstruct_graph(raw:bytes,validate_native):
+def _reconstruct_graph(raw:bytes,validate_native,*,audit_legacy_nulls=False):
     """Private reconstruction; all public entry points enforce a native gate."""
     root=_parse(raw)
     _shape(root,"IfcGraph",("version","schema"))
@@ -189,7 +195,10 @@ def _reconstruct_graph(raw:bytes,validate_native):
     need(root.get("version")=="1" and name in SCHEMAS,"Unsupported graph version/schema")
     need(0<len(root)<=MAX_ENTITIES,"Entity count exceeds limit")
     schema=ifcopenshell.ifcopenshell_wrapper.schema_by_name(name)
-    model=ifcopenshell.file(schema=name)
+    # The ordinary IFC4X3 constructor aliases ADD2. Preserve the exact
+    # older schema using the documented explicit version constructor.
+    model=(ifcopenshell.file(schema_version=(4,3,0,0)) if name=="IFC4X3"
+           else ifcopenshell.file(schema=name))
     need(model.schema_identifier==name,"IFC engine selected a different schema")
     entities={}
     declarations={}
@@ -215,7 +224,9 @@ def _reconstruct_graph(raw:bytes,validate_native):
                     _shape(a[0],"Derived",(),children=0)
                     continue
                 value=_decode(a[0],model,entities,schema)
-                need(value is not None or definition.optional(),"Required attribute absent")
+                need(value is not None or definition.optional() or
+                     (audit_legacy_nulls and _legacy_null_field(name,e.is_a(),definition.name())),
+                     "Required attribute absent")
                 if value is not None:
                     e[i]=value
         guids=[e.GlobalId for e in model.by_type("IfcRoot")]
@@ -252,8 +263,73 @@ def import_graph(raw:bytes):
     return _reconstruct_graph(raw,_strict_native)
 
 
-def _inherited_owner_history_findings(model):
-    """Conservative versioned exception for the observed source defect ONLY.
+def _legacy_boundary_key(model,item):
+    """Only two observed IFC4X3 required-null defects with exact context.
+
+    Bind the whole forward closure of the affected boundary, and the incoming
+    usage of the defective node, geometry wrapper and boundary. No broad
+    required-null waiver; edits inside these closures may be conservatively
+    refused even if legitimate. This is not a full model scope oracle.
+    """
+    entity=item.get("instance")
+    attribute=item.get("attribute")
+    need(model.schema_identifier=="IFC4X3" and
+         item.get("level")=="error" and item.get("type")=="schema" and
+         item.get("message")=="Attribute not optional" and
+         isinstance(entity,ifcopenshell.entity_instance) and entity.id()>0,
+         "Unapproved native schema finding")
+    anchors=[entity]
+    if attribute=="IfcCurveBoundedPlane.InnerBoundaries":
+        need(entity.is_a()=="IfcCurveBoundedPlane" and entity.InnerBoundaries is None,
+             "Unapproved boundary plane finding")
+        parents=list(model.get_inverse(entity))
+        need(len(parents)==1 and parents[0].is_a()=="IfcConnectionSurfaceGeometry"
+             and parents[0].SurfaceOnRelatingElement==entity,
+             "Ambiguous defective boundary geometry")
+        anchors.append(parents[0])
+        parents=list(model.get_inverse(parents[0]))
+        need(len(parents)==1 and parents[0].is_a()=="IfcRelSpaceBoundary"
+             and parents[0].ConnectionGeometry==anchors[-1],
+             "Ambiguous defective boundary owner")
+        boundary=parents[0]
+        need(boundary.PhysicalOrVirtualBoundary=="PHYSICAL" and
+             boundary.InternalOrExternalBoundary=="INTERNAL",
+             "Unapproved physical boundary context")
+        anchors.append(boundary)
+    elif attribute=="IfcRelSpaceBoundary.RelatedBuildingElement":
+        boundary=entity
+        need(boundary.is_a()=="IfcRelSpaceBoundary" and
+             boundary.RelatedBuildingElement is None and
+             boundary.PhysicalOrVirtualBoundary=="VIRTUAL" and
+             boundary.InternalOrExternalBoundary=="INTERNAL" and
+             boundary.ConnectionGeometry is not None,
+             "Unapproved virtual boundary finding")
+    else:
+        raise StandaloneGraphError("Unapproved native schema finding")
+    need(boundary.RelatingSpace is not None and boundary.RelatingSpace.is_a("IfcSpace"),
+         "Unapproved relating space")
+    def record(e):
+        # Do not use str(entity): the native writer rounds binary64 values.
+        n=etree.Element(Q+"Entity",id=str(e.id()),type=e.is_a())
+        for i,v in enumerate(e):
+            a=_node(n,"Attribute",name=e.attribute_name(i))
+            if e.attribute_type(i)=="DERIVED":
+                _node(a,"Derived")
+            else:
+                _value(a,v)
+        return e.id(),sha256(etree.tostring(n,method="c14n")).hexdigest()
+    closure=sorted(record(e) for e in model.traverse(boundary))
+    need(len(closure)<=MAX_ENTITIES,"Defect context too large")
+    def inbound(e):
+        return tuple(sorted(record(p) for p in model.get_inverse(e)))
+    return ("legacy-required-null",entity.id(),attribute,
+            sha256(repr(closure).encode("utf8")).hexdigest(),
+            tuple((e.id(),sha256(repr(inbound(e)).encode("utf8")).hexdigest())
+                  for e in anchors))
+
+
+def _inherited_schema_findings(model):
+    """Conservative exceptions for the explicitly supported source defects.
 
     Bind exact native validator message, affected record, referenced record and
     incoming references. Unknown/unattributable findings always fail closed.
@@ -264,6 +340,11 @@ def _inherited_owner_history_findings(model):
     ifcopenshell.validate.validate(model,logger,express_rules=False)
     findings=Counter()
     for item in logger.statements:
+        if model.schema_identifier=="IFC4X3" and item.get("attribute") in {
+                "IfcCurveBoundedPlane.InnerBoundaries",
+                "IfcRelSpaceBoundary.RelatedBuildingElement"}:
+            findings[_legacy_boundary_key(model,item)]+=1
+            continue
         owner=item.get("instance")
         need(item.get("level")=="error" and item.get("type")=="schema"
              and item.get("attribute")=="LastModifyingApplication"
@@ -294,6 +375,58 @@ def _inherited_owner_history_findings(model):
     return findings
 
 
+
+# Native STEP serializer uses ~15 significant digits in the installed
+# kernel. Preserve binary64 round-trip precision for the legacy schema.
+# Match ONLY real tokens in trusted kernel-generated entity records;
+# skip strings (including doubled quotes), binary, references and enums.
+_STEP_TOKEN=re.compile(r"'(?:[^']|'')*'|" r'"[0-9A-Fa-f]*"|' r"#[0-9]+|"
+                       r"\.[A-Z_][A-Z_0-9]*\.|"
+                       r"[-+]?(?:[0-9]+\.[0-9]*|\.[0-9]+)(?:[Ee][-+]?[0-9]+)?|"
+                       r"[-+]?[0-9]+[Ee][-+]?[0-9]+|[-+]?[0-9]+")
+_STEP_REAL=re.compile(r"[-+]?(?:[0-9]+\.[0-9]*|\.[0-9]+)(?:[Ee][-+]?[0-9]+)?|"
+                      r"[-+]?[0-9]+[Ee][-+]?[0-9]+")
+
+
+def _write_exact_native(model,path):
+    if model.schema_identifier!="IFC4X3":
+        model.write(str(path))
+        return
+    # No original STEP text or model-supplied STEP is used. Native engine
+    # owns the header, record syntax, string escaping, and nonreal values.
+    root=_parse(export_model(model))
+    values={_id(n.get("id")):[v.text for v in n.iter(Q+"Real")] for n in root}
+    seen=set()
+    lines=[]
+    for line in model.to_string().splitlines(keepends=True):
+        match=re.fullmatch(r"(#[0-9]+=\w+\()(.*)(\);)(\r?\n)?",line)
+        if not match:
+            need(not line.startswith("#"),"Unexpected native STEP record layout")
+            lines.append(line)
+            continue
+        prefix,body,suffix,end=match.groups()
+        idx=int(prefix[1:prefix.index("=")])
+        need(idx in values and idx not in seen,"Unexpected native STEP entity ID")
+        seen.add(idx)
+        reals=iter(values[idx])
+        def replace_real(m):
+            token=m.group()
+            if not _STEP_REAL.fullmatch(token):
+                return token
+            lexical=next(reals,None)
+            need(lexical is not None,"Native STEP real count mismatch")
+            # STEP exponent syntax still requires a decimal point.
+            mantissa,sep,exponent=lexical.upper().partition("E")
+            if "." not in mantissa:
+                mantissa+="."
+            return mantissa+sep+exponent
+        body=_STEP_TOKEN.sub(replace_real,body)
+        need(next(reals,None) is None,"Native STEP real count mismatch")
+        lines.append(prefix+body+suffix+(end or ""))
+    need(seen==set(values),"Native STEP entity inventory mismatch")
+    Path(path).write_bytes("".join(lines).encode("utf8"))
+
+
 def compile_standalone_graph_source_delta(
     raw:bytes,destination:Path,*,trusted_source:Path,source_sha256:str,
 ):
@@ -315,20 +448,20 @@ def compile_standalone_graph_source_delta(
     need(source.source_sha256==source_sha256,"Original source SHA mismatch")
     original=ifcopenshell.open(str(trusted_source))
     need(original.schema_identifier in SCHEMAS,"Unsupported source schema")
-    initial=_inherited_owner_history_findings(original)
+    initial=_inherited_schema_findings(original)
     need(snapshot_source(trusted_source).source_sha256==source_sha256,
          "Source changed during defect admission")
     def audit(model):
         need(model.schema_identifier==original.schema_identifier,
              "Source/result schema mismatch")
-        final=_inherited_owner_history_findings(model)
+        final=_inherited_schema_findings(model)
         need(not(final-initial),"New or altered native schema finding")
         return final
-    model=_reconstruct_graph(raw,audit)
+    model=_reconstruct_graph(raw,audit,audit_legacy_nulls=original.schema_identifier=="IFC4X3")
     final=audit(model)
     expected=export_model(model)
     def writer(path):
-        model.write(str(path))
+        _write_exact_native(model,path)
     def validator(path):
         reopened=ifcopenshell.open(str(path))
         need(export_model(reopened)==expected,"Reopened IFC lost entity state")
@@ -338,7 +471,9 @@ def compile_standalone_graph_source_delta(
     stage_and_commit(destination,writer,validator)
     return {
         "status":"PASS_NO_NEW_OR_ALTERED_SCHEMA_FINDINGS",
-        "policy":"offline-owner-history-reference-delta-v1",
+        "policy":("offline-legacy-boundary-reference-delta-v2" if
+                  original.schema_identifier=="IFC4X3" else
+                  "offline-owner-history-reference-delta-v1"),
         "validator_version":ifcopenshell.version,
         "source_schema_findings":sum(initial.values()),
         "candidate_schema_findings":sum(final.values()),
@@ -358,7 +493,7 @@ def compile_standalone_graph(raw:bytes,destination:Path):
     model=import_graph(raw)
     expected=export_model(model)
     def writer(path):
-        model.write(str(path))
+        _write_exact_native(model,path)
     def validator(path):
         reopened=ifcopenshell.open(str(path))
         need(export_model(reopened)==expected,"Reopened IFC lost entity state")
@@ -537,7 +672,10 @@ def expand_compact_graph_xml(raw:bytes)->bytes:
                 _node(field,"Derived")
                 quota[0]+=1
             elif name not in node.attrib:
-                need(a.optional(),"Missing required compact attribute")
+                # Represent the two legacy required-null fields explicitly
+                # as Null in v1; admission is exclusively the native gate.
+                need(a.optional() or _legacy_null_field(schema_name,cls,name),
+                     "Missing required compact attribute")
                 _expand_value(field,None,quota)
             else:
                 value=_read_compact_value(node.get(name))

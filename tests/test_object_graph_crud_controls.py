@@ -52,8 +52,8 @@ def by_guid(root,guid):
     return next(n for n in root.iter() if n.get("GlobalId")==text(guid))
 
 
-def authored_wall(raw,guid):
-    """Explicit v3 state for a new 4m x .2m x 3m straight wall.
+def authored_wall(raw,guid,*,length=4.,thickness=.2,height=3.,origin=(0.,4.,0.),storey_guid=None):
+    """Explicit v3 state for a straight wall along world X in metre units.
 
     No cloning an output IFC or native geometry call. All new representation
     and placement records are authored as XML; only existing context and
@@ -68,11 +68,12 @@ def authored_wall(raw,guid):
         return ref(etree.SubElement(resources,Q+cls,id=str(idx),**attrs))
     body=next(n for n in resources if n.tag==Q+"IfcGeometricRepresentationSubContext"
               and n.get("ContextIdentifier")=="s:Body")
-    storey=next(n for n in resources if n.tag==Q+"IfcBuildingStorey")
+    storey=next(n for n in resources if n.tag==Q+"IfcBuildingStorey"
+                and (storey_guid is None or n.get("GlobalId")==text(storey_guid)))
     containment=next(n for n in resources if n.tag==Q+"IfcRelContainedInSpatialStructure"
                      and n.get("RelatingStructure")==ref(storey))
     points=add("IfcCartesianPointList2D",CoordList=arr(
-        [0.,0.],[0.,.2],[4.,.2],[4.,0.],[0.,0.]))
+        [0.,0.],[0.,thickness],[length,thickness],[length,0.],[0.,0.]))
     curve=add("IfcIndexedPolyCurve",Points=points,SelfIntersect="false")
     profile=add("IfcArbitraryClosedProfileDef",ProfileType=text("AREA"),OuterCurve=curve)
     p0=add("IfcCartesianPoint",Coordinates=arr(0.,0.,0.))
@@ -92,7 +93,7 @@ def authored_wall(raw,guid):
     idx+=1
     wall=etree.SubElement(objects,Q+"Wall",id=str(idx),GlobalId=text(guid),
             Name=text("Created by declarative XML"),ObjectPlacement=placement,
-            Representation=representation,extrusionDepth="3.0",localOrigin=arr(0.,4.,0.))
+            Representation=representation,extrusionDepth=repr(height),localOrigin=arr(*origin))
     containment.set("RelatedElements",arr(*json.loads(containment.get("RelatedElements")),ref(wall)))
     return encode(root),storey.get("GlobalId")[2:]
 
@@ -270,7 +271,27 @@ class ObjectGraphCRUDControls(unittest.TestCase):
         print("PUBLIC_MAPPED_DOOR_DELETE_3_WAY_PASS",removed,resources,
               len(raw),len(authored),flush=True)
 
-    def test_original_wall_creation_blocked_without_source_repair(self):
+    def test_clean_exact_legacy_precision_and_escaped_text(self):
+        # Standalone without a source file, including numbers embedded in
+        # string literals that must never be interpreted as real tokens.
+        m=ifcopenshell.file(schema_version=(4,3,0,0))
+        m.create_entity("IfcCartesianPoint",Coordinates=(2.8000000000000003,
+                        6.123031769111886e-17,-3.1249999999999867))
+        label="quoted '3.14' #42 .AREA. 7E-9 \\ text"
+        m.create_entity("IfcPropertySingleValue",Name=label,
+                        NominalValue=m.create_entity("IfcReal",0.017453292519943278))
+        m.create_entity("IfcPropertySingleValue",Name="int",
+                        NominalValue=m.create_entity("IfcInteger",42))
+        v1=g.export_model(m)
+        raw=o.lift_object_graph(g.compact_graph_xml(v1))
+        out=self.folder/"clean-legacy.ifc"
+        report=o.compile_object_graph(raw,out)
+        self.assertTrue(report["native_schema_validation_passed"])
+        self.assertFalse(report["original_ifc_required"])
+        self.assertEqual(g.export_source(out),v1)
+        self.assertEqual(ifcopenshell.open(str(out)).schema_identifier,"IFC4X3")
+
+    def test_legacy_exact_source_reconstruction_and_strict_rejection(self):
         public,source,digest=public_wall.verified_public_input()
         f=ifcopenshell.open(str(source))
         self.assertEqual(f.schema_identifier,"IFC4X3")
@@ -279,10 +300,120 @@ class ObjectGraphCRUDControls(unittest.TestCase):
         self.assertEqual(Counter(x["attribute"] for x in logger.statements),{
             "IfcCurveBoundedPlane.InnerBoundaries":4,
             "IfcRelSpaceBoundary.RelatedBuildingElement":2})
-        with self.assertRaisesRegex(g.StandaloneGraphError,"Unsupported native schema"):
-            o.export_object_source(source)
+        raw=o.export_object_source(source)
+        out=self.folder/"restored.ifc"
+        with self.assertRaises(g.StandaloneGraphError):
+            o.compile_object_graph(raw,out)
+        self.assertFalse(out.exists())
+        report=o.compile_object_graph_source_delta(raw,out,trusted_source=source,source_sha256=digest)
+        self.assertEqual(report["source_schema_findings"],6)
+        self.assertEqual(report["candidate_schema_findings"],6)
+        self.assertFalse(report["native_schema_validation_passed"])
+        self.assertEqual(g.export_source(source),g.export_source(out))
+        self.assertEqual(snapshot_source(source).graph_fingerprint,snapshot_source(out).graph_fingerprint)
+        self.assertTrue(parity_report(source,out)["parity"])
+        self.assertEqual(ifcopenshell.open(str(out)).schema_identifier,"IFC4X3")
         self.assertEqual(snapshot_source(source).source_sha256,digest)
-        print("PUBLIC_WALL_FULL_BLOCKED_EXACT_SCHEMA_AND_6_INHERITED_FINDINGS",flush=True)
+        print("PUBLIC_WALL_EXACT_LEGACY_RECONSTRUCTION",len(raw),flush=True)
+
+    def test_legacy_boundary_defect_negative_controls(self):
+        public,source,digest=public_wall.verified_public_input()
+        v2=g.export_compact_source(source)
+        for mode in ("change_defect","change_geometry","sub_writer_precision_change","new_required_null","clone_defect","new_use"):
+            with self.subTest(mode=mode):
+                root=etree.fromstring(v2)
+                plane=root.find(Q+"IfcCurveBoundedPlane[@id='75']")
+                boundary=root.find(Q+"IfcRelSpaceBoundary[@id='100']")
+                if mode=="change_defect":
+                    boundary.set("Name","s:Altered")
+                elif mode in ("change_geometry","sub_writer_precision_change"):
+                    # Change a point in the defective plane's forward closure.
+                    point=root.find(Q+"IfcCartesianPoint[@id='68']")
+                    xyz=json.loads(point.get("Coordinates"))
+                    if mode=="change_geometry":xyz[0]+=0.001
+                    else:
+                        import math
+                        xyz[0]=math.nextafter(xyz[0],math.inf)
+                    point.set("Coordinates",arr(*xyz))
+                elif mode=="new_required_null":
+                    wall=root.find(Q+"IfcWall")
+                    del wall.attrib["GlobalId"]
+                elif mode=="clone_defect":
+                    from copy import deepcopy
+                    clone=deepcopy(boundary);clone.set("id","99999")
+                    clone.set("GlobalId","s:"+ifcopenshell.guid.new());root.append(clone)
+                else:
+                    from copy import deepcopy
+                    wrapper=root.find(Q+"IfcConnectionSurfaceGeometry[@id='76']")
+                    clone=deepcopy(wrapper);clone.set("id","99999");root.append(clone)
+                out=self.folder/(mode+".ifc")
+                with self.assertRaises(g.StandaloneGraphError):
+                    g.compile_compact_graph_source_delta(encode(root),out,
+                        trusted_source=source,source_sha256=digest)
+                self.assertFalse(out.exists())
+        self.assertEqual(snapshot_source(source).source_sha256,digest)
+
+    def test_original_wall_create_two_joins_three_representations(self):
+        public,source,digest=public_wall.verified_public_input()
+        spec=public_wall.parse_public_wall_spec(public["instruction"])
+        original,projection,geom=public_wall._actual_world_geometry(public,source,spec)
+        start=tuple(float(x) for x in geom["start"])
+        end=tuple(float(x) for x in geom["end"])
+        self.assertEqual(start[1:],end[1:])
+        guid=public_wall._created_guid(digest)
+        raw=o.export_object_source(source)
+        authored,_=authored_wall(raw,guid,length=end[0]-start[0],
+             thickness=float(spec.thickness_m),height=float(spec.height_m),
+             origin=start,storey_guid=geom["storey_guid"])
+        full=etree.fromstring(authored)
+        new=by_guid(full,guid)
+        idx=max(int(n.get("id")) for section in full for n in section)
+        for offset,(host,terminal) in enumerate(((spec.first_wall,"ATSTART"),
+                (spec.second_wall,"ATEND")),1):
+            etree.SubElement(full[1],Q+"IfcRelConnectsPathElements",
+                id=str(idx+offset),GlobalId=text(public_wall._join_guid(digest,host,guid)),
+                RelatingElement=ref(by_guid(full,host)),RelatedElement=ref(new),
+                RelatingPriorities="[]",RelatedPriorities="[]",
+                RelatingConnectionType="s:ATPATH",RelatedConnectionType=text(terminal))
+        a=self.folder/"full-wall.ifc"
+        report=o.compile_object_graph_source_delta(encode(full),a,
+                        trusted_source=source,source_sha256=digest)
+        self.assertEqual(report["source_schema_findings"],6)
+        self.assertEqual(report["candidate_schema_findings"],6)
+        self.assertEqual(report["introduced_schema_findings"],0)
+        managed=etree.fromstring(project_managed_state(source,source_sha=digest))
+        etree.SubElement(managed.find(MQ+"Elements"),MQ+"Wall",
+            id=public_wall.NEW_ID,level=geom["storey_local_id"],
+            x1=str(geom["start"][0]),y1=str(geom["start"][1]),z1=str(geom["start"][2]),
+            x2=str(geom["end"][0]),y2=str(geom["end"][1]),z2=str(geom["end"][2]),
+            height=str(spec.height_m),thickness=str(spec.thickness_m))
+        mapping=dict(projection.projected_global_ids)
+        for host in (spec.first_wall,spec.second_wall):
+            etree.SubElement(managed.find(MQ+"Relations"),MQ+"Connects",
+                {"from":mapping[host],"to":public_wall.NEW_ID})
+        b=self.folder/"managed-wall.ifc"
+        compile_managed_state(source,encode(managed),b,source_sha=digest)
+        base=self.folder/"native-base.ifc";c=self.folder/"native-wall.ifc"
+        manual_ifc_reference(source,base,"CREATE_WALL",new_guid=guid,
+            storey_guid=geom["storey_guid"],start=start,end=end,
+            height=float(spec.height_m),thickness=float(spec.thickness_m))
+        native=ifcopenshell.open(str(base))
+        for host,terminal in ((spec.first_wall,"ATSTART"),(spec.second_wall,"ATEND")):
+            native.createIfcRelConnectsPathElements(
+                GlobalId=public_wall._join_guid(digest,host,guid),
+                RelatingElement=native.by_guid(host),RelatedElement=native.by_guid(guid),
+                RelatingConnectionType="ATPATH",RelatedConnectionType=terminal,
+                RelatingPriorities=(),RelatedPriorities=())
+        native.write(str(c))
+        for candidate in (a,b,c):
+            parity=parity_report(candidate,c)
+            self.assertTrue(parity["parity"],parity)
+            result=score_source_relative(public["task_id"],source,candidate,public["instruction"])
+            self.assertTrue(result["source_relative_native_checks_pass"])
+            self.assertIsNone(result["official_bim_edit_score"])
+        self.assertEqual(snapshot_source(source).source_sha256,digest)
+        print("PUBLIC_WALL_CREATE_TWO_JOINS_3_WAY_PASS",len(raw),len(encode(full)),
+              len(encode(managed)),flush=True)
 
 
 if __name__=="__main__":
