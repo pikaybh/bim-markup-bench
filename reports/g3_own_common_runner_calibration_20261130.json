@@ -1,0 +1,151 @@
+{
+  "actual_provider_tokens": null,
+  "arms": {
+    "D_FULL": {
+      "arm": "D_FULL",
+      "attempts": 1,
+      "candidate_executed": true,
+      "common_evaluation": {
+        "all_other_native_typed_attributes_equal": true,
+        "entity_count": 138,
+        "expected_depth_m": 3.3,
+        "metric_origin": "surrogate",
+        "observed_depth_m": 3.3,
+        "official_score": null,
+        "schema_identifier": "IFC4X3_ADD2",
+        "status": "OWN_EXACT_WALL_HEIGHT_PASS"
+      },
+      "elapsed_seconds": 0.719,
+      "feedback_rounds": 0,
+      "final_document_bytes": 12296,
+      "final_document_sha256": "3f7100a11ebc72198ccf7a0a4b6dea57abd6c0f352a34086c765eaaea163ddfa",
+      "native_artifact_published": true,
+      "native_worker_isolation_verified": false,
+      "reference_counts": {
+        "cl100k_base": {
+          "input": 11807,
+          "output": 132
+        },
+        "o200k_base": {
+          "input": 11704,
+          "output": 133
+        }
+      },
+      "request_sha256": "3e1a9de97de202ba525b6a6ab3d9f4e3142b508a171ce231c502eb52c8ad5b9c",
+      "result_sha256": "4aeb110095f30a9d80fcc8a6aa07c5cbc9337a885e3db2f22f06dea12b4ab677",
+      "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+      "status": "PASS",
+      "submission_bytes": 331,
+      "submission_sha256": "2c4a3cfbb0e6eda158fa25c1fef1d2d995fdbcacb5aba9930528c11a754622e6",
+      "text_submission_accepted": true
+    },
+    "D_MANAGED": {
+      "arm": "D_MANAGED",
+      "attempts": 1,
+      "candidate_executed": true,
+      "common_evaluation": {
+        "all_other_native_typed_attributes_equal": true,
+        "entity_count": 138,
+        "expected_depth_m": 3.3,
+        "metric_origin": "surrogate",
+        "observed_depth_m": 3.3,
+        "official_score": null,
+        "schema_identifier": "IFC4X3_ADD2",
+        "status": "OWN_EXACT_WALL_HEIGHT_PASS"
+      },
+      "elapsed_seconds": 0.859,
+      "feedback_rounds": 0,
+      "final_document_bytes": 1407,
+      "final_document_sha256": "0e6bdd37d4ef2aa4b1ae623cde4ab11c5cfad6629dcd4b7bfbdf6ec223d8a5da",
+      "native_artifact_published": true,
+      "native_worker_isolation_verified": false,
+      "reference_counts": {
+        "cl100k_base": {
+          "input": 11814,
+          "output": 158
+        },
+        "o200k_base": {
+          "input": 11710,
+          "output": 160
+        }
+      },
+      "request_sha256": "a8acbe096a3e2368f4bb4b075fe81c493f659685a151c2d3f5c0d3600be18d6e",
+      "result_sha256": "c30fee1b2900ab0c8c3f17d846850acd189a717c1558689290cdb1e1fa4b5cdd",
+      "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+      "status": "PASS",
+      "submission_bytes": 341,
+      "submission_sha256": "69a4e3e06e4fcdca6689ce5fddec94988afccf45b3bcb0c8d3f352d3ee8de74d",
+      "text_submission_accepted": true
+    },
+    "I_NATIVE": {
+      "arm": "I_NATIVE",
+      "attempts": 1,
+      "candidate_executed": false,
+      "common_evaluation": null,
+      "elapsed_seconds": 0.047,
+      "feedback_rounds": 0,
+      "final_document_bytes": 291,
+      "final_document_sha256": "8e48fde53913823dda6532091a8beef134d4f9864aad0b583d360d43510203c6",
+      "native_artifact_published": false,
+      "python_syntax_preflight_pass": true,
+      "reference_counts": {
+        "cl100k_base": {
+          "input": 11827,
+          "output": 152
+        },
+        "o200k_base": {
+          "input": 11723,
+          "output": 150
+        }
+      },
+      "request_sha256": "230b343378bc3aad59e70b739626106290db80ec25a40e79df84001801da1110",
+      "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+      "status": "BLOCKED_LOCAL_DOCKER_ENGINE_UNAVAILABLE",
+      "submission_bytes": 453,
+      "submission_sha256": "7ae1436402563fd2df1059af714f58f180bc94f74be18686a2b3318cb19e3660",
+      "text_submission_accepted": true,
+      "worker_admission": {
+        "candidate_container_created": false,
+        "docker_image_pulled": false,
+        "docker_service_started": false,
+        "exact_image_id_present": null,
+        "host_execution_attempted": false,
+        "image_build_provenance_verified": false,
+        "image_digest_matches": null,
+        "image_is_linux_native": null,
+        "local_engine_reachable": false,
+        "named_worker_label_matches": null,
+        "nonroot_oci_user": null,
+        "official_tasks_scored": 0,
+        "paid_model_calls": 0,
+        "paid_model_run_authorized": false,
+        "real_candidate_execution_authorized": false,
+        "runtime_architecture": null,
+        "status": "BLOCKED_LOCAL_DOCKER_ENGINE_UNAVAILABLE",
+        "worker_os_isolation_currently_verified": false
+      }
+    }
+  },
+  "input_cap": 20000,
+  "local_wall_seconds_cap": 180,
+  "model_calls": 0,
+  "model_launch_allowed": false,
+  "official_tasks_scored": 0,
+  "output_cap": 6000,
+  "protocol_registered": false,
+  "python_worker_wall_seconds_cap": 15,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "runtime_environment_matched": false,
+  "scope": "OWN_SYNTHETIC_OFFLINE_DEVELOPER_CONTROL",
+  "shared_observation_sha256": "357d8f706be9aba8b4d2e79709f92dff6664e1dff4b34d06743a2622319e6ace",
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "status": "PARTIAL_OR_BLOCKED",
+  "submission_byte_cap": 32768,
+  "task_id": "OWN-G3-WALL-HEIGHT-001"
+}
