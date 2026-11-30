@@ -1,8 +1,8 @@
 """Durable OWN pilot dispatch rehearsal, with actual SDK wire encoding.
 
 All HTTP is intercepted by MockTransport. No live client factory is exposed.
-Persist request identities, states and accounting, never prompts, credentials,
-or candidate text. A future approved live adapter must separately bind the
+Persist request identities, states, accounting and bounded mock response bytes.
+Never persist prompts or credentials. A future approved live adapter must separately bind the
 owner authorization, billing, and native execution gates.
 """
 from __future__ import annotations
@@ -14,7 +14,7 @@ import sqlite3
 
 from src.runner import own_pilot_protocol_candidate as p
 from src.runner import own_common_runner as own
-from src.runner.one_shot_text_transport import need,digest
+from src.runner.one_shot_text_transport import need,digest,_pairs,_constant
 from src.runner.matched_source_access_candidate import render,INPUT_CAP,OUTPUT_CAP
 
 MANIFEST_SHA="5e892a3abd3161cbcd769db564324c86d8d073a16f94a21a3a621669b360fdd7"
@@ -25,9 +25,18 @@ HTTPX_VERSION="0.28.1"
 TERMINAL=("TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
           "RESPONSE_REJECTED_USAGE_ACCOUNTED","INCOMPLETE_USAGE_ACCOUNTED")
 PENDING=("COUNT_IN_FLIGHT","GENERATION_IN_FLIGHT")
-MODE="OFFLINE_SDK_MOCK_HTTP_ONLY"
+MODE="OFFLINE_SDK_MOCK_HTTP_ARTIFACT_V2"
+MAX_RESPONSE_BYTES=1024*1024
 COUNT_PATH="/v1/responses/input_tokens"
 GEN_PATH="/v1/responses"
+
+
+def response_integer(text):
+    # Provider epoch timestamps have ten digits; separate from edit offsets.
+    need(len(text)<=19,"Response integer exceeds signed 64-bit text bound")
+    value=int(text)
+    need(-(2**63)<=value<2**63,"Response integer out of range")
+    return value
 
 
 def frozen_requests(bundle):
@@ -72,6 +81,12 @@ class Ledger:
                 response_sha TEXT UNIQUE, receipt TEXT, held_micro INTEGER NOT NULL,
                 accounted_micro INTEGER NOT NULL DEFAULT 0, claim_sha TEXT,
                 CHECK(held_micro>=0),CHECK(accounted_micro>=0))""")
+            c.execute("""CREATE TABLE IF NOT EXISTS response_artifacts (
+                arm TEXT PRIMARY KEY, body BLOB NOT NULL, body_sha TEXT NOT NULL,
+                request_sha TEXT NOT NULL, CHECK(length(body)>0))""")
+            c.execute("""CREATE TABLE IF NOT EXISTS evaluation_artifacts (
+                arm TEXT PRIMARY KEY, response_body_sha TEXT NOT NULL,
+                state TEXT NOT NULL, result BLOB, result_sha TEXT, report TEXT)""")
             row=c.execute("SELECT body FROM policy WHERE id=1").fetchone()
             if row is None:
                 need(c.execute("SELECT COUNT(*) FROM slots").fetchone()[0]==0,"Partial ledger")
@@ -111,6 +126,30 @@ class Ledger:
                      and r["response_sha"] is not None,"Incomplete terminal receipt")
             else:need(r["held_micro"]>=RESERVE_MICRO and r["accounted_micro"]==0,
                       "Unsettled reserve missing")
+        for artifact in c.execute("SELECT * FROM response_artifacts"):
+            slot=next((r for r in rows if r["arm"]==artifact["arm"]),None)
+            need(slot is not None and slot["request_sha"]==artifact["request_sha"] and
+                 slot["state"] in TERMINAL+("UNKNOWN_GENERATION",) and
+                 0<len(artifact["body"])<=MAX_RESPONSE_BYTES and
+                 digest(artifact["body"])==artifact["body_sha"],"Response artifact binding invalid")
+        for slot in rows:
+            if slot["state"] in TERMINAL:
+                need(c.execute("SELECT 1 FROM response_artifacts WHERE arm=?",
+                               (slot["arm"],)).fetchone() is not None,"Terminal response artifact missing")
+        for ev in c.execute("SELECT * FROM evaluation_artifacts"):
+            art=c.execute("SELECT body_sha FROM response_artifacts WHERE arm=?",(ev["arm"],)).fetchone()
+            slot=next((r for r in rows if r["arm"]==ev["arm"]),None)
+            need(art is not None and art["body_sha"]==ev["response_body_sha"] and
+                 slot is not None and slot["state"]==TERMINAL[0] and
+                 ev["state"] in ("EVALUATION_IN_FLIGHT","PASS","REJECTED","BLOCKED"),
+                 "Evaluation artifact binding invalid")
+            if ev["state"]=="PASS":
+                need(ev["result"] is not None and 0<len(ev["result"])<=256*1024 and
+                     digest(ev["result"])==ev["result_sha"] and ev["report"] is not None,
+                     "Evaluated result corrupted")
+            else:
+                need(ev["result"] is None and ev["result_sha"] is None,
+                     "Unexpected ungraded result")
         return rows
 
     @contextmanager
@@ -131,10 +170,15 @@ class Ledger:
         return remaining[0] if remaining else None
 
     def snapshot(self):
-        with self._tx() as (_,rows):
+        with self._tx() as (c,rows):
             held=sum(r["held_micro"] for r in rows)
             accounted=sum(r["accounted_micro"] for r in rows)
-            return {"mode":MODE,"manifest_sha256":MANIFEST_SHA,
+            artifacts=[dict(x) for x in c.execute(
+                "SELECT arm,body_sha,request_sha,length(body) AS body_bytes FROM response_artifacts ORDER BY arm")]
+            evaluations=[dict(x) for x in c.execute(
+                "SELECT arm,response_body_sha,state,result_sha,length(result) AS result_bytes FROM evaluation_artifacts ORDER BY arm")]
+            return {"response_artifacts":artifacts,"evaluation_artifacts":evaluations,
+                    "mode":MODE,"manifest_sha256":MANIFEST_SHA,
                     "rows":[{k:r[k] for k in ("arm","request_sha","count_sha","state","count",
                            "response_sha","held_micro","accounted_micro")} |
                             {"receipt":json.loads(r["receipt"]) if r["receipt"] else None}
@@ -186,7 +230,16 @@ class Ledger:
         self._claims.pop((arm,"COUNT"),None)
         return valid
 
-    def settle_generation(self,arm,response):
+    def settle_generation(self,arm,body):
+        need(type(body) is bytes and 0<len(body)<=MAX_RESPONSE_BYTES,"Bounded response bytes required")
+        # Raw bytes and receipt settle in the SAME transaction.
+        try:
+            response=json.loads(body.decode("utf8","strict"),object_pairs_hook=_pairs,
+                                parse_int=response_integer,parse_constant=_constant)
+        except (ValueError,UnicodeError,RecursionError):
+            response={}
+        if type(response) is not dict or response.get("object")!="response" or response.get("service_tier")!="default":
+            response={}
         # The accounting/validation engine is reused, but reconstructed from
         # persisted prior receipts, not a resettable in-memory dispatch state.
         with self._tx() as (c,rows):
@@ -203,7 +256,8 @@ class Ledger:
             charge=int((Decimal(receipt.get("estimated_standard_cost_usd","0"))*
                        1000000).to_integral_value(rounding=ROUND_CEILING))
             held=0 if known else max(RESERVE_MICRO,charge)
-            # Store only sanitized hashes/counts/status. No raw output/ID.
+            c.execute("INSERT INTO response_artifacts VALUES(?,?,?,?)",
+                      (arm,body,digest(body),current["request_sha"]))
             c.execute("""UPDATE slots SET state=?,response_sha=?,receipt=?,
                         held_micro=?,accounted_micro=?,claim_sha=NULL WHERE arm=?""",
                       (receipt["status"] if known else "UNKNOWN_GENERATION",
@@ -231,19 +285,19 @@ class MockSDKTransport:
 
     def count(self,req):
         result=self.client.responses.input_tokens.with_raw_response.count(**p.count_request(req))
-        data=result.http_response.json()
+        body=result.http_response.content
+        need(0<len(body)<=MAX_RESPONSE_BYTES,"Bounded count response required")
+        data=json.loads(body.decode("utf8","strict"),object_pairs_hook=_pairs,
+                        parse_int=response_integer,parse_constant=_constant)
         need(type(data) is dict and data.get("object")=="response.input_tokens",
              "Unexpected count receipt object")
         return data.get("input_tokens")
 
     def generate(self,req):
         result=self.client.responses.with_raw_response.create(**req)
-        data=result.http_response.json()
-        # Do not let SDK coercion convert malformed usage types to integers.
-        # Standard-tier pricing is the only pricing basis in this proposal.
-        need(type(data) is dict and data.get("object")=="response"
-             and data.get("service_tier")=="default","Unexpected generation receipt tier/object")
-        return data
+        body=result.http_response.content
+        need(type(body) is bytes and 0<len(body)<=MAX_RESPONSE_BYTES,"Bounded raw response required")
+        return body
 
     def close(self):self.client.close()
 

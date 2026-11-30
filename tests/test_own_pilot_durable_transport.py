@@ -38,7 +38,7 @@ class DurableTransportTests(unittest.TestCase):
             self.assertEqual(path,d.GEN_PATH)
             if mode=="timeout":raise httpx.ReadTimeout("fixture")
             if mode=="503":return httpx.Response(503,json={"error":{"message":"fixture"}})
-            response={"id":"resp_fixture_"+arm,"object":"response","created_at":0,
+            response={"id":"resp_fixture_"+arm,"object":"response","created_at":1796027550,
                       "model":p.MODEL,"status":"completed","parallel_tool_calls":False,
                       "service_tier":"default",
                       "tool_choice":"none","tools":[],"error":None,"incomplete_details":None,
