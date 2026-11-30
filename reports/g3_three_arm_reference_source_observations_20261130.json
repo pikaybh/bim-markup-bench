@@ -1,0 +1,409 @@
+{
+  "actual_provider_tokens": null,
+  "cases": {
+    "DOR-DEL-DIR-A-001": {
+      "first_page_cumulative_reference_input_tokens": {
+        "D_FULL": {
+          "cl100k_base": 6462,
+          "o200k_base": 6408
+        },
+        "D_MANAGED": {
+          "cl100k_base": 6464,
+          "o200k_base": 6410
+        },
+        "I_NATIVE": {
+          "cl100k_base": 6990,
+          "o200k_base": 6930
+        }
+      },
+      "source_catalog": [
+        {
+          "filename": "full.xml",
+          "line_count": 2647,
+          "sha256": "11a1c11ed2c9d08e853b90fbf257d061291b275971af2e02bf6dea771ec9f94b",
+          "utf8_bytes": 253475
+        },
+        {
+          "filename": "managed.xml",
+          "line_count": 29,
+          "sha256": "bf1804936e5776ffec9678a48f041e942bce88383d2f46d2abbc30f8f108f12e",
+          "utf8_bytes": 3071
+        },
+        {
+          "filename": "input.ifc",
+          "line_count": 2649,
+          "sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb",
+          "utf8_bytes": 136436
+        }
+      ],
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb",
+      "static_reference_cap_pass": {
+        "D_FULL": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "D_MANAGED": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "I_NATIVE": {
+          "cl100k_base": false,
+          "o200k_base": false
+        }
+      }
+    },
+    "WAL-CRE-SPA-A-003": {
+      "first_page_cumulative_reference_input_tokens": {
+        "D_FULL": {
+          "cl100k_base": 6244,
+          "o200k_base": 6188
+        },
+        "D_MANAGED": {
+          "cl100k_base": 6254,
+          "o200k_base": 6198
+        },
+        "I_NATIVE": {
+          "cl100k_base": 6770,
+          "o200k_base": 6708
+        }
+      },
+      "source_catalog": [
+        {
+          "filename": "full.xml",
+          "line_count": 2089,
+          "sha256": "38e9665a5bef78a250a61e5a16491ae8f512a3020c23573c6e45b2e525fb2869",
+          "utf8_bytes": 200310
+        },
+        {
+          "filename": "managed.xml",
+          "line_count": 25,
+          "sha256": "76eb808a0d0d8a9669196e448e2c82ed7988a273a9c0f6e066b68cc8eb4d94c1",
+          "utf8_bytes": 2574
+        },
+        {
+          "filename": "input.ifc",
+          "line_count": 2093,
+          "sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+          "utf8_bytes": 110571
+        }
+      ],
+      "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "static_reference_cap_pass": {
+        "D_FULL": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "D_MANAGED": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "I_NATIVE": {
+          "cl100k_base": false,
+          "o200k_base": false
+        }
+      }
+    },
+    "WIN-UPD-DIR-A-002": {
+      "first_page_cumulative_reference_input_tokens": {
+        "D_FULL": {
+          "cl100k_base": 6895,
+          "o200k_base": 6862
+        },
+        "D_MANAGED": {
+          "cl100k_base": 6893,
+          "o200k_base": 6860
+        },
+        "I_NATIVE": {
+          "cl100k_base": 7419,
+          "o200k_base": 7378
+        }
+      },
+      "source_catalog": [
+        {
+          "filename": "full.xml",
+          "line_count": 2840,
+          "sha256": "3fa4a0eea7f4c5658f9d18929208e94709a62e5b445e80ab2b2e606c58785118",
+          "utf8_bytes": 280200
+        },
+        {
+          "filename": "managed.xml",
+          "line_count": 39,
+          "sha256": "b3750736c7a6366fbdba88ce9d8fabd45c184e289c95f2e4f670ae97feca5441",
+          "utf8_bytes": 4376
+        },
+        {
+          "filename": "input.ifc",
+          "line_count": 2842,
+          "sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9",
+          "utf8_bytes": 150487
+        }
+      ],
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9",
+      "static_reference_cap_pass": {
+        "D_FULL": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "D_MANAGED": {
+          "cl100k_base": false,
+          "o200k_base": false
+        },
+        "I_NATIVE": {
+          "cl100k_base": false,
+          "o200k_base": false
+        }
+      }
+    }
+  },
+  "ground_truth_opened": false,
+  "input_cap": 20000,
+  "model_launch_allowed": false,
+  "official_tasks_scored": 0,
+  "output_cap": 6000,
+  "protocol_registered": false,
+  "provider_calls": 0,
+  "reference_counts": {
+    "DOR-DEL-DIR-A-001/after_first_page/D_FULL": {
+      "cl100k_base": 4210,
+      "o200k_base": 4180,
+      "sha256": "a20e635f42e0fdfa68c5c54a9ce533ad3c58755010f9ca09ccbd68ef57d9ae73",
+      "utf8_bytes": 14864
+    },
+    "DOR-DEL-DIR-A-001/after_first_page/D_MANAGED": {
+      "cl100k_base": 4211,
+      "o200k_base": 4181,
+      "sha256": "1906c0a1b10b92a656b1d22653a6eb4b0e3551536eaebd5c8b3a8098282f7b90",
+      "utf8_bytes": 14869
+    },
+    "DOR-DEL-DIR-A-001/after_first_page/I_NATIVE": {
+      "cl100k_base": 4474,
+      "o200k_base": 4441,
+      "sha256": "0ad1931028a4aaf072dbec959cfc6ccb7f3d7f37b5822a896819d998d521dbf6",
+      "utf8_bytes": 16021
+    },
+    "DOR-DEL-DIR-A-001/catalog/D_FULL": {
+      "cl100k_base": 2252,
+      "o200k_base": 2228,
+      "sha256": "63503abb7f544d022215295d7c2e15ae8166365ecc4ebc5242959d504893f6d4",
+      "utf8_bytes": 9539
+    },
+    "DOR-DEL-DIR-A-001/catalog/D_MANAGED": {
+      "cl100k_base": 2253,
+      "o200k_base": 2229,
+      "sha256": "efef53a3fc476e3fa30e097738d0241a93f43cfffceab3a1081ba3a7077fa32d",
+      "utf8_bytes": 9544
+    },
+    "DOR-DEL-DIR-A-001/catalog/I_NATIVE": {
+      "cl100k_base": 2516,
+      "o200k_base": 2489,
+      "sha256": "93ecd5b810aba1b6c8c0c760826e76c289e0d9f06a5af449014514349c1d2472",
+      "utf8_bytes": 10696
+    },
+    "DOR-DEL-DIR-A-001/file/full.xml": {
+      "cl100k_base": 93892,
+      "o200k_base": 90380,
+      "sha256": "11a1c11ed2c9d08e853b90fbf257d061291b275971af2e02bf6dea771ec9f94b",
+      "utf8_bytes": 253475
+    },
+    "DOR-DEL-DIR-A-001/file/input.ifc": {
+      "cl100k_base": 62447,
+      "o200k_base": 62825,
+      "sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb",
+      "utf8_bytes": 136436
+    },
+    "DOR-DEL-DIR-A-001/file/managed.xml": {
+      "cl100k_base": 1453,
+      "o200k_base": 1431,
+      "sha256": "bf1804936e5776ffec9678a48f041e942bce88383d2f46d2abbc30f8f108f12e",
+      "utf8_bytes": 3071
+    },
+    "DOR-DEL-DIR-A-001/sample_read_action": {
+      "cl100k_base": 14,
+      "o200k_base": 14,
+      "sha256": "fed4796e3b6db7cc934157abc1f0fa020f1c4826e62d33f87733395e535a380d",
+      "utf8_bytes": 42
+    },
+    "DOR-DEL-DIR-A-001/static/D_FULL": {
+      "cl100k_base": 174326,
+      "o200k_base": 173801,
+      "sha256": "dc7bd4ac75e61f5e161094faa6686d8109dcce2760b74713ef994a047b0e6409",
+      "utf8_bytes": 425335
+    },
+    "DOR-DEL-DIR-A-001/static/D_MANAGED": {
+      "cl100k_base": 174327,
+      "o200k_base": 173802,
+      "sha256": "7cc82baad7d05a265bc63e887007c0e0efe3a933bce44f51d8b78ed3ae54f9c1",
+      "utf8_bytes": 425340
+    },
+    "DOR-DEL-DIR-A-001/static/I_NATIVE": {
+      "cl100k_base": 174590,
+      "o200k_base": 174062,
+      "sha256": "bf518f9ea8388d7c882d7bc27856ff83060a1990af8f3dbb515dfb99d74e6301",
+      "utf8_bytes": 426492
+    },
+    "WAL-CRE-SPA-A-003/after_first_page/D_FULL": {
+      "cl100k_base": 3973,
+      "o200k_base": 3942,
+      "sha256": "19ac5b94a7eac24a6ca290e5b605bd2d81a1a57e569da0bd63fe9926abc31e59",
+      "utf8_bytes": 14262
+    },
+    "WAL-CRE-SPA-A-003/after_first_page/D_MANAGED": {
+      "cl100k_base": 3978,
+      "o200k_base": 3947,
+      "sha256": "d4988060809e7014958314bfb0611df859bbd5b5870b30d6a46e095b22950e5e",
+      "utf8_bytes": 14267
+    },
+    "WAL-CRE-SPA-A-003/after_first_page/I_NATIVE": {
+      "cl100k_base": 4236,
+      "o200k_base": 4202,
+      "sha256": "ee89f1f2be01702c910fe7699b34f7bbbaec6195ff3f03d0bc2b2452a3a49501",
+      "utf8_bytes": 15419
+    },
+    "WAL-CRE-SPA-A-003/catalog/D_FULL": {
+      "cl100k_base": 2271,
+      "o200k_base": 2246,
+      "sha256": "a8c6282f3e7f033eeac3636c8977e4e1a8014e9ab1481df2a540dd7e04b8ca23",
+      "utf8_bytes": 9561
+    },
+    "WAL-CRE-SPA-A-003/catalog/D_MANAGED": {
+      "cl100k_base": 2276,
+      "o200k_base": 2251,
+      "sha256": "b268f7a2901b8e741362ca15922b2fa1141bd024ae4e0cb6c8e558322f9c88c7",
+      "utf8_bytes": 9566
+    },
+    "WAL-CRE-SPA-A-003/catalog/I_NATIVE": {
+      "cl100k_base": 2534,
+      "o200k_base": 2506,
+      "sha256": "d12b21021a038545eb3c6dd45144708f461ca04c79910dbf39cf934b2f02e9fb",
+      "utf8_bytes": 10718
+    },
+    "WAL-CRE-SPA-A-003/file/full.xml": {
+      "cl100k_base": 73681,
+      "o200k_base": 70924,
+      "sha256": "38e9665a5bef78a250a61e5a16491ae8f512a3020c23573c6e45b2e525fb2869",
+      "utf8_bytes": 200310
+    },
+    "WAL-CRE-SPA-A-003/file/input.ifc": {
+      "cl100k_base": 49061,
+      "o200k_base": 49398,
+      "sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "utf8_bytes": 110571
+    },
+    "WAL-CRE-SPA-A-003/file/managed.xml": {
+      "cl100k_base": 1168,
+      "o200k_base": 1143,
+      "sha256": "76eb808a0d0d8a9669196e448e2c82ed7988a273a9c0f6e066b68cc8eb4d94c1",
+      "utf8_bytes": 2574
+    },
+    "WAL-CRE-SPA-A-003/sample_read_action": {
+      "cl100k_base": 14,
+      "o200k_base": 14,
+      "sha256": "fed4796e3b6db7cc934157abc1f0fa020f1c4826e62d33f87733395e535a380d",
+      "utf8_bytes": 42
+    },
+    "WAL-CRE-SPA-A-003/static/D_FULL": {
+      "cl100k_base": 137525,
+      "o200k_base": 137152,
+      "sha256": "47e4c37091291e444dddff15784097360262a8dd10831104e06b81f805dc80a0",
+      "utf8_bytes": 340622
+    },
+    "WAL-CRE-SPA-A-003/static/D_MANAGED": {
+      "cl100k_base": 137530,
+      "o200k_base": 137157,
+      "sha256": "93c5b16de55aa3a47fd9673fe7e948f3ee33f1f701967fa1352e1f3611f96e26",
+      "utf8_bytes": 340627
+    },
+    "WAL-CRE-SPA-A-003/static/I_NATIVE": {
+      "cl100k_base": 137788,
+      "o200k_base": 137412,
+      "sha256": "fc77cb6ac6d5065ad8fa8add3bbcc5b9f740631df5a878188fe568f5304bd3be",
+      "utf8_bytes": 341779
+    },
+    "WIN-UPD-DIR-A-002/after_first_page/D_FULL": {
+      "cl100k_base": 4691,
+      "o200k_base": 4677,
+      "sha256": "d859d74c1132d61c55fada71c1822f75ffd69bbc9d086a611f48b614a7b88749",
+      "utf8_bytes": 16234
+    },
+    "WIN-UPD-DIR-A-002/after_first_page/D_MANAGED": {
+      "cl100k_base": 4690,
+      "o200k_base": 4676,
+      "sha256": "b2ea46ddc800029aa83397419f3d2821f0ce2f4bb5b2963a352f5f7c14d8bfc5",
+      "utf8_bytes": 16239
+    },
+    "WIN-UPD-DIR-A-002/after_first_page/I_NATIVE": {
+      "cl100k_base": 4953,
+      "o200k_base": 4935,
+      "sha256": "31ea51bc6a97df2fb554098ab214c3927a901c252355695c7a2f736bbad4bffd",
+      "utf8_bytes": 17391
+    },
+    "WIN-UPD-DIR-A-002/catalog/D_FULL": {
+      "cl100k_base": 2204,
+      "o200k_base": 2185,
+      "sha256": "33fbc9f46f542f1106de6eb7a81d577fddbf4930f685922577ffeac30408cab4",
+      "utf8_bytes": 9411
+    },
+    "WIN-UPD-DIR-A-002/catalog/D_MANAGED": {
+      "cl100k_base": 2203,
+      "o200k_base": 2184,
+      "sha256": "772a9605d5a22757a196d55641ec8ac05a7e8d1169d49d980775e7a71b9082f9",
+      "utf8_bytes": 9416
+    },
+    "WIN-UPD-DIR-A-002/catalog/I_NATIVE": {
+      "cl100k_base": 2466,
+      "o200k_base": 2443,
+      "sha256": "25a92429c737c8f0ec0feb475cd5074e8429fccb7ee60e669f56c04fcfe8d238",
+      "utf8_bytes": 10568
+    },
+    "WIN-UPD-DIR-A-002/file/full.xml": {
+      "cl100k_base": 103372,
+      "o200k_base": 99569,
+      "sha256": "3fa4a0eea7f4c5658f9d18929208e94709a62e5b445e80ab2b2e606c58785118",
+      "utf8_bytes": 280200
+    },
+    "WIN-UPD-DIR-A-002/file/input.ifc": {
+      "cl100k_base": 68948,
+      "o200k_base": 69275,
+      "sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9",
+      "utf8_bytes": 150487
+    },
+    "WIN-UPD-DIR-A-002/file/managed.xml": {
+      "cl100k_base": 2107,
+      "o200k_base": 2078,
+      "sha256": "b3750736c7a6366fbdba88ce9d8fabd45c184e289c95f2e4f670ae97feca5441",
+      "utf8_bytes": 4376
+    },
+    "WIN-UPD-DIR-A-002/sample_read_action": {
+      "cl100k_base": 14,
+      "o200k_base": 14,
+      "sha256": "fed4796e3b6db7cc934157abc1f0fa020f1c4826e62d33f87733395e535a380d",
+      "utf8_bytes": 42
+    },
+    "WIN-UPD-DIR-A-002/static/D_FULL": {
+      "cl100k_base": 191958,
+      "o200k_base": 191294,
+      "sha256": "8addb560da9a23380ef6314240ca811a9857a0bd0a1690f0547f0b6499da7899",
+      "utf8_bytes": 469661
+    },
+    "WIN-UPD-DIR-A-002/static/D_MANAGED": {
+      "cl100k_base": 191957,
+      "o200k_base": 191293,
+      "sha256": "40f7c3dff4df9a595e5089368b4775156cc7a80206c01cb14ebb7f1138494ade",
+      "utf8_bytes": 469666
+    },
+    "WIN-UPD-DIR-A-002/static/I_NATIVE": {
+      "cl100k_base": 192220,
+      "o200k_base": 191552,
+      "sha256": "8922d686791b2294467a9fa21e505da31e871e62b7e2d8d7e39c3b05544cc826",
+      "utf8_bytes": 470818
+    }
+  },
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "status": "OFFLINE_REFERENCE_MEASUREMENT_NOT_MODEL_APPROVAL"
+}
