@@ -1,0 +1,147 @@
+{
+  "approved_spend_usd": "0",
+  "arm_slots": 9,
+  "cases": [
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "arms": {
+        "D_FULL": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6600,
+            "o200k_base": 6539
+          },
+          "packet_bytes": 20984,
+          "packet_sha256": "3fcfc8273b3a2451d49b146d2ce2c4fad4f91a427bb416ca7685e6005ce2edce"
+        },
+        "D_MANAGED": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6603,
+            "o200k_base": 6542
+          },
+          "packet_bytes": 20989,
+          "packet_sha256": "cdc26063a832ebd61299f95a3683d2ea22178042f2d459f95e745a238d1ffb72"
+        },
+        "I_NATIVE": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6620,
+            "o200k_base": 6557
+          },
+          "packet_bytes": 21058,
+          "packet_sha256": "41ead5c793eebab4984373eff9383fef441cbe92a809cbc5cc1a16f99581f7c0"
+        }
+      },
+      "case_spec_sha256": "8c45124d467d9e5f11bf1a7d31805e7b689df814f25c42488022afff70063277",
+      "operation": "CREATE_WALL",
+      "public_instruction": "On Level 1 create exactly one freestanding straight wall from (-1, 5, 0) to (2.5, 5, 0) metres, 2.6 m high and 0.2 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+      "source_bytes": 2807,
+      "source_family": "Annex",
+      "source_sha256": "1dddeead4fe77de9f99b4b72bb6a002eda42c98a41a7c942617d7c50bae575a0",
+      "status": "PROSPECTIVE_CALIBRATION_NOT_LLM_RUN",
+      "task_id": "OWN-CRUD-C-001"
+    },
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "arms": {
+        "D_FULL": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6558,
+            "o200k_base": 6501
+          },
+          "packet_bytes": 20854,
+          "packet_sha256": "08c0b9ba88848303a5c7ad4b8fac334083320fa1ea80ab1f2d9c2034355f68d9"
+        },
+        "D_MANAGED": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6561,
+            "o200k_base": 6504
+          },
+          "packet_bytes": 20859,
+          "packet_sha256": "9580c4f87bac53b7b4dba73f0bceb81801a8b70586d9d7ba5df26e584e185a32"
+        },
+        "I_NATIVE": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 6578,
+            "o200k_base": 6520
+          },
+          "packet_bytes": 20928,
+          "packet_sha256": "33a6694b705894c45637ce607bee819452661e2fc5865ed3df90d346114930b6"
+        }
+      },
+      "case_spec_sha256": "b0c20ef8041c3e65e541fe2e5ac0b929601b7935d4b7159f24c7c8d5487b2d50",
+      "operation": "UPDATE_WALL_HEIGHT",
+      "public_instruction": "Change only West Screen height from 2.4 m to 2.85 m. Preserve every other native object, identity, attribute, geometry and relationship.",
+      "source_bytes": 2812,
+      "source_family": "Studio",
+      "source_sha256": "04769f923bf7c41327f0b8e7b839edb89c532baf73cb01f9d8db6c0663489dd0",
+      "status": "PROSPECTIVE_CALIBRATION_NOT_LLM_RUN",
+      "task_id": "OWN-CRUD-U-001"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "arms": {
+        "D_FULL": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 7566,
+            "o200k_base": 7500
+          },
+          "packet_bytes": 23407,
+          "packet_sha256": "9ac872f4d66b498c8cbd5addedb5898dd81471c59ce5b05280ce993c9864af0d"
+        },
+        "D_MANAGED": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 7568,
+            "o200k_base": 7502
+          },
+          "packet_bytes": 23412,
+          "packet_sha256": "5c8a40adf3e09ad042674f6fe0c9d11bb307422b21143d800ee528c945968426"
+        },
+        "I_NATIVE": {
+          "local_reference_input_tokens": {
+            "cl100k_base": 7585,
+            "o200k_base": 7518
+          },
+          "packet_bytes": 23481,
+          "packet_sha256": "3de8820eec31c29bb39251707b10f09b39be746beb47425680a819e2557f4b45"
+        }
+      },
+      "case_spec_sha256": "cff4773e6987e9972ac4180db6a4524853d84ba16a39abf4af69345c81fd3a2a",
+      "operation": "DELETE_WALL",
+      "public_instruction": "Delete only Temporary Partition and its exclusively owned geometry/placement resources. Remove its containment membership but preserve all other existing objects, identities, geometry and relationships.",
+      "source_bytes": 3558,
+      "source_family": "Workshop",
+      "source_sha256": "eff6fde80b1c13b82a112afe35f1c45345cfcbada0206de2095007b3da462ba6",
+      "status": "PROSPECTIVE_CALIBRATION_NOT_LLM_RUN",
+      "task_id": "OWN-CRUD-D-001"
+    }
+  ],
+  "frozen_original_plan_changed": false,
+  "general_worker_admission_implemented": false,
+  "ifcopenshell_version": "0.8.4.post1",
+  "live_launch_allowed": false,
+  "official_tasks_scored": 0,
+  "provider_calls": 0,
+  "rights": "repository-authored synthetic sources; no third-party assets",
+  "scope": "THREE_NEW_SYNTHETIC_WALL_ONLY_SCENES",
+  "source_generator": "tools/own_crud_cohort_candidate.py",
+  "status": "PROSPECTIVE_OWN_WALL_ONLY_COHORT_NOT_PREREGISTERED",
+  "task_count": 3,
+  "tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  }
+}
