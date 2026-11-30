@@ -157,6 +157,46 @@ def isolated_run(command,mounts,*,candidate,wall_seconds):
 
 def run_control(task_id,script,expected_script_sha):
     case,entry=bind(task_id,script,expected_script_sha)
+    return _run_bound(task_id,script,expected_script_sha,case,entry)
+
+
+# Narrow reviewed exception for the immutable responses of the completed run.
+ACTUAL_REPORT_SHA="7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc"
+ACTUAL_SCRIPT_SHA={
+    "OWN-CRUD-C-001":"5236ebf423dfa81a02b61ff6e8f3ac0b6730535b20d9f31676cdcca04eeb29b1",
+    "OWN-CRUD-U-001":"5faf3bc9b60ecf38df628dab18596df8502e638c1c73e2b55fcb982f8514ede6",
+    "OWN-CRUD-D-001":"7722f8cdc0d1b7011b686baddd7ea2cd374c8996715c1f6ae8fd4564d0c0f9c4",
+}
+
+def bind_actual(task_id,script,expected_script_sha):
+    need(digest(MANIFEST.read_bytes())==PIN and digest(CORE.read_bytes())==CORE_SHA,
+         "Cohort or grader pin changed")
+    need(task_id in ACTUAL_SCRIPT_SHA and candidate_content_sha256(script)==
+         expected_script_sha==ACTUAL_SCRIPT_SHA[task_id],"Actual script review pin mismatch")
+    raw=(ROOT/"reports/g3_own_crud_luna_actual_collection_20261130.json").read_bytes()
+    need(digest(raw)==ACTUAL_REPORT_SHA,"Actual collection pin mismatch")
+    report=json.loads(raw)
+    slot=report["slots"][task_id+"/I_NATIVE"]
+    need(slot["receipt"]["final_sha256"]==expected_script_sha and
+         slot["receipt"]["status"]=="TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+         "Actual receipt mismatch")
+    preflight_generated_python(script)
+    entry=next(x for x in json.loads(MANIFEST.read_bytes())["cases"] if x["task_id"]==task_id)
+    case=next(x for x in CASES if x["id"]==task_id)
+    need(digest(json.dumps(case,sort_keys=True).encode())==entry["case_spec_sha256"] and
+         slot["source_sha256"]==entry["source_sha256"],"Actual task pin mismatch")
+    return case,entry
+
+
+def run_reviewed_actual(task_id,script,expected_script_sha,destination):
+    case,entry=bind_actual(task_id,script,expected_script_sha)
+    need(destination.is_absolute() and destination.suffix==".ifc" and
+         destination.parent.is_dir() and not destination.parent.is_symlink() and
+         not destination.exists() and not destination.is_symlink(),"Fresh result path required")
+    return _run_bound(task_id,script,expected_script_sha,case,entry,actual_destination=destination)
+
+
+def _run_bound(task_id,script,expected_script_sha,case,entry,*,actual_destination=None):
     need(verify_local_own_worker(IMAGE_ID).status==
          "READY_FOR_TRUSTED_OWN_PROBE_ONLY_NOT_GENERATED_PYTHON","Pinned local worker unavailable")
     _verify_local_image(IMAGE_ID)
@@ -186,10 +226,16 @@ def run_control(task_id,script,expected_script_sha):
         params.write_text(json.dumps({"case":case,"source_sha":entry["source_sha256"]},sort_keys=True),encoding="utf8")
         wrapper=gradedir/"grade.py"
         wrapper.write_text('from pathlib import Path\nimport json\nfrom core import evaluate_native\np=json.loads(Path("/grader/case.json").read_text())\nprint(json.dumps(evaluate_native(p["case"],Path("/source/source.ifc"),Path("/submission/candidate.ifc"),p["source_sha"]),sort_keys=True))\n',encoding="utf8")
+        if actual_destination is not None:
+            wrapper.write_text('from pathlib import Path\nimport json\nfrom core import evaluate_native\np=json.loads(Path("/grader/case.json").read_text())\ntry:\n r=evaluate_native(p["case"],Path("/source/source.ifc"),Path("/submission/candidate.ifc"),p["source_sha"])\nexcept (ValueError,RuntimeError,IndexError,KeyError) as exc:\n r={"status":"OWN_CRUD_NATIVE_REJECTED","reason":str(exc)[:240]}\nprint(json.dumps(r,sort_keys=True))\n',encoding="utf8")
         grade_raw=isolated_run(["/grader/grade.py"],
                               {"/source":srcdir,"/submission":outdir,"/grader":gradedir},
                               candidate=False,wall_seconds=15)
         grade=json.loads(grade_raw)
+        if actual_destination is not None and grade.get("status")=="OWN_CRUD_NATIVE_REJECTED":
+            return {"status":"ACTUAL_NATIVE_GRADE_REJECTED","task_id":task_id,
+                    "grade":grade,"result_sha256":digest(output),"candidate_executed":True,
+                    "candidate_removed_before_grader":True,"native_artifact_published":False}
         need(grade["status"]=="OWN_CRUD_NATIVE_PASS" and grade["task_id"]==task_id,
              "Isolated grade did not pass")
         host=evaluate(task_id,source,result)
@@ -197,14 +243,24 @@ def run_control(task_id,script,expected_script_sha):
         need(digest(original.read_bytes())==entry["source_sha256"] and
              digest(result.read_bytes())==digest(output) and
              digest(core.read_bytes())==CORE_SHA,"Grading artifact drift")
-        return {"status":"ISOLATED_TRUSTED_CONTROL_PASS","task_id":task_id,
+        if actual_destination is not None:
+            # Publish only a successfully graded result, staged on destination volume.
+            with TemporaryDirectory(prefix=".actual-ifc-",dir=actual_destination.parent) as tmp:
+                staged=Path(tmp)/"result.ifc"
+                with staged.open("xb") as f:
+                    f.write(output);f.flush();os.fsync(f.fileno())
+                need(digest(staged.read_bytes())==digest(output),"Export hash mismatch")
+                os.link(staged,actual_destination)
+        return {"status":"ISOLATED_REVIEWED_ACTUAL_PASS" if actual_destination is not None
+                         else "ISOLATED_TRUSTED_CONTROL_PASS","task_id":task_id,
                 "source_sha256":entry["source_sha256"],"script_sha256":expected_script_sha,
                 "result_sha256":digest(output),"grade":grade,"host_grade_equal":True,
                 "pinned_image":IMAGE_ID,"grader_core_sha256":CORE_SHA,
                 "candidate_prestart_inspected":True,"grader_prestart_inspected":True,
                 "candidate_removed_before_grader":True,"candidate_script_mounted_in_grader":False,
                 "grader_mounted_in_candidate":False,"host_candidate_execution":False,
-                "model_generated_code_authorized":False,"provider_calls":0}
+                "model_generated_code_authorized":actual_destination is not None,
+                "provider_calls":0}
 
 def main():
     import argparse
