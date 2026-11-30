@@ -178,6 +178,47 @@ class LiveCollectionTests(unittest.TestCase):
                             self.assertEqual(len(calls),n)
                         finally:tr.close()
 
+    def test_priced_cache_reconciliation_preserves_first_request_and_budget(self):
+        sha=self.approve()
+        # First received response is deliberately rejected by the original
+        # accounting gate, just as happened with the real provider.
+        calls=[]
+        def handler(req):
+            body=json.loads(req.content)
+            path=req.url.path
+            a=next(a for a in p.ORDER if body==(p.count_request(self.reqs[a]) if path==d.COUNT_PATH else self.reqs[a]))
+            calls.append((a,path))
+            if path==d.COUNT_PATH:return httpx.Response(200,json={"object":"response.input_tokens","input_tokens":12000})
+            return httpx.Response(200,json={"object":"response","model":p.MODEL,"id":"resp_cache_"+a,
+                "status":"completed","service_tier":"default","output":[{"type":"message","role":"assistant","status":"completed",
+                "content":[{"type":"output_text","text":self.answers[a].decode()}]}],
+                "usage":{"input_tokens":12000,"output_tokens":400,"total_tokens":12400,
+                "input_tokens_details":{"cached_tokens":0,"cache_write_tokens":11997,
+                "cache_write_tokens_details":{"ttl_30m_tokens":11997,"ttl_12h_tokens":0}},
+                "output_tokens_details":{"reasoning_tokens":100}}})
+        with patch.object(l.LiveTransport,"_make_http_client",side_effect=lambda **kwargs:httpx.Client(transport=httpx.MockTransport(handler),**kwargs)):
+            ledger=l.LiveLedger(self.root,self.bundle,sha);tr=l.LiveTransport(ledger)
+            try:
+                first=l.collect_next(ledger,tr)
+                self.assertTrue(first["blocked"])
+                self.assertEqual(first["rows"][0]["state"],"UNKNOWN_GENERATION")
+                body_sha=first["response_artifacts"][0]["body_sha"]
+                with self.assertRaises(TextSubmissionBlocked):ledger.reconcile_first_cache_receipt("0"*64)
+                recovered=ledger.reconcile_first_cache_receipt(body_sha)
+                self.assertFalse(recovered["blocked"])
+                self.assertEqual(recovered["cache_accounting_reconciliation"]["original_slot_states"][0],"UNKNOWN_GENERATION")
+                self.assertEqual(recovered["rows"][0]["accounted_micro"],2900)
+                self.assertEqual(recovered["reserved_estimated_micro_usd"],15000)
+                with self.assertRaises(TextSubmissionBlocked):ledger.reconcile_first_cache_receipt(body_sha)
+                for _ in range(2):result=l.collect_next(ledger,tr)
+                self.assertTrue(all(x["state"] in d.TERMINAL for x in result["rows"]))
+                self.assertEqual(len(calls),6)
+                self.assertEqual(result["accounted_with_count_contingency_micro_usd"],8700)
+                self.assertEqual(result["reserved_estimated_micro_usd"],0)
+            finally:tr.close()
+        reopened=l.LiveLedger(self.root,self.bundle,sha)
+        self.assertEqual(reopened.snapshot()["cache_accounting_reconciliation"]["source_response_body_sha256"],body_sha)
+
     def test_committed_count_claim_no_second_wire_request(self):
         sha=self.approve();ledger=l.LiveLedger(self.root,self.bundle,sha)
         ledger.claim(p.ORDER[0],"COUNT")

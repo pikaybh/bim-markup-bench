@@ -7,6 +7,7 @@ This is a model-token estimate controller, not an account-wide billing cap.
 """
 from __future__ import annotations
 from datetime import datetime,timezone,timedelta
+from decimal import Decimal,ROUND_CEILING
 import argparse
 import json
 import os
@@ -80,6 +81,65 @@ def configured_credentials():
         need(not os.environ.get(name) or os.environ[name]==wanted,
              "Process organization/project differs from repository configuration")
     return {"model":model,"api_key":key,"organization":org,"project":project}
+
+
+# Post-dispatch accounting-only correction. Frozen model requests stay exact.
+# 30-minute caching is the documented default; 12h or unknown prices halt.
+CACHE_WRITE_RATE=Decimal("0.125")
+CACHE_READ_RATE=Decimal("0.01")
+COUNT_ALLOWANCE_RATE=Decimal("0.10")
+CACHE_RESERVE_MICRO=7500  # 20k*0.125 + 6k*0.50 + 20k*0.10, in micro-USD
+CACHE_POLICY="LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1"
+
+
+def _micro(amount):
+    return int((amount*1000000).to_integral_value(rounding=ROUND_CEILING))
+
+
+def priced_receipt(bundle,arm,count,body,prior_hashes=()):
+    """Account exact observed receipt, never dispatch, repair or grade it."""
+    need(type(body) is bytes and 0<len(body)<=d.MAX_RESPONSE_BYTES,"Bounded receipt required")
+    data=json.loads(body.decode("utf8","strict"),object_pairs_hook=_pairs,
+                    parse_int=d.response_integer,parse_constant=_constant)
+    need(type(data) is dict and data.get("object")=="response" and
+         data.get("service_tier")=="default","Unsupported receipt tier")
+    replay=p.ReceiptReplay(bundle)
+    replay.next=p.ORDER.index(arm)
+    replay.admit(arm,count)
+    row=replay.receive(arm,data)
+    need(row["status"] in d.TERMINAL and row["response_id_sha256"] not in prior_hashes,
+         "Uncertain, mismatched or duplicate usage")
+    u=data["usage"]
+    inp=u["input_tokens_details"];out=u["output_tokens_details"]
+    need(set(inp)<= {"cached_tokens","cache_write_tokens","cache_write_tokens_details"}
+         and set(out)=={"reasoning_tokens"},"Unknown billed token category")
+    written=inp.get("cache_write_tokens",0)
+    details=inp.get("cache_write_tokens_details")
+    if details is None:
+        need(type(written) is int and written==0,"Missing cache write TTL")
+        w30=w12=0
+    else:
+        need(type(details) is dict and set(details)=={"ttl_30m_tokens","ttl_12h_tokens"},
+             "Unknown cache-write TTL category")
+        w30,w12=details["ttl_30m_tokens"],details["ttl_12h_tokens"]
+    i,o,cached=u["input_tokens"],u["output_tokens"],inp["cached_tokens"]
+    need(all(type(v) is int and v>=0 for v in (written,w30,w12)) and
+         w12==0 and w30==written and cached+written<=i,
+         "Unpriced or inconsistent cache usage")
+    amount=(Decimal(i-cached-written)*p.INPUT_RATE+Decimal(cached)*CACHE_READ_RATE+
+            Decimal(w30)*CACHE_WRITE_RATE+Decimal(o)*p.OUTPUT_RATE)/1000000
+    # No assertion that count endpoint bills at this rate; this is a
+    # conservative contingency, not a second observed charge.
+    count_allowance=Decimal(count)*COUNT_ALLOWANCE_RATE/1000000
+    row.update(cache_pricing_policy=CACHE_POLICY,cache_write_tokens=written,
+               cache_write_30m_tokens=w30,cache_write_12h_tokens=w12,
+               uncached_input_tokens=i-cached-written,
+               estimated_generation_cost_usd=str(amount),
+               count_request_contingency_usd=str(count_allowance),
+               estimated_total_with_count_contingency_micro_usd=_micro(amount+count_allowance))
+    need(row["estimated_total_with_count_contingency_micro_usd"]<=CACHE_RESERVE_MICRO,
+         "Cache-aware reserve exceeded")
+    return row
 
 
 def _date(text):
@@ -187,6 +247,77 @@ class LiveLedger(d.Ledger):
         self._claims.pop((arm,"COUNT"),None)
         return valid
 
+    @staticmethod
+    def _cache_event(c):
+        exists=c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='cache_accounting_reconciliation'").fetchone()
+        if not exists:return None
+        row=c.execute("SELECT event FROM cache_accounting_reconciliation WHERE id=1").fetchone()
+        need(row is not None,"Partial cache accounting event")
+        return json.loads(row["event"])
+
+    def reconcile_first_cache_receipt(self,expected_body_sha):
+        """One reviewed reconciliation of the first *received* cache receipt.
+
+        Never resend a request, never recover timeout/no-response/unknown
+        usage, never unlock another arm. Preserve old state in the same
+        transaction; reserve the remaining two slots before continuing.
+        """
+        self.recheck()
+        with self._tx() as (c,rows):
+            need(self._cache_event(c) is None,"Cache reconciliation already recorded")
+            first=rows[0]
+            need(first["arm"]==p.ORDER[0] and first["state"]=="UNKNOWN_GENERATION"
+                 and first["claim_sha"] is None and first["response_sha"] is None
+                 and all(r["state"]=="RESERVED_UNSENT" for r in rows[1:]),
+                 "Only first fully received cache receipt can be reconciled")
+            old=json.loads(first["receipt"])
+            need(old["status"]=="UNKNOWN_USAGE_HOLD_FULL_RESERVE" and old["usage"] is None,
+                 "Unexpected original rejection")
+            art=c.execute("SELECT * FROM response_artifacts WHERE arm=?",(first["arm"],)).fetchone()
+            need(art is not None and art["body_sha"]==expected_body_sha,"Exact prior response SHA required")
+            checked=priced_receipt(self.bundle,first["arm"],first["count"],art["body"])
+            need(checked["cache_write_tokens"]>0,"Not the known cache-write incompatibility")
+            charge=checked["estimated_total_with_count_contingency_micro_usd"]
+            need(charge+2*CACHE_RESERVE_MICRO<=d.CAP_MICRO,"Remaining cache-aware reserve exceeds approval")
+            event={"policy":CACHE_POLICY,"approval_sha256":self.approval_sha,
+                   "source_response_body_sha256":art["body_sha"],"original_row":dict(first),
+                   "original_slot_states":[r["state"] for r in rows],
+                   "original_reserved_micro_usd":sum(r["held_micro"] for r in rows),
+                   "new_receipt":checked,"remaining_slot_reserve_micro_usd":CACHE_RESERVE_MICRO,
+                   "prices":{"input":"0.10","cached":"0.01","30m_write":"0.125","output":"0.50",
+                             "count_contingency":"0.10"},
+                   "price_reference":"https://developers.openai.com/api/docs/guides/prompt-caching",
+                   "request_hashes_unchanged":True,"retries":0,"invoice_reconciled":False}
+            c.execute("CREATE TABLE cache_accounting_reconciliation(id INTEGER PRIMARY KEY CHECK(id=1),event TEXT NOT NULL)")
+            c.execute("INSERT INTO cache_accounting_reconciliation VALUES(1,?)",(d.render(event),))
+            c.execute("UPDATE slots SET state=?,response_sha=?,receipt=?,held_micro=0,accounted_micro=? WHERE arm=?",
+                      (checked["status"],checked["response_id_sha256"],d.render(checked),charge,first["arm"]))
+            c.execute("UPDATE slots SET held_micro=? WHERE state='RESERVED_UNSENT'",(CACHE_RESERVE_MICRO,))
+        return self.snapshot()
+
+    def settle_generation(self,arm,body):
+        with self._tx() as (c,_):
+            active=self._cache_event(c) is not None
+        if not active:return super().settle_generation(arm,body)
+        need(type(body) is bytes and 0<len(body)<=d.MAX_RESPONSE_BYTES,"Bounded response required")
+        with self._tx() as (c,rows):
+            current=self._claimed(c,arm,"GENERATION")
+            try:
+                checked=priced_receipt(self.bundle,arm,current["count"],body,
+                                      tuple(r["response_sha"] for r in rows if r["response_sha"]))
+                charge=checked["estimated_total_with_count_contingency_micro_usd"]
+                state=checked["status"];rh=checked["response_id_sha256"];held=0
+            except (ValueError,KeyError,TypeError,AttributeError,RuntimeError):
+                checked={"status":"UNKNOWN_USAGE_HOLD_FULL_RESERVE","usage":None,
+                         "cache_pricing_policy":CACHE_POLICY}
+                charge=0;state="UNKNOWN_GENERATION";rh=None;held=current["held_micro"]
+            c.execute("INSERT INTO response_artifacts VALUES(?,?,?,?)",
+                      (arm,body,digest(body),current["request_sha"]))
+            c.execute("UPDATE slots SET state=?,response_sha=?,receipt=?,held_micro=?,accounted_micro=?,claim_sha=NULL WHERE arm=?",
+                      (state,rh,d.render(checked),held,charge,arm))
+        self._claims.pop((arm,"GENERATION"),None)
+        return state in d.TERMINAL
+
     def snapshot(self):
         s=super().snapshot()
         s["mode"]=LIVE_MODE
@@ -201,6 +332,27 @@ class LiveLedger(d.Ledger):
         s["candidate_execution_authorized"]=False
         s.pop("model_launch_allowed")
         s["collection_authorized_only"]=True
+        with self._tx() as (c,rows):
+            event=self._cache_event(c)
+            if event:
+                need(event["policy"]==CACHE_POLICY and event["approval_sha256"]==self.approval_sha,
+                     "Cache reconciliation identity mismatch")
+                first=rows[0]
+                need(first["receipt"]==d.render(event["new_receipt"]) and first["state"] in d.TERMINAL,
+                     "Reconciled first receipt changed")
+                for r in rows:
+                    if r["state"] in d.TERMINAL:
+                        rec=json.loads(r["receipt"])
+                        need(rec["cache_pricing_policy"]==CACHE_POLICY and
+                             r["accounted_micro"]==rec["estimated_total_with_count_contingency_micro_usd"],
+                             "Cache-priced ledger mismatch")
+                    else:need(r["held_micro"]>=CACHE_RESERVE_MICRO,"Cache reserve missing")
+                s["cache_accounting_reconciliation"]=event
+                s["estimated_generation_cost_usd"]=str(sum((Decimal(json.loads(r["receipt"])["estimated_generation_cost_usd"])
+                       for r in rows if r["state"] in d.TERMINAL),Decimal(0)))
+                s["count_request_contingency_usd"]=str(sum((Decimal(json.loads(r["receipt"])["count_request_contingency_usd"])
+                       for r in rows if r["state"] in d.TERMINAL),Decimal(0)))
+                s["accounted_with_count_contingency_micro_usd"]=s.pop("reported_standard_token_estimate_micro_usd")
         return s
 
 
