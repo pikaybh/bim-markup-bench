@@ -65,7 +65,7 @@ def approval(root,sha,inputs):
     need(all(obj[k]==cfg[k] for k in ("organization","project")),"Provider routing mismatch")
     return obj
 
-def priced_receipt(inputs,arm,count,body,prior=()):
+def priced_receipt(inputs,arm,count,body,prior=(),*,input_cap=s.INPUT_CAP,output_cap=s.OUTPUT_CAP,reserve_micro=s.RESERVE_MICRO,source_sha=s.SOURCE_SHA):
     need(type(body) is bytes and 0<len(body)<=d.MAX_RESPONSE_BYTES,"Bounded response required")
     data=crud.loads(body)
     need(type(data) is dict and data.get("object")=="response" and
@@ -77,7 +77,7 @@ def priced_receipt(inputs,arm,count,body,prior=()):
     i,o,total=u["input_tokens"],u["output_tokens"],u["total_tokens"]
     cached,reasoning=inp["cached_tokens"],out["reasoning_tokens"]
     need(all(type(v) is int and v>=0 for v in (i,o,total,cached,reasoning)) and
-         type(count) is int and 0<count==i<=s.INPUT_CAP and o<=s.OUTPUT_CAP and
+         type(count) is int and 0<count==i<=input_cap and o<=output_cap and
          total==i+o and cached<=i and reasoning<=o,"Invalid usage/count")
     need(set(inp)<={"cached_tokens","cache_write_tokens","cache_write_tokens_details"} and
          set(out)=={"reasoning_tokens"},"Unknown billed category")
@@ -92,7 +92,7 @@ def priced_receipt(inputs,arm,count,body,prior=()):
     cost=(Decimal(i-cached-written)*p.INPUT_RATE+Decimal(cached)*live.CACHE_READ_RATE+
           Decimal(w30)*live.CACHE_WRITE_RATE+Decimal(o)*p.OUTPUT_RATE)/1000000
     allowance=Decimal(count)*live.COUNT_ALLOWANCE_RATE/1000000
-    charge=live._micro(cost+allowance);need(charge<=s.RESERVE_MICRO,"Reserve exceeded")
+    charge=live._micro(cost+allowance);need(charge<=reserve_micro,"Reserve exceeded")
     rec={"status":d.TERMINAL[1],"preflight_input_count":count,"response_id_sha256":rh,
          "usage":{"input_tokens":i,"output_tokens":o,"total_tokens":total,
                   "cached_tokens":cached,"reasoning_tokens":reasoning},
@@ -104,7 +104,7 @@ def priced_receipt(inputs,arm,count,body,prior=()):
         rec["status"]=d.TERMINAL[2];return rec
     base=inputs.bundle.base(arm)
     session=a.native_session("exact") if arm=="I_NATIVE" else a.FactorialDocument(
-        arm,inputs.source,source_sha=s.SOURCE_SHA,transport="exact")
+        arm,inputs.source,source_sha=source_sha,transport="exact")
     need(arm=="I_NATIVE" and base==b"" or arm!="I_NATIVE" and session.base==base,"Original base drift")
     try:
         items=data["output"];need(type(items) is list,"Output missing")
@@ -136,6 +136,7 @@ def priced_receipt(inputs,arm,count,body,prior=()):
 
 class Ledger(d.Ledger):
     order=s.ORDER;cap_micro=s.CAP_MICRO;reserve_micro=s.RESERVE_MICRO;manifest_sha=PIN
+    input_cap=s.INPUT_CAP
     def __init__(self,root,inputs,sha):
         self.root=root;self.inputs=inputs;self.approval_sha=sha
         self.approval=approval(root,sha,inputs)
@@ -168,7 +169,7 @@ class Ledger(d.Ledger):
             c.row_factory=sqlite3.Row
             row=c.execute("SELECT body FROM policy WHERE id=1").fetchone()
             need(row is not None and row[0]==self._policy_body(),"Claimed policy missing")
-            need(c.execute("SELECT COUNT(*) FROM slots").fetchone()[0]==3,"Claimed roster missing")
+            need(c.execute("SELECT COUNT(*) FROM slots").fetchone()[0]==len(self.order),"Claimed roster missing")
             c.execute("PRAGMA busy_timeout=10000");c.execute("PRAGMA journal_mode=WAL");c.execute("PRAGMA synchronous=FULL")
             return c
         except sqlite3.Error:
@@ -211,7 +212,7 @@ class Ledger(d.Ledger):
                 need(art is not None,"Count missing")
                 count=crud.loads(art["body"])
                 need(count.get("object")=="response.input_tokens" and type(count.get("input_tokens")) is int and
-                     count["input_tokens"]==r["count"] and 0<r["count"]<=s.INPUT_CAP,"Count mismatch")
+                     count["input_tokens"]==r["count"] and 0<r["count"]<=self.input_cap,"Count mismatch")
             if terminal:
                 art=c.execute("SELECT * FROM response_artifacts WHERE arm=?",(arm,)).fetchone()
                 rec=self._price(arm,r["count"],art["body"],seen)
@@ -228,7 +229,7 @@ class Ledger(d.Ledger):
             obj=crud.loads(raw)
             n=obj.get("input_tokens") if type(obj) is dict and obj.get("object")=="response.input_tokens" else None
         except (ValueError,UnicodeError,RecursionError):n=None
-        ok=type(n) is int and 0<n<=s.INPUT_CAP
+        ok=type(n) is int and 0<n<=self.input_cap
         with self._tx() as (c,_):
             r=self._claimed(c,arm,"COUNT")
             c.execute("INSERT INTO count_artifacts VALUES(?,?,?,?)",(arm,raw,digest(raw),r["count_sha"]))
