@@ -1,0 +1,333 @@
+{
+  "actual_count_calls": 9,
+  "actual_generation_calls": 9,
+  "additional_provider_calls": 0,
+  "approval_sha256": "e05c6e72553a7a5dbb14143d273952c674679112a33efac8ffb4de7b9330d7eb",
+  "cost": {
+    "count_contingency_usd": "0.1647638",
+    "generation_estimate_usd": "0.209829075",
+    "invoice_reconciled": false,
+    "remaining_reserve_micro_usd": 0,
+    "rounded_accounted_micro_usd": 374597
+  },
+  "generated_python_execution_authorized_by_collection": false,
+  "official_equivalence": false,
+  "order": [
+    "WIN-CRE-DIR-A-001/D_MANAGED",
+    "WIN-CRE-DIR-A-001/I_NATIVE",
+    "WIN-CRE-DIR-A-001/D_FULL",
+    "DOR-DEL-DIR-A-001/I_NATIVE",
+    "DOR-DEL-DIR-A-001/D_FULL",
+    "DOR-DEL-DIR-A-001/D_MANAGED",
+    "WIN-UPD-DIR-A-002/I_NATIVE",
+    "WIN-UPD-DIR-A-002/D_FULL",
+    "WIN-UPD-DIR-A-002/D_MANAGED"
+  ],
+  "publisher_identity_sha256": "f3b019611d5d83145dea98b5b31f2f1a6f3a8690b3b5b7886feff0e5b4b8bd12",
+  "retries": 0,
+  "scope_sha256": "ab6fb2800d7c442f42f4f0a985261fe7959d917c4e257097d16ed6eb84cf172d",
+  "screen_sha256": "25b082663a227ecb8db683065ddb989e9766a2407643bf0e5e4222b0386f8bfc",
+  "slots": {
+    "DOR-DEL-DIR-A-001/D_FULL": {
+      "count_body_sha256": "81cdb704eed74d7a20ba7000cdd894184ff5a77a7f82479680f0592f15b037b8",
+      "count_request_sha256": "bbbb575a457fa854d20ebedbb1db245faf6acabf0cdf9f42d1de5b5b11bfb9fb",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 173613,
+        "cache_write_tokens": 173613,
+        "count_request_contingency_usd": "0.0173616",
+        "estimated_generation_cost_usd": "0.022182425",
+        "estimated_total_with_count_contingency_micro_usd": 39545,
+        "preflight_input_count": 173616,
+        "response_id_sha256": "3d2ece50737ed5fa6a850fd8ac3590cf5f46f9d7978b969fcbd0d454aa51e9ca",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 1858,
+        "submission_sha256": "488348d21fb6fb6b37c2a11316257e44abfe094204d3e397225d9491c3e07af1",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 173616,
+          "output_tokens": 961,
+          "reasoning_tokens": 261,
+          "total_tokens": 174577
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "StandaloneGraphError",
+        "reason": "Other validation rejection",
+        "stage": "XML_VALIDATION"
+      },
+      "request_sha256": "ea71a09224a4ca4b92a21666e7afa1a3cfe43e34b1fc5fc7d56399afa5f6b552",
+      "response_body_sha256": "e378bbbb91a9bb2aeb1e7e66558b09fd61a412a876905420dd6ba3e880857f51",
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    "DOR-DEL-DIR-A-001/D_MANAGED": {
+      "count_body_sha256": "20d8bd6e0b9d27b39918c5311bd8148f204cefa17ac3893d03be70470b905f6b",
+      "count_request_sha256": "f79bd09d2751a8a9a857213332eaf67df354a8526b6172e9713e58d61f7a7db4",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 173547,
+        "cache_write_tokens": 173547,
+        "count_request_contingency_usd": "0.017355",
+        "estimated_generation_cost_usd": "0.021871675",
+        "estimated_total_with_count_contingency_micro_usd": 39227,
+        "final_sha256": "5bc892bdde141bd1691b51fcb8e6eeed9aaa1484ea075263f8c5e9b95b47cfe1",
+        "preflight_input_count": 173550,
+        "response_id_sha256": "5ce4d8f9e7f625bfbd40c068d931b72ca902b2cbe05c178a9bebef99dc3324e6",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 466,
+        "submission_sha256": "a0c55069097d0fac0205ae409b5466daecd7356d46934a8f91fc1602c859080d",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 173550,
+          "output_tokens": 356,
+          "reasoning_tokens": 145,
+          "total_tokens": 173906
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "2b613f0b606677a8d547f31eacf2d5751a2e9d194b69ef89c2ec27a6aa1575cf",
+      "response_body_sha256": "fbd2c70367b7949baf727c649ab55fae91ac6f54c70c3d9ede5dd9dcc385567f",
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "count_body_sha256": "66f937b4641ff27902fc2fc61c6b24da1c19b5e0a238c74712ec577a95441d69",
+      "count_request_sha256": "9576ac2bf0f47f588bdbae9953735f3ee8af3ba7cbb015be0b2e4669d7489146",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 173563,
+        "cache_write_tokens": 173563,
+        "count_request_contingency_usd": "0.0173566",
+        "estimated_generation_cost_usd": "0.022122175",
+        "estimated_total_with_count_contingency_micro_usd": 39479,
+        "preflight_input_count": 173566,
+        "response_id_sha256": "1ea079659eb3cd65cfae26fef99429cb09839f6685925cb5b3b4e01ba2165de9",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 1549,
+        "submission_sha256": "ecab409e5a10917d59d335edd11fd82716562ed49d361fd9ad884b614e066b9f",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 173566,
+          "output_tokens": 853,
+          "reasoning_tokens": 445,
+          "total_tokens": 174419
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "ImperativePreflightError",
+        "reason": "Unsafe dynamic attribute reflection or IFC attribute",
+        "stage": "PYTHON_PREFLIGHT"
+      },
+      "request_sha256": "5f096b1833cac8d38ccfa7b50fd176a97799d7d9010bc5f6f99f59c811a0e772",
+      "response_body_sha256": "f58417329a72ea2154b4ba334ab71854d1a2fc9b9892b2f543d14e61be893f08",
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    "WIN-CRE-DIR-A-001/D_FULL": {
+      "count_body_sha256": "0a2ebc004b2ada6ef497de2aa624712c42d1ec0f840d9bc8a6c8f3fee7bd5453",
+      "count_request_sha256": "ca5974dec5695371328dbe4400ed89586e7690d26a8087103eba94f0fbe15ed0",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 184612,
+        "cache_write_tokens": 184612,
+        "count_request_contingency_usd": "0.0184615",
+        "estimated_generation_cost_usd": "0.0239888",
+        "estimated_total_with_count_contingency_micro_usd": 42451,
+        "preflight_input_count": 184615,
+        "response_id_sha256": "1396217650f8510ac887acc1505576a4b1e711039054e2595e55fa5a6e522eef",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 3426,
+        "submission_sha256": "e984040fedd550b3ca619ae150a54e11b50403c8041acd3f563cc9f52e49438f",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 184615,
+          "output_tokens": 1824,
+          "reasoning_tokens": 680,
+          "total_tokens": 186439
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "StandaloneGraphError",
+        "reason": "BIM object cannot be hidden in resources",
+        "stage": "XML_VALIDATION"
+      },
+      "request_sha256": "3f984ebbc0a3a20a613d2c0cbf1567fa5c3b6f94be1fcedda93e0dd015d39ab9",
+      "response_body_sha256": "bb3c6fff055e41a2295d7ebf12de440e8bcbfd4bb750e367b891584f3319e16c",
+      "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+    },
+    "WIN-CRE-DIR-A-001/D_MANAGED": {
+      "count_body_sha256": "5257b3cd0ca1c9b1bbb8f74d5c2140288c1236478c5568d66f07a0818ffd3c73",
+      "count_request_sha256": "ffbd52d23275f4e82141f0ffd6109b2e432d39164c9d7f08a253e7aa88c6fb8a",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 184543,
+        "cache_write_tokens": 184543,
+        "count_request_contingency_usd": "0.0184546",
+        "estimated_generation_cost_usd": "0.023534675",
+        "estimated_total_with_count_contingency_micro_usd": 41990,
+        "preflight_input_count": 184546,
+        "response_id_sha256": "51eeb7622254990fc1ba39ac12dda14d6a72e57bd0e0fc74fc33d0bdcd7ff143",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 798,
+        "submission_sha256": "01c44bad941eb80db4c010d4aefae3a6b17f111963d96860a934d8d7aa258921",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 184546,
+          "output_tokens": 933,
+          "reasoning_tokens": 611,
+          "total_tokens": 185479
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "MarkupParseError",
+        "reason": "Other validation rejection",
+        "stage": "XML_VALIDATION"
+      },
+      "request_sha256": "638a3d520a26a7906a4306c731395582b49ea3765194f8463c02e65e15b72e69",
+      "response_body_sha256": "c9d55f7bf7f49db774f26be0f4eb75a3164497d7d8ff39f3cb5729d7a57b4287",
+      "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "count_body_sha256": "d548439f0c5a08d0c1a7763b091fd277f3520e4b4da1ddb5303d98c55aeec5d1",
+      "count_request_sha256": "70e7da407d25a8b0e7cb4cf3a46cc6e043af00bfb02645828ea62aebe28202ae",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 184562,
+        "cache_write_tokens": 184562,
+        "count_request_contingency_usd": "0.0184565",
+        "estimated_generation_cost_usd": "0.02374805",
+        "estimated_total_with_count_contingency_micro_usd": 42205,
+        "final_sha256": "e330a7196ea517fc734be65dfb380699f4704077ee086784c00732b9eb7cf017",
+        "preflight_input_count": 184565,
+        "response_id_sha256": "aa0eb2353d548bb9a06d0d3b14bd6661720e2838dba52e3b604fde3eb22af183",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 3646,
+        "submission_sha256": "1c73e21ee939382d41a6277bc9860bda50abcb0b7c5662feb0b0fb94935b1f72",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 184565,
+          "output_tokens": 1355,
+          "reasoning_tokens": 356,
+          "total_tokens": 185920
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "904c6a92e60f364af95380f9968f16aa0a64a5b6681c7c944c93b873efaaf56e",
+      "response_body_sha256": "8ac0a9cbfab5b77685d1ed6edfcc4494732ffbbe6a01b3c6ee2715264e99157d",
+      "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+    },
+    "WIN-UPD-DIR-A-002/D_FULL": {
+      "count_body_sha256": "9ac19ecefc6b6eae12112fb407f799866667a5755ec6689e24cef0e5f97fe3fe",
+      "count_request_sha256": "d603e1f048a0e1b7df3f7f6139be4ff7445c4bd62492573297cc00374b5c9f2c",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 191100,
+        "cache_write_tokens": 191100,
+        "count_request_contingency_usd": "0.0191103",
+        "estimated_generation_cost_usd": "0.0241693",
+        "estimated_total_with_count_contingency_micro_usd": 43280,
+        "final_sha256": "6a47f6c384770822e4d47dcc10da46769468f2540aca97649315166527159216",
+        "preflight_input_count": 191103,
+        "response_id_sha256": "28321fe7837dc097310f6e89c32caaee21ce8d5e4a1e06dc5e3e20d904ee017e",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 702,
+        "submission_sha256": "69a8a2b27a1ac7e559cc1903cd22522b01e50cfd8f36f2b094a2672ba89758a3",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 191103,
+          "output_tokens": 563,
+          "reasoning_tokens": 279,
+          "total_tokens": 191666
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "8b1c9bda17ca264f4d14f40055d24ac005c1af80f595e3bb302087ef973537f4",
+      "response_body_sha256": "fe84badc8eb7404ab4ae5b2c11da1b354d2f5c38c4e5f4350d0d449bcad1dbd2",
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    },
+    "WIN-UPD-DIR-A-002/D_MANAGED": {
+      "count_body_sha256": "0204ca2238cbd847035aee96b37020d317ccd7ff52dfbcace1f546a6a11edb06",
+      "count_request_sha256": "7d76ef148f18e78a21f256f2c9d088d32b5a83781cbe4e1442b94a0166176cff",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 191028,
+        "cache_write_tokens": 191028,
+        "count_request_contingency_usd": "0.0191031",
+        "estimated_generation_cost_usd": "0.0241038",
+        "estimated_total_with_count_contingency_micro_usd": 43207,
+        "final_sha256": "a2d2581274ea965c7447303d3d9dbc1785e9b2bfda3bfd05bf505462ae8af46f",
+        "preflight_input_count": 191031,
+        "response_id_sha256": "4f9d0ff548174a25c99daa732f969ff0c0c7798fa3bcb4975671376a51387a64",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 462,
+        "submission_sha256": "653dfd8cd980030484d817e1072e24e75562904a8056d07ea7881aad17a45f88",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 191031,
+          "output_tokens": 450,
+          "reasoning_tokens": 226,
+          "total_tokens": 191481
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "62326efa8c5f13442c8f7a36a252d7c5aa33c50c7bc04f6fd4d699475521961e",
+      "response_body_sha256": "6b68a5a87aef9f43a40369b29c2aac4cc787fc94dae51d74949552e6dc976b75",
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "count_body_sha256": "a65a7b778659ed4d85e1828e656159e56fa2c228556536cbc3dc257e0638b8ce",
+      "count_request_sha256": "357d69c7a7597ebf0c4fe2800c6b44dc6d0c231acf256e5b67a4f5762537a40f",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 191043,
+        "cache_write_tokens": 191043,
+        "count_request_contingency_usd": "0.0191046",
+        "estimated_generation_cost_usd": "0.024108175",
+        "estimated_total_with_count_contingency_micro_usd": 43213,
+        "final_sha256": "fabfad315049c86864bc9814f515510c566447db3949e76edf00d5a1b91abf7e",
+        "preflight_input_count": 191046,
+        "response_id_sha256": "4672281c6097172b06f11284229b12c189989416e2c3b493e52c0732f8fe8671",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 850,
+        "submission_sha256": "76c91bb3d645c086b1b9e1f3814dad88bff21c62f245d6f5129afaa0c5025f49",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 191046,
+          "output_tokens": 455,
+          "reasoning_tokens": 205,
+          "total_tokens": 191501
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "76de787a50e8cc4e1ed5fdfeebf697fa24080fc91337eb85fb16bec28997ad8e",
+      "response_body_sha256": "7d7118035a47d3ced44d7e265648b4b3c63976a1860b798dcbdbf356b2853c2f",
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    }
+  },
+  "status": "ACTUAL_FIRST3_9_SLOT_COLLECTION_VERIFIED"
+}
