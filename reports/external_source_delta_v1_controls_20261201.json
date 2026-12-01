@@ -1,0 +1,300 @@
+{
+  "historical_scores_changed": false,
+  "noop_pass": 9,
+  "point_add_pass": 9,
+  "policy": "external-source-defect-delta-v1",
+  "provider_calls": 0,
+  "source_count": 9,
+  "sources": {
+    "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18": {
+      "independent_point_add": {
+        "candidate_schema_findings": 2,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 2,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 2,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 2,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 2
+    },
+    "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b": {
+      "independent_point_add": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 3
+    },
+    "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb": {
+      "independent_point_add": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 3
+    },
+    "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf": {
+      "independent_point_add": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 3
+    },
+    "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348": {
+      "independent_point_add": {
+        "candidate_schema_findings": 4,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 4,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 4,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 4,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3",
+      "source_findings": 4
+    },
+    "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3": {
+      "independent_point_add": {
+        "candidate_schema_findings": 7,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 7,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 7,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 7,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 7
+    },
+    "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083": {
+      "independent_point_add": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 3
+    },
+    "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9": {
+      "independent_point_add": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 3,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 3,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3_ADD2",
+      "source_findings": 3
+    },
+    "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985": {
+      "independent_point_add": {
+        "candidate_schema_findings": 6,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 6,
+        "status": "PASS"
+      },
+      "noop": {
+        "candidate_schema_findings": 6,
+        "introduced_schema_findings": 0,
+        "model_launch_allowed": false,
+        "native_schema_validation_passed": false,
+        "official_tasks_scored": 0,
+        "original_ifc_used_to_reconstruct": false,
+        "policy": "external-source-defect-delta-v1",
+        "reopened_graph_equal": true,
+        "resolved_schema_findings": 0,
+        "source_required_for_audit_only": true,
+        "source_schema_findings": 6,
+        "status": "PASS"
+      },
+      "schema": "IFC4X3",
+      "source_findings": 6
+    }
+  },
+  "status": "PROSPECTIVE_SOURCE_ONLY_CONTROLS",
+  "target_data_read": false
+}

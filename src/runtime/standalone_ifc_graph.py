@@ -388,8 +388,8 @@ _STEP_REAL=re.compile(r"[-+]?(?:[0-9]+\.[0-9]*|\.[0-9]+)(?:[Ee][-+]?[0-9]+)?|"
                       r"[-+]?[0-9]+[Ee][-+]?[0-9]+")
 
 
-def _write_exact_native(model,path):
-    if model.schema_identifier!="IFC4X3":
+def _write_exact_native(model,path,*,force_exact=False):
+    if model.schema_identifier!="IFC4X3" and not force_exact:
         model.write(str(path))
         return
     # No original STEP text or model-supplied STEP is used. Native engine
