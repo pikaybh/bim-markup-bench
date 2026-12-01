@@ -134,7 +134,7 @@ def inspect_exact(cid,command,mounts,*,candidate):
     need(limits.get("nofile")== (64,64) and limits.get("fsize")== (33554432,33554432)
          and limits.get("core")== (0,0),"Unexpected ulimit")
 
-def isolated_run(command,mounts,*,candidate,wall_seconds):
+def isolated_run(command,mounts,*,candidate,wall_seconds,capture=None,events=None):
     name="bim-bench-own-crud-"+uuid.uuid4().hex[:16]
     cid=None
     try:
@@ -142,17 +142,25 @@ def isolated_run(command,mounts,*,candidate,wall_seconds):
         if candidate:args+=["--tmpfs=/output:rw,nosuid,nodev,noexec,size=64m"]
         args += [mount(path,target) for target,path in mounts.items()]
         args += ["--entrypoint=/usr/local/bin/python3",IMAGE_ID,*command]
+        if events is not None:events("CREATE_STARTED")
         created=_run(args,timeout=15)
         need(created.returncode==0,"Local container creation failed")
         cid=created.stdout.strip()
         need(re.fullmatch("[a-f0-9]{64}",cid),"Invalid container ID")
+        if events is not None:events("CREATED")
         inspect_exact(cid,command,mounts,candidate=candidate)
-        result=_limited_attach(cid,wall_seconds)
+        if events is not None:events("PRESTART_VERIFIED")
+        if events is not None:events("ATTACH_STARTED")
+        result=(_limited_attach(cid,wall_seconds) if capture is None else
+                _limited_attach(cid,wall_seconds,capture=capture))
+        if events is not None:events("ATTACH_RETURNED")
         need(result.returncode==0,"Isolated program failed")
         return result.stdout
     finally:
+        if events is not None:events("CLEANUP_STARTED")
         cleanup=_run(["docker","rm","--force",name],timeout=12)
         if cid is not None:need(cleanup.returncode==0,"Own container cleanup failed")
+        if events is not None:events("CLEANUP_CONFIRMED" if cleanup.returncode==0 else "CLEANUP_UNCONFIRMED")
         # No later grader call until this finally block has completed.
 
 def run_control(task_id,script,expected_script_sha):
