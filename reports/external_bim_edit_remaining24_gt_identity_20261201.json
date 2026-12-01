@@ -1,0 +1,65 @@
+{
+  "continuation_sha256": "9989f2950c36ad83181b1959439f98a966ddec64e3d69b199aa6793148aa5f62",
+  "provider_calls": 0,
+  "publisher_model_revision": "0ae510bd21865def4e2c6145c1244f01a1e3bcb9",
+  "reference_bytes_transferred_to_model": false,
+  "rows": [
+    {
+      "bytes": 121767,
+      "path": "simple/task003-create-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "b5eb431842aee686c82efa0a69a1623c7a2c891dd2117470900ed0767d8d2149",
+      "task_id": "SLB-CRE-SPA-A-001"
+    },
+    {
+      "bytes": 198437,
+      "path": "simple/04_gt.ifc",
+      "published_bytes_match": true,
+      "sha256": "c0cdf2edbb5b9e7974187c962450e4cc61ff8e8792c6c572d08bf22792394efc",
+      "task_id": "DOR-CRE-TOP-A-002"
+    },
+    {
+      "bytes": 145703,
+      "path": "simple/task009-create-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "e07a2a70d1cf49132120937706dc985d09023ac4be6efd8b0781fb2ada554f1a",
+      "task_id": "ROM-CRE-TOP-A-002"
+    },
+    {
+      "bytes": 130676,
+      "path": "simple/task004-create-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "f9add09414cccd497e774260d1b3742cc5cdf3c9340da76529258ac141ef45a5",
+      "task_id": "ROM-DEL-DIR-A-001"
+    },
+    {
+      "bytes": 131637,
+      "path": "simple/task005-create-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "0def01456fe07aeae0e2b75afef83e28dce4c6bf96c68ee8f84cb33691f0ead9",
+      "task_id": "COL-DEL-SPA-A-001"
+    },
+    {
+      "bytes": 129345,
+      "path": "simple/task004-update-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+      "task_id": "ROM-UPD-DIR-A-001"
+    },
+    {
+      "bytes": 129345,
+      "path": "simple/task004-update-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+      "task_id": "ROM-UPD-SPA-A-001"
+    },
+    {
+      "bytes": 159076,
+      "path": "simple/14_gt.ifc",
+      "published_bytes_match": true,
+      "sha256": "c01243d0218e5cd0e82b3bd4ba0e6c49ff3a6853bc5ad0690dc77989a72f844c",
+      "task_id": "ROM-UPD-TOP-A-003"
+    }
+  ],
+  "status": "REFERENCE_IFC_BYTE_IDENTITY_GRADER_ONLY"
+}

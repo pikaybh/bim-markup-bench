@@ -1,0 +1,765 @@
+{
+  "actual_generation_calls": 24,
+  "additional_provider_calls": 0,
+  "candidate_repair": false,
+  "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+  "failed": 19,
+  "limitations": [
+    "eight remaining original tasks, capacity-defined subset, not a representative sample",
+    "metadata-masked common observations",
+    "rejected submissions counted zero ITT, no native score",
+    "trusted host XML compiler vs isolated Python worker",
+    "official executable not reproduced"
+  ],
+  "metric_origin": "independent-reimplementation",
+  "official_equivalence": false,
+  "order": [
+    "SLB-CRE-SPA-A-001/I_NATIVE",
+    "SLB-CRE-SPA-A-001/D_FULL",
+    "SLB-CRE-SPA-A-001/D_MANAGED",
+    "DOR-CRE-TOP-A-002/D_FULL",
+    "DOR-CRE-TOP-A-002/D_MANAGED",
+    "DOR-CRE-TOP-A-002/I_NATIVE",
+    "ROM-CRE-TOP-A-002/D_MANAGED",
+    "ROM-CRE-TOP-A-002/I_NATIVE",
+    "ROM-CRE-TOP-A-002/D_FULL",
+    "ROM-DEL-DIR-A-001/D_FULL",
+    "ROM-DEL-DIR-A-001/D_MANAGED",
+    "ROM-DEL-DIR-A-001/I_NATIVE",
+    "COL-DEL-SPA-A-001/D_MANAGED",
+    "COL-DEL-SPA-A-001/I_NATIVE",
+    "COL-DEL-SPA-A-001/D_FULL",
+    "ROM-UPD-DIR-A-001/D_FULL",
+    "ROM-UPD-DIR-A-001/D_MANAGED",
+    "ROM-UPD-DIR-A-001/I_NATIVE",
+    "ROM-UPD-SPA-A-001/D_MANAGED",
+    "ROM-UPD-SPA-A-001/I_NATIVE",
+    "ROM-UPD-SPA-A-001/D_FULL",
+    "ROM-UPD-TOP-A-003/I_NATIVE",
+    "ROM-UPD-TOP-A-003/D_FULL",
+    "ROM-UPD-TOP-A-003/D_MANAGED"
+  ],
+  "passed": 1,
+  "reference_identity_sha256": "2fb189a6f3b37ebb103416a50605d9810ae573c77e1b09423d3d0f6a7ed9dc58",
+  "results": {
+    "COL-DEL-SPA-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "91e2a0795f00d5b78bd809feb4150a2e663577c960a538e16f9f49b4af403dcb",
+        "slot": "COL-DEL-SPA-A-001/D_FULL",
+        "source_sha256": "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 167455,
+        "output_tokens": 1129,
+        "reasoning_tokens": 860,
+        "total_tokens": 168584
+      }
+    },
+    "COL-DEL-SPA-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "24f27b3c54f2c79449ad3f322ce2c1fac28d44cad6de82f54e279a0805a115a2",
+        "slot": "COL-DEL-SPA-A-001/D_MANAGED",
+        "source_sha256": "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Other validation rejection",
+          "stage": "EXACT_ENVELOPE"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 167379,
+        "output_tokens": 359,
+        "reasoning_tokens": 307,
+        "total_tokens": 167738
+      }
+    },
+    "COL-DEL-SPA-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "6904e653eafb637ef44ce2933243823e8655f59b773bea5ff2d4b254dc2b5217",
+        "response_body_sha256": "43ff2a87af44fd11410f9718f3495b917bd2eb926c24208fb27c0aef6df3aaa8",
+        "slot": "COL-DEL-SPA-A-001/I_NATIVE",
+        "source_sha256": "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": true,
+        "itt_score": 1.0,
+        "native_score": {
+          "failure_codes": [],
+          "final_score": 1.0,
+          "geometry": 1.0,
+          "ground_truth_ifc_sha256": "0def01456fe07aeae0e2b75afef83e28dce4c6bf96c68ee8f84cb33691f0ead9",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 1.0,
+          "strict_pass": true,
+          "topology": 1.0
+        },
+        "result_ifc_sha256": "3152afeb5eb8d3c254d086a11409dcc23873a891556b979372c72513df6dc1c9",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": true
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 167401,
+        "output_tokens": 528,
+        "reasoning_tokens": 367,
+        "total_tokens": 167929
+      }
+    },
+    "DOR-CRE-TOP-A-002/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "05e8c1cfc96c0eac8acc8b3e44cfe910ee1008ba32b6e06d1cfdc2f5cfc7422a",
+        "slot": "DOR-CRE-TOP-A-002/D_FULL",
+        "source_sha256": "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 243726,
+        "output_tokens": 1421,
+        "reasoning_tokens": 797,
+        "total_tokens": 245147
+      }
+    },
+    "DOR-CRE-TOP-A-002/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "68c36bd3c8d410a0045e491fa7d94acc9be8a2f30742074579424dd7b06bceac",
+        "response_body_sha256": "59b4abdf0aa7c436eca403d658549e9f30f2051b54e1cddf85a76ad14cf5b559",
+        "slot": "DOR-CRE-TOP-A-002/D_MANAGED",
+        "source_sha256": "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "CompilerError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 243656,
+        "output_tokens": 551,
+        "reasoning_tokens": 404,
+        "total_tokens": 244207
+      }
+    },
+    "DOR-CRE-TOP-A-002/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "5dce38e4017e15d9e1ae1d26ac3963bc3a641715b6105c44a3683d5a511bf5b8",
+        "response_body_sha256": "c41d4d1bc64c9db11211126f828bcb65aa4f024a7db8a857cae9cab0b2e0c1ab",
+        "slot": "DOR-CRE-TOP-A-002/I_NATIVE",
+        "source_sha256": "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "TextSubmissionBlocked",
+        "generated_python_executed": false,
+        "itt_score": null,
+        "native_score": null,
+        "stage": "ISOLATED_PYTHON",
+        "status": "UNRESOLVED",
+        "strict_itt": null
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 243673,
+        "output_tokens": 1436,
+        "reasoning_tokens": 693,
+        "total_tokens": 245109
+      }
+    },
+    "ROM-CRE-TOP-A-002/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "6930b25b994dff632b9ed5cbc6626d23d7c92a5cc6166ed1c25b71aff129e388",
+        "response_body_sha256": "a4dd648dc2c21410d1f526bf64ed16f4bad2b7c2379b3ee7304fc7815869ddae",
+        "slot": "ROM-CRE-TOP-A-002/D_FULL",
+        "source_sha256": "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "StandaloneGraphError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 180338,
+        "output_tokens": 1547,
+        "reasoning_tokens": 709,
+        "total_tokens": 181885
+      }
+    },
+    "ROM-CRE-TOP-A-002/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "907ee872625332b656afb2dc4dcd7c83c24cc5d4ad8e91e32800112b33cc329f",
+        "response_body_sha256": "f67da003b132401b36049bfd9327ecbea94eab5bc3afce046dafe7f65a42089e",
+        "slot": "ROM-CRE-TOP-A-002/D_MANAGED",
+        "source_sha256": "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "CompilerError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 180275,
+        "output_tokens": 734,
+        "reasoning_tokens": 606,
+        "total_tokens": 181009
+      }
+    },
+    "ROM-CRE-TOP-A-002/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "7cfcf27c457c7bfead055a134e790243c1cb656ea09f32a3d18c9128b00b25e3",
+        "response_body_sha256": "94e8bca65c9f85960d20d27c7c8449268c33a16acf909599b42d79b9deff642e",
+        "slot": "ROM-CRE-TOP-A-002/I_NATIVE",
+        "source_sha256": "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "TextSubmissionBlocked",
+        "generated_python_executed": false,
+        "itt_score": null,
+        "native_score": null,
+        "stage": "ISOLATED_PYTHON",
+        "status": "UNRESOLVED",
+        "strict_itt": null
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 180291,
+        "output_tokens": 1106,
+        "reasoning_tokens": 681,
+        "total_tokens": 181397
+      }
+    },
+    "ROM-DEL-DIR-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "54b73115b80d070e1c3350aa560523ee257038e9e8dcf87753e73bf2a5d950db",
+        "response_body_sha256": "3f8b228528545ad0c0b45eba32e2d6d5c6b026bd0f9f78b91c8ecc9428e84e95",
+        "slot": "ROM-DEL-DIR-A-001/D_FULL",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "StandaloneGraphError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170171,
+        "output_tokens": 1519,
+        "reasoning_tokens": 412,
+        "total_tokens": 171690
+      }
+    },
+    "ROM-DEL-DIR-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "412da19f5e85a513fe09d3eb3f7c39b2cea7b3e9527e4ae868f1c00d8cbaa17b",
+        "response_body_sha256": "cc67fe14ccced02bd35ef146b08e245d4ec3ad959216020a3d502df08cf81b6a",
+        "slot": "ROM-DEL-DIR-A-001/D_MANAGED",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "CompilerError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170103,
+        "output_tokens": 657,
+        "reasoning_tokens": 263,
+        "total_tokens": 170760
+      }
+    },
+    "ROM-DEL-DIR-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "71addc8ad9df0923cd2fbb825539c6398a058907937764a76687d5711113a4b8",
+        "response_body_sha256": "b83a321679c46b4934ada6882294bac7a327950a9861486452431cbefcb06e70",
+        "slot": "ROM-DEL-DIR-A-001/I_NATIVE",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "TextSubmissionBlocked",
+        "generated_python_executed": false,
+        "itt_score": null,
+        "native_score": null,
+        "stage": "ISOLATED_PYTHON",
+        "status": "UNRESOLVED",
+        "strict_itt": null
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170122,
+        "output_tokens": 1198,
+        "reasoning_tokens": 636,
+        "total_tokens": 171320
+      }
+    },
+    "ROM-UPD-DIR-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "1d91ca93560160cdfa8d831fcdb5cadfd71b8fd27a4b1d3f1f704d533b04db32",
+        "slot": "ROM-UPD-DIR-A-001/D_FULL",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Anchor includes withheld record",
+          "stage": "VISIBLE_ANCHOR"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170154,
+        "output_tokens": 2802,
+        "reasoning_tokens": 329,
+        "total_tokens": 172956
+      }
+    },
+    "ROM-UPD-DIR-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "b476856b0dbdc1080f2cd1712d580bad919dcd538b8962fb003c970925f65de5",
+        "slot": "ROM-UPD-DIR-A-001/D_MANAGED",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "MarkupParseError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170086,
+        "output_tokens": 709,
+        "reasoning_tokens": 259,
+        "total_tokens": 170795
+      }
+    },
+    "ROM-UPD-DIR-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "bf0f0441451e43a6d0f18879dfbddfbf49abc842d0e2c9f6cf718badde98c582",
+        "slot": "ROM-UPD-DIR-A-001/I_NATIVE",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "ImperativePreflightError",
+          "reason": "Unsafe dynamic attribute reflection or IFC attribute",
+          "stage": "PYTHON_PREFLIGHT"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170105,
+        "output_tokens": 1408,
+        "reasoning_tokens": 623,
+        "total_tokens": 171513
+      }
+    },
+    "ROM-UPD-SPA-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "72eff96a5ae4d051d01d415a970f5507cf3f7d82a032880b6cd2230f4ff310eb",
+        "slot": "ROM-UPD-SPA-A-001/D_FULL",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170069,
+        "output_tokens": 956,
+        "reasoning_tokens": 646,
+        "total_tokens": 171025
+      }
+    },
+    "ROM-UPD-SPA-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "b84978e78d9dee9df2ead10253be2f9991a2c5c0489a405de8e0638fa4a0bd34",
+        "slot": "ROM-UPD-SPA-A-001/D_MANAGED",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "MarkupParseError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170001,
+        "output_tokens": 842,
+        "reasoning_tokens": 441,
+        "total_tokens": 170843
+      }
+    },
+    "ROM-UPD-SPA-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "cfa46eac50e4e5c8f8dd39b950aff645702369ade297ed96d129a235d50563bf",
+        "response_body_sha256": "bd9c74f378f30a62e34e12bee6decc07038fb360a95ca632c207082ddd5906c8",
+        "slot": "ROM-UPD-SPA-A-001/I_NATIVE",
+        "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": true,
+        "itt_score": 0.9377777777777778,
+        "native_score": {
+          "failure_codes": [
+            "IFC_TOPOLOGY_DIFFERENCE"
+          ],
+          "final_score": 0.9377777777777778,
+          "geometry": 1.0,
+          "ground_truth_ifc_sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 1.0,
+          "strict_pass": false,
+          "topology": 0.8133333333333332
+        },
+        "result_ifc_sha256": "e484911fbefcea506b213b9b20acb303fb1df9c3b52794921abe992e46674194",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 170020,
+        "output_tokens": 1123,
+        "reasoning_tokens": 657,
+        "total_tokens": 171143
+      }
+    },
+    "ROM-UPD-TOP-A-003/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "eb1a6127652938105ba3940d5b3d822109a3af6accdfdb460b24e1dcebe3bcd2",
+        "response_body_sha256": "6feb5944d7200eefef45ab88e3c4a805a436a84ef8528c73637809788d2dae1e",
+        "slot": "ROM-UPD-TOP-A-003/D_FULL",
+        "source_sha256": "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "StandaloneGraphError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 193404,
+        "output_tokens": 554,
+        "reasoning_tokens": 324,
+        "total_tokens": 193958
+      }
+    },
+    "ROM-UPD-TOP-A-003/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "f255e258515aa07ea8722457569ca887d997ea46d67e0837f72387f8472c4642",
+        "response_body_sha256": "b0227ceb2cbe4027a64000ca4f0a8096a3f3b6745eb985519cec2fe8a608b62f",
+        "slot": "ROM-UPD-TOP-A-003/D_MANAGED",
+        "source_sha256": "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "CompilerError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 193336,
+        "output_tokens": 514,
+        "reasoning_tokens": 282,
+        "total_tokens": 193850
+      }
+    },
+    "ROM-UPD-TOP-A-003/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "4463f718b5a134aeb0a857bcd0ecc38659f23b68554aeab41d429844b5b9c2a4",
+        "response_body_sha256": "376a7c837e409bbeaa7c52bc8f2ac3ce3fdf38cb5fe6841fce6c59d7e592dca7",
+        "slot": "ROM-UPD-TOP-A-003/I_NATIVE",
+        "source_sha256": "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": true,
+        "itt_score": 0.7666666666666666,
+        "native_score": {
+          "failure_codes": [
+            "IFC_TOPOLOGY_DIFFERENCE"
+          ],
+          "final_score": 0.7666666666666666,
+          "geometry": 1.0,
+          "ground_truth_ifc_sha256": "c01243d0218e5cd0e82b3bd4ba0e6c49ff3a6853bc5ad0690dc77989a72f844c",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 1.0,
+          "strict_pass": false,
+          "topology": 0.3
+        },
+        "result_ifc_sha256": "b2025931a1b0e53fe939aa8251275127de1e69ad1d9e1083f6632778bb699bde",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 193355,
+        "output_tokens": 694,
+        "reasoning_tokens": 550,
+        "total_tokens": 194049
+      }
+    },
+    "SLB-CRE-SPA-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "5a47ecdf0c225a50e8adc507380e4f47a7959b8e5b5ba151cd972847b6197c4b",
+        "slot": "SLB-CRE-SPA-A-001/D_FULL",
+        "source_sha256": "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 151228,
+        "output_tokens": 1374,
+        "reasoning_tokens": 559,
+        "total_tokens": 152602
+      }
+    },
+    "SLB-CRE-SPA-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": null,
+        "response_body_sha256": "f840a656a9823de6035298c579c13cab8a3d6bd7307bb59228a60cff62460d28",
+        "slot": "SLB-CRE-SPA-A-001/D_MANAGED",
+        "source_sha256": "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Other validation rejection",
+          "stage": "EXACT_ENVELOPE"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 151169,
+        "output_tokens": 557,
+        "reasoning_tokens": 493,
+        "total_tokens": 151726
+      }
+    },
+    "SLB-CRE-SPA-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+        "final_sha256": "8948506020bdd72522a79e277e3c0862a265721c4c0bb74f3913246bba130a2a",
+        "response_body_sha256": "ee1289d99b88040f19097536a96897a2da45980f548f896c767a510613a9aef4",
+        "slot": "SLB-CRE-SPA-A-001/I_NATIVE",
+        "source_sha256": "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "TextSubmissionBlocked",
+        "generated_python_executed": false,
+        "itt_score": null,
+        "native_score": null,
+        "stage": "ISOLATED_PYTHON",
+        "status": "UNRESOLVED",
+        "strict_itt": null
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 151179,
+        "output_tokens": 832,
+        "reasoning_tokens": 497,
+        "total_tokens": 152011
+      }
+    }
+  },
+  "retries": 0,
+  "reviewed_native_script_sha256": {
+    "COL-DEL-SPA-A-001/I_NATIVE": "6904e653eafb637ef44ce2933243823e8655f59b773bea5ff2d4b254dc2b5217",
+    "DOR-CRE-TOP-A-002/I_NATIVE": "5dce38e4017e15d9e1ae1d26ac3963bc3a641715b6105c44a3683d5a511bf5b8",
+    "ROM-CRE-TOP-A-002/I_NATIVE": "7cfcf27c457c7bfead055a134e790243c1cb656ea09f32a3d18c9128b00b25e3",
+    "ROM-DEL-DIR-A-001/I_NATIVE": "71addc8ad9df0923cd2fbb825539c6398a058907937764a76687d5711113a4b8",
+    "ROM-UPD-SPA-A-001/I_NATIVE": "cfa46eac50e4e5c8f8dd39b950aff645702369ade297ed96d129a235d50563bf",
+    "ROM-UPD-TOP-A-003/I_NATIVE": "4463f718b5a134aeb0a857bcd0ecc38659f23b68554aeab41d429844b5b9c2a4",
+    "SLB-CRE-SPA-A-001/I_NATIVE": "8948506020bdd72522a79e277e3c0862a265721c4c0bb74f3913246bba130a2a"
+  },
+  "scope_sha256": "4359f4713788d48293cbedb651f2785203cca5d46b82e5d83e8f965fa115e86c",
+  "status": "ACTUAL_REMAINING24_EXTERNAL_EVALUATION",
+  "unresolved": 4
+}
