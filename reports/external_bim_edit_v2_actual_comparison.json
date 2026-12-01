@@ -1,0 +1,784 @@
+{
+  "by_arm": {
+    "D_FULL": {
+      "strict_success_change_lower": 0.0,
+      "strict_success_change_upper": 0.0,
+      "strict_transitions": {
+        "fail->fail": 11
+      },
+      "v1": {
+        "input_tokens": 1995879,
+        "mean_itt_score_lower": 0.0,
+        "mean_itt_score_upper": 0.0,
+        "native_ifc_outputs": 0,
+        "output_tokens": 14650,
+        "reasoning_tokens": 5856,
+        "slots": 11,
+        "statuses": {
+          "SUBMISSION_REJECTED": 7,
+          "XML_COMPILER_REJECTED": 4
+        },
+        "strict_fail": 11,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 2010529,
+        "unknown_composite_scores": 0
+      },
+      "v2": {
+        "input_tokens": 2015723,
+        "mean_itt_score_lower": 0.04852706924068304,
+        "mean_itt_score_upper": 0.04852706924068304,
+        "native_ifc_outputs": 1,
+        "output_tokens": 14286,
+        "reasoning_tokens": 7232,
+        "scored": 1,
+        "slots": 11,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 1,
+          "SUBMISSION_REJECTED_OR_INCOMPLETE": 7,
+          "XML_COMPILER_REJECTED": 3
+        },
+        "strict_fail": 11,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 2030009
+      }
+    },
+    "D_MANAGED": {
+      "strict_success_change_lower": 0.0,
+      "strict_success_change_upper": 0.0,
+      "strict_transitions": {
+        "fail->fail": 9,
+        "pass->pass": 2
+      },
+      "v1": {
+        "input_tokens": 1995132,
+        "mean_itt_score_lower": 0.18181818181818182,
+        "mean_itt_score_upper": 0.18181818181818182,
+        "native_ifc_outputs": 2,
+        "output_tokens": 6662,
+        "reasoning_tokens": 4037,
+        "slots": 11,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 2,
+          "SUBMISSION_REJECTED": 5,
+          "XML_COMPILER_REJECTED": 4
+        },
+        "strict_fail": 9,
+        "strict_pass": 2,
+        "strict_success_lower": 0.18181818181818182,
+        "strict_success_upper": 0.18181818181818182,
+        "strict_unresolved": 0,
+        "total_tokens": 2001794,
+        "unknown_composite_scores": 0
+      },
+      "v2": {
+        "input_tokens": 2014976,
+        "mean_itt_score_lower": 0.18181818181818182,
+        "mean_itt_score_upper": 0.18181818181818182,
+        "native_ifc_outputs": 3,
+        "output_tokens": 7776,
+        "reasoning_tokens": 4736,
+        "scored": 3,
+        "slots": 11,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 3,
+          "SUBMISSION_REJECTED_OR_INCOMPLETE": 3,
+          "XML_COMPILER_REJECTED": 5
+        },
+        "strict_fail": 9,
+        "strict_pass": 2,
+        "strict_success_lower": 0.18181818181818182,
+        "strict_success_upper": 0.18181818181818182,
+        "strict_unresolved": 0,
+        "total_tokens": 2022752
+      }
+    },
+    "I_NATIVE": {
+      "strict_success_change_lower": -0.2727272727272727,
+      "strict_success_change_upper": 0.09090909090909091,
+      "strict_transitions": {
+        "fail->fail": 5,
+        "fail->pass": 1,
+        "pass->pass": 1,
+        "unresolved->fail": 4
+      },
+      "v1": {
+        "input_tokens": 1995323,
+        "mean_itt_score_lower": 0.2981999580408068,
+        "mean_itt_score_upper": 0.6618363216771704,
+        "native_ifc_outputs": 5,
+        "output_tokens": 10988,
+        "reasoning_tokens": 5710,
+        "slots": 11,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 5,
+          "SUBMISSION_REJECTED": 2,
+          "UNRESOLVED": 4
+        },
+        "strict_fail": 6,
+        "strict_pass": 1,
+        "strict_success_lower": 0.09090909090909091,
+        "strict_success_upper": 0.45454545454545453,
+        "strict_unresolved": 4,
+        "total_tokens": 2006311,
+        "unknown_composite_scores": 4
+      },
+      "v2": {
+        "input_tokens": 2015167,
+        "mean_itt_score_lower": 0.5647498165704119,
+        "mean_itt_score_upper": 0.5647498165704119,
+        "native_ifc_outputs": 8,
+        "output_tokens": 11276,
+        "reasoning_tokens": 7168,
+        "scored": 8,
+        "slots": 11,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 8,
+          "NATIVE_TIME_LIMIT": 1,
+          "PYTHON_CANDIDATE_EXCEPTION": 2
+        },
+        "strict_fail": 9,
+        "strict_pass": 2,
+        "strict_success_lower": 0.18181818181818182,
+        "strict_success_upper": 0.18181818181818182,
+        "strict_unresolved": 0,
+        "total_tokens": 2026443
+      }
+    }
+  },
+  "candidate_repair": false,
+  "collection_sha256": "f99f2547379400282b5705f47e095f475df83b803c70953b3424957fce2a24aa",
+  "cost": {
+    "count_contingency_usd": "0.6045866",
+    "generation_estimate_usd": "0.772399775",
+    "held_micro_usd": 0,
+    "invoice_reconciled": false,
+    "rounded_accounted_micro_usd": 1377000
+  },
+  "heldout": false,
+  "historical_result_sha256": "e25cf0d03cc3a531d062f3fab2c4516390214d31b3aea7dd7977040137c5dab9",
+  "limitations": [
+    "same 11 development tasks, not held-out",
+    "bundled guide/compiler/diagnostic changes; V1 unresolved retained",
+    "V2 common final output cap, different native vs XML time policy",
+    "independent evaluator not official",
+    "confirmed candidate exceptions counted as pipeline failures; ambiguous worker/export outcomes unresolved"
+  ],
+  "manifest_sha256": "71d371e14789f35991a929ba43645536b957fd50849bd23258c800c5a598029e",
+  "native_report_sha256": "a9cf1e2c0a53a0be96b8b437dd1b53f3b610aa187e4ecbcb5a44e1244d1073d8",
+  "official_equivalence": false,
+  "paired_strict_comparisons": {
+    "D_FULL_vs_I_NATIVE": {
+      "b_only": 2,
+      "tie_fail": 9
+    },
+    "D_MANAGED_vs_D_FULL": {
+      "a_only": 2,
+      "tie_fail": 9
+    },
+    "D_MANAGED_vs_I_NATIVE": {
+      "a_only": 1,
+      "b_only": 1,
+      "tie_fail": 8,
+      "tie_pass": 1
+    }
+  },
+  "provider_calls_new": 0,
+  "results": {
+    "COL-DEL-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "492011cff0406a4256018fab8f03d5c045c618e4eb8e7429e7bae19de6a1de41"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "COL-DEL-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "COL-DEL-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "59c53f1636c45109d78527022619fae4b5107177c6a76d3f6da83a3fb59f2f23",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "0def01456fe07aeae0e2b75afef83e28dce4c6bf96c68ee8f84cb33691f0ead9",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 129268,
+      "result_ifc_sha256": "98cfca71adbef781fc93a1d21823a32e379ecbcf3888578249ce4fd1b25c2312",
+      "reviewed_script_sha256": "7021bd974693f420db13562f883bd49dfac9b89118a6d9e0c3f2768ca382278d",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "DOR-CRE-TOP-A-002/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "DOR-CRE-TOP-A-002/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 0.0,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_NOT_FOUND",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.0,
+        "geometry": 0.0,
+        "ground_truth_ifc_sha256": "c0cdf2edbb5b9e7974187c962450e4cc61ff8e8792c6c572d08bf22792394efc",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.0,
+        "strict_pass": false,
+        "topology": 0.0
+      },
+      "result_bytes": 191754,
+      "result_ifc_sha256": "28441f5ecc7075c73a252214be38f1edb927a3f5b22066983ace3f72d094dae7",
+      "route": "EXTENDED_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false
+    },
+    "DOR-CRE-TOP-A-002/I_NATIVE": {
+      "attempt_sha256": "e844291c970d0a7c62421808f3d6b9e42fd7c5caff731e70e4bca74616b2a305",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.2117074671138817,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.2117074671138817,
+        "geometry": 0.024408115627359478,
+        "ground_truth_ifc_sha256": "c0cdf2edbb5b9e7974187c962450e4cc61ff8e8792c6c572d08bf22792394efc",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.2857142857142857,
+        "strict_pass": false,
+        "topology": 0.32499999999999996
+      },
+      "result_bytes": 184903,
+      "result_ifc_sha256": "cb1029d6496982b828113227fb6476a9b628c6986ddc66965597495ca56eedd4",
+      "reviewed_script_sha256": "059b21314f3bcb4cd063fb3e3211878659260d329d52cb0efb4e0d93e85eb1da",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "DOR-DEL-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "VISIBLE_ANCHOR_MISMATCH",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "a270b683ba1bb1449ae978b46ba6ff1e6da233f7e62c48d2962e2046f179973f"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "DOR-DEL-DIR-A-001/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "6ad0feb3ad48a617536bead80908f76103e6888c57a48cd98fd6716ddd76f504",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 134485,
+      "result_ifc_sha256": "22d875e13e6e85c598bd58d9fe99c59acb6279a1f68005477a64578e27b4b043",
+      "route": "LEGACY_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "2358f310b252e95a807e345ea226b9c44d2726a17eae7e4b712eeeb6efd71eae",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "6ad0feb3ad48a617536bead80908f76103e6888c57a48cd98fd6716ddd76f504",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 131867,
+      "result_ifc_sha256": "d78a038e0fa5f15e6212940124f8a97b444d95d8c95e33286573e7bc5ae4760c",
+      "reviewed_script_sha256": "52b05fba8ec586c4eb6180b17d16159fdc8e3d94b4f9bddedbd3ee5f8bdd02e6",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-CRE-TOP-A-002/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "MISSING_REFERENCE_OR_FIELD",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-CRE-TOP-A-002/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "fc24ef819502de4151cb92d31597290d1534e0332f9109a497927fe1f23290f9"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-CRE-TOP-A-002/I_NATIVE": {
+      "attempt_sha256": "8a73e0770067b7010e7f5e9f11490894c6ca49e88493a126daf78bebe9f30618",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "f5f958bb399ae2a1fc50a5427a13842f874688564ed6b9c817faccd12b15f8ae",
+      "status": "PYTHON_CANDIDATE_EXCEPTION",
+      "strict_itt": false,
+      "traceback_exception": "AttributeError",
+      "worker_status": "ISOLATED_NONZERO_EXIT"
+    },
+    "ROM-DEL-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "46f2b9c0e0b41dfe3a132f993768a412aa211648f1a76e13acb6141b8c4c0921"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-DEL-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "819730143334af2374793b6896f6d4a30eee1a0bf3b76c94751d4ba9a56c1e51"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-DEL-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "776a149625d9438a6f12e6bb5f1f879b885b0be8da303489ba75478898b418eb",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.7666666666666666,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.7666666666666666,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "f9add09414cccd497e774260d1b3742cc5cdf3c9340da76529258ac141ef45a5",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 0.7999999999999999
+      },
+      "result_bytes": 128287,
+      "result_ifc_sha256": "6e21d2910b3ebda0dcdccc7a4d5988d9af41a90496fd322b50e84281fa48a9e9",
+      "reviewed_script_sha256": "095fb7f1256520632c56e3ed92c3431dac8a87fafa41a719da82170e4eece2bc",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "OTHER",
+        "error_type": "MarkupParseError",
+        "message_sha256": "38b10ab7dce67419fbeb9ce4bb96979e5f9d23eeb1acd8a44889eb501a888ee9"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "b4d2f063240f3eb206bf732e475bc72515b0040e34a6a6add6874bee3d5839c6",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.9913580246913579,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE"
+        ],
+        "final_score": 0.9913580246913579,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": false,
+        "topology": 0.9740740740740741
+      },
+      "result_bytes": 126174,
+      "result_ifc_sha256": "f1543554f14644682b337eb55d42705969a71f3d9aaa73ea65070ff7fb06c85c",
+      "reviewed_script_sha256": "afc4d21923f3374e50bfc73807fc115b30dac03f6b89010f2711c006bf9146ad",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "f988727f1931171c781c98405349dfef35a6df14500af98c7d5bb869e284bfab"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "f62bc8f63bbf7ea2aae3eb8d4a297b2c13ca64b3b0703b2b6a0a957c13f4149e",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.972,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE"
+        ],
+        "final_score": 0.972,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": false,
+        "topology": 0.9159999999999999
+      },
+      "result_bytes": 125983,
+      "result_ifc_sha256": "dbcf4ec7996d3b6dc1ad3f6f7b4a6b2c92bf32f7b6003bfb8f9fd2ed677a4ceb",
+      "reviewed_script_sha256": "f0c870adcd7e53f96b1ad586aac00a63e74059ef10a96a4efaf1f14d2a169288",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-TOP-A-003/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "047c19fe36e3cccccef7625233efeb3b60dd36bff970beaa26a21ed93cb0dd3d"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-TOP-A-003/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "GRAMMAR_OR_COMPILER_CONSTRAINT",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "83bb03054eda9373533384fa474511ff2fe661d3c418521536e5086d0b96cd91"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-TOP-A-003/I_NATIVE": {
+      "attempt_sha256": "f6e0499353b39bc6653cdb17e86d9f2523bcb912cd5e6bfb82072db08d12058a",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "f9feb416de502c1a2a4f0f0c05b4c55e4302339fc6d3d9d458f905c75842a906",
+      "status": "NATIVE_TIME_LIMIT",
+      "strict_itt": false,
+      "traceback_exception": null,
+      "worker_status": "WORKER_TIMEOUT"
+    },
+    "SLB-CRE-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "MISSING_REFERENCE_OR_FIELD",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "SLB-CRE-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "SLB-CRE-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "abe76ea2133aa01addab1747ffcae7eeaff4ca9bd662dec07ac5545def20c869",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.7367180621551114,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE"
+        ],
+        "final_score": 0.7367180621551114,
+        "geometry": 0.8934875197986671,
+        "ground_truth_ifc_sha256": "b5eb431842aee686c82efa0a69a1623c7a2c891dd2117470900ed0767d8d2149",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.55,
+        "strict_pass": false,
+        "topology": 0.7666666666666666
+      },
+      "result_bytes": 117247,
+      "result_ifc_sha256": "24fe86c51b77203c187f88675af247bb94faa230dea53cef6d15f0408dd9c903",
+      "reviewed_script_sha256": "e1d95b78667977fb0da6c50b5f55139a72c080446f92c9bb5d5f502ebc8127c2",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "WIN-CRE-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "OTHER",
+        "error_type": "JSONDecodeError",
+        "message_sha256": "8bf24b05d5da9b892acd0149a396f72286ee4cbe1770b63b2b0e1b07d93e8b50"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "WIN-CRE-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "CompilerError",
+        "message_sha256": "b17f2fcd4d57a87de4f8e66a174670537467d3ec5be634dc6b9d473c50fae255"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "e172a08048ae133e98926cf092ae3736ab6612e8aecf60ea0b46e5b5a3843fa1",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "3dd9867214ffc507dce6d19ce98d062b8689dc79eadccd9800fd5881313a2eec",
+      "status": "PYTHON_CANDIDATE_EXCEPTION",
+      "strict_itt": false,
+      "traceback_exception": "AttributeError",
+      "worker_status": "ISOLATED_NONZERO_EXIT"
+    },
+    "WIN-UPD-DIR-A-002/D_FULL": {
+      "compiled": true,
+      "itt_score": 0.5337977616475135,
+      "native_score": {
+        "failure_codes": [
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.5337977616475135,
+        "geometry": 0.10139328494254042,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 1.0
+      },
+      "result_bytes": 147620,
+      "result_ifc_sha256": "12de8e1759f8610bde059505ad202a6666e9f7a5f71f0755077b41d2282a38ad",
+      "route": "FULL_SOURCE_DELTA",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false
+    },
+    "WIN-UPD-DIR-A-002/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 150487,
+      "result_ifc_sha256": "10c68b5a1320f51e1f75f0e12868e1b38f84bc316a92a3c123059d0358bdfe16",
+      "route": "LEGACY_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "attempt_sha256": "9e877e40c587cad6fd5823a7a0a42c7a90bbabaf95aaa707e355d74cbd1f57f6",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.5337977616475135,
+      "native_score": {
+        "failure_codes": [
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.5337977616475135,
+        "geometry": 0.10139328494254042,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 1.0
+      },
+      "result_bytes": 147645,
+      "result_ifc_sha256": "2d7048939a9d3e1ef907681dc4f8f8962c0b54cb6e2b904d97742df14c361d2e",
+      "reviewed_script_sha256": "30330270d6f327dc502cdf57d77fe5078cc81ee1321fde4f54f887742e5019c4",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    }
+  },
+  "status": "V2_DEVELOPMENT_RETEST_FINAL_COMPARISON",
+  "v1_total": {
+    "input_tokens": 5986334,
+    "mean_itt_score_lower": 0.16000604661966286,
+    "mean_itt_score_upper": 0.28121816783178405,
+    "native_ifc_outputs": 7,
+    "output_tokens": 32300,
+    "reasoning_tokens": 15603,
+    "slots": 33,
+    "statuses": {
+      "INDEPENDENT_IFC_SCORED": 7,
+      "SUBMISSION_REJECTED": 14,
+      "UNRESOLVED": 4,
+      "XML_COMPILER_REJECTED": 8
+    },
+    "strict_fail": 26,
+    "strict_pass": 3,
+    "strict_success_lower": 0.09090909090909091,
+    "strict_success_upper": 0.21212121212121213,
+    "strict_unresolved": 4,
+    "total_tokens": 6018634,
+    "unknown_composite_scores": 4
+  },
+  "v2_total": {
+    "input_tokens": 6045866,
+    "mean_itt_score_lower": 0.26503168920975895,
+    "mean_itt_score_upper": 0.26503168920975895,
+    "native_ifc_outputs": 12,
+    "output_tokens": 33338,
+    "reasoning_tokens": 19136,
+    "scored": 12,
+    "slots": 33,
+    "statuses": {
+      "INDEPENDENT_IFC_SCORED": 12,
+      "NATIVE_TIME_LIMIT": 1,
+      "PYTHON_CANDIDATE_EXCEPTION": 2,
+      "SUBMISSION_REJECTED_OR_INCOMPLETE": 10,
+      "XML_COMPILER_REJECTED": 8
+    },
+    "strict_fail": 29,
+    "strict_pass": 4,
+    "strict_success_lower": 0.12121212121212122,
+    "strict_success_upper": 0.12121212121212122,
+    "strict_unresolved": 0,
+    "total_tokens": 6079204
+  },
+  "xml_report_sha256": "84c796e7b1b271be58c5308e2ec6730e63f5752c1ac8ed04456ced654a6fdc86"
+}
