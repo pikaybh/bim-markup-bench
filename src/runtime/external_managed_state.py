@@ -117,10 +117,24 @@ def compile_managed_external(source,raw,destination,*,source_sha):
     after=bind_document(parse_xml(full,expected_source_sha256=source_sha),projection=p,verify_native_edges=False)
     d=graph_diff(before.graph,after.graph);old=before.graph.by_id();new=after.graph.by_id()
     m=ifcopenshell.open(str(source));initial=audit.findings(m);old_records=audit.records(m)
-    changed=set();removed=set();created_products=set();checks=[];dependency_report={}
+    changed=set();removed=set();created_products=set();deleted_products=set();checks=[];dependency_report={}
     edges=lambda rows:{(e.relation,e.source,e.target) for e in rows}
     added=edges(d.added_edges);deleted=edges(d.removed_edges)
-    if len(d.added_nodes)==2 and not d.removed_nodes and not d.changed_nodes and not deleted:
+    if len(d.changed_nodes)==1 and not d.removed_nodes and len(d.added_nodes) in (1,2) and old[d.changed_nodes[0]].kind=="Space":
+        from src.runtime.external_space_topology import split
+        prev=old[d.changed_nodes[0]];kept=new[prev.id]
+        ns=[new[k] for k in d.added_nodes]
+        far=next((n for n in ns if n.kind=="Space"),None);wall=next((n for n in ns if n.kind=="Wall"),None)
+        need(kept.kind=="Space" and far is not None and (len(ns)==1 or wall is not None),"Unsupported partition state")
+        changed,removed,created_products,checks,dependency_report=split(m,prev,kept,far,wall,old,new,source_sha)
+        op="PARTITION_SPACE_PHYSICAL" if wall else "PARTITION_SPACE_LOGICAL"
+    elif len(d.changed_nodes)==1 and len(d.removed_nodes)==1 and not d.added_nodes and old[d.changed_nodes[0]].kind=="Space":
+        from src.runtime.external_space_topology import merge
+        prev=old[d.changed_nodes[0]];kept=new[prev.id];drop=old[d.removed_nodes[0]]
+        need(kept.kind==drop.kind=="Space","Unsupported merge state")
+        changed,removed,created_products,checks,dependency_report=merge(m,prev,kept,drop,source_sha)
+        deleted_products={drop.ifc_guid};op="MERGE_SPACES_LOGICAL"
+    elif len(d.added_nodes)==2 and not d.removed_nodes and not d.changed_nodes and not deleted:
         ns=[new[k] for k in d.added_nodes];opening=next((n for n in ns if n.kind=="Opening"),None);door=next((n for n in ns if n.kind=="Door"),None)
         need(opening is not None and door is not None,"Only hosted Opening plus Door pair supported")
         oa,da=dict(opening.attributes),dict(door.attributes)
@@ -171,14 +185,14 @@ def compile_managed_external(source,raw,destination,*,source_sha):
                  (rel=="space_boundary" and left==n.id) for rel,left,right in deleted),
              "Unsupported Space removal delta")
         from src.runtime.external_space_dependencies import plan_delete
-        changed,removed,dependency_report=plan_delete(m,m.by_guid(n.ifc_guid));op="DELETE_SPACE"
+        changed,removed,dependency_report=plan_delete(m,m.by_guid(n.ifc_guid));op="DELETE_SPACE";deleted_products={n.ifc_guid}
     else:raise ManagedEditBlocked("Unsupported managed state delta")
     expected=audit.records(m)
     need(set(old_records)-set(expected)==removed and {k for k in old_records.keys()&expected.keys() if old_records[k]!=expected[k]}==changed,"Unexpected original native record delta")
     need(not(audit.findings(m)-initial),"New or changed inherited native defect")
     source_products={e.GlobalId for e in ifcopenshell.open(str(source)).by_type("IfcProduct")}
     final_products={e.GlobalId for e in m.by_type("IfcProduct")}
-    need(final_products-source_products==created_products and source_products-final_products==({n.ifc_guid} if op=="DELETE_SPACE" else set()),"Unexpected product inventory")
+    need(final_products-source_products==created_products and source_products-final_products==deleted_products,"Unexpected product inventory")
     expected_graph=canonical_graph(after.graph)
     def writer(path):g._write_exact_native(m,path,force_exact=True)
     def validator(path):
