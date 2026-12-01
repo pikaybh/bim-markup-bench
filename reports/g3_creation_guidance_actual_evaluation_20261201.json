@@ -1,0 +1,1149 @@
+{
+  "additional_provider_calls": 0,
+  "candidate_repair": false,
+  "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+  "failed": 16,
+  "manifest_sha256": "a5c5cffc2bd4f60b47bff781f6ead373454fe84276e9a35687afa3a6db2f061e",
+  "matched_execution_runtime": false,
+  "model": "gpt-6-luna",
+  "official_tasks_scored": 0,
+  "passed": 20,
+  "results": {
+    "OWN-GUIDE-PAIR-001/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "79cd3a4f602e4f9990c6cd912f4a8a5118435501cd7f7d93a737ba87c20d5fa3",
+        "slot": "OWN-GUIDE-PAIR-001/baseline/D_FULL",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6565,
+        "output_tokens": 1142,
+        "reasoning_tokens": 433,
+        "total_tokens": 7707
+      }
+    },
+    "OWN-GUIDE-PAIR-001/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "aa85a60b708046312b940373b3a5267e47b5b9af0fce68e463f026add766bec2",
+        "slot": "OWN-GUIDE-PAIR-001/baseline/D_MANAGED",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6566,
+        "output_tokens": 670,
+        "reasoning_tokens": 272,
+        "total_tokens": 7236
+      }
+    },
+    "OWN-GUIDE-PAIR-001/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "5d7b3967a34b36039273640cf01ef9a9fece83622883abf2b4259e3bcf6ec4e4",
+        "response_sha256": "33c9d9bdfbc7f177cd3b3ce506c48c55c340cd20674c294d6104692ae3ec29d2",
+        "slot": "OWN-GUIDE-PAIR-001/baseline/I_NATIVE",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-001",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "07b07801e2fc5f07371121dcda09d428ba95a5fbffd19a005379e3fd0955724d",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6585,
+        "output_tokens": 873,
+        "reasoning_tokens": 451,
+        "total_tokens": 7458
+      }
+    },
+    "OWN-GUIDE-PAIR-001/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "cde2e8a5e1dd0520b1477f897937f857e6fbdcf4155a1b045e94da18fe71bf27",
+        "slot": "OWN-GUIDE-PAIR-001/clarified/D_FULL",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7225,
+        "output_tokens": 1261,
+        "reasoning_tokens": 571,
+        "total_tokens": 8486
+      }
+    },
+    "OWN-GUIDE-PAIR-001/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "28f2368adfc4b8860d2719d531ee8b1e0f0180c24dd66c822113e9b55d72df67",
+        "response_sha256": "b1a47a8f4648a99d37bef5151ed33436f49e378a7f7d3760d232221b12281785",
+        "slot": "OWN-GUIDE-PAIR-001/clarified/D_MANAGED",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-001",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "564d5a9d160cf864fa853e0baea7751d3d94c665b70230fb9b6849d6cf844334",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7226,
+        "output_tokens": 318,
+        "reasoning_tokens": 178,
+        "total_tokens": 7544
+      }
+    },
+    "OWN-GUIDE-PAIR-001/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "9fc9b97bdee4ed188fca2bc2ceae8f083db16266cc438b7ae4a31701859964fe",
+        "response_sha256": "e7b3d92a73e09a10157f513f65cda3218573338cfe74a836fad8782c4392b6dd",
+        "slot": "OWN-GUIDE-PAIR-001/clarified/I_NATIVE",
+        "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-001",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "2196b5db328d9cf705b36d321ccc363452d9375441582bf481a4e10d648b94c0",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7245,
+        "output_tokens": 921,
+        "reasoning_tokens": 492,
+        "total_tokens": 8166
+      }
+    },
+    "OWN-GUIDE-PAIR-002/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "09ea3e2c8a513361e3ce4c3c2da81304f29bf903ba9e386e2649f9165f4fbbd9",
+        "slot": "OWN-GUIDE-PAIR-002/baseline/D_FULL",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Invalid document XML",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6588,
+        "output_tokens": 1273,
+        "reasoning_tokens": 687,
+        "total_tokens": 7861
+      }
+    },
+    "OWN-GUIDE-PAIR-002/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "02a3977d4ec9d424513eb533cebbd42770e132530acb86ed96b170b4cd4933f5",
+        "response_sha256": "7f7a1f68013091ac73aa3f5ae701a5750c49e217082d0cd6803c2bca9286af26",
+        "slot": "OWN-GUIDE-PAIR-002/baseline/D_MANAGED",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-002",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "4486c1bb4c2bd5baaefefd237307a865a1dd7744f08ec04a66130bb7c6c5426c",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6587,
+        "output_tokens": 335,
+        "reasoning_tokens": 192,
+        "total_tokens": 6922
+      }
+    },
+    "OWN-GUIDE-PAIR-002/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "7d9e7b37e101167d8366a317e8d1e178a5a1c62ef51e4a22306f1aeafaee7559",
+        "response_sha256": "340ecdff50f1b48711074c9b7aef122ed85684efdb267107e1755441af1f4bbe",
+        "slot": "OWN-GUIDE-PAIR-002/baseline/I_NATIVE",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-002",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "3f6117d767d9db1365cf70863eebfeaae43ec9f9164daf7b579f7c3915120762",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6602,
+        "output_tokens": 699,
+        "reasoning_tokens": 293,
+        "total_tokens": 7301
+      }
+    },
+    "OWN-GUIDE-PAIR-002/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "1caff744a6f39d0c039ad0f051b139753428cddecfd3e51888d25e5a5a5065a3",
+        "slot": "OWN-GUIDE-PAIR-002/clarified/D_FULL",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7248,
+        "output_tokens": 1470,
+        "reasoning_tokens": 775,
+        "total_tokens": 8718
+      }
+    },
+    "OWN-GUIDE-PAIR-002/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "dd9b9cfa4c6eaf302136890c12a64ed59c4e0f2042e0785361efee75d34f1323",
+        "slot": "OWN-GUIDE-PAIR-002/clarified/D_MANAGED",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Invalid bounded JSON submission",
+          "stage": "TEXT_EDIT_ENVELOPE"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7247,
+        "output_tokens": 137,
+        "reasoning_tokens": 0,
+        "total_tokens": 7384
+      }
+    },
+    "OWN-GUIDE-PAIR-002/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "7867b7e66230b17df88a0d77b78c76ccd3ec5b0892abf1ce5947e91ac4f92204",
+        "response_sha256": "b0347d29cdb53cee2bfaf89f8db3290a42c03da9e8cf73a44c39cf461de3e9bd",
+        "slot": "OWN-GUIDE-PAIR-002/clarified/I_NATIVE",
+        "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-002",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "4fb41629c782e7deeb3042791e97d8a8014a23275ca5b32491a0284a4653b355",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7262,
+        "output_tokens": 852,
+        "reasoning_tokens": 399,
+        "total_tokens": 8114
+      }
+    },
+    "OWN-GUIDE-PAIR-003/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "365143ea30c8950e8015c8aa89ec1028e5216081628ab4dbf3131fa0c4b26836",
+        "slot": "OWN-GUIDE-PAIR-003/baseline/D_FULL",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6546,
+        "output_tokens": 1419,
+        "reasoning_tokens": 700,
+        "total_tokens": 7965
+      }
+    },
+    "OWN-GUIDE-PAIR-003/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "18544fe47c0232576d3f34d7fff100c4d332cdca396c2d12e51f7886d4ec737a",
+        "response_sha256": "60644e03178fd137301b29dd5e5df25a37927671c0c19345383f1667e5755482",
+        "slot": "OWN-GUIDE-PAIR-003/baseline/D_MANAGED",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-003",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "f6903cfbdb4578a9ec52fdc35728117bbed119a0e516c7c93b29b414438afa00",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6554,
+        "output_tokens": 552,
+        "reasoning_tokens": 404,
+        "total_tokens": 7106
+      }
+    },
+    "OWN-GUIDE-PAIR-003/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "43fd67ed35419e548548fa75f70fdf9a4333bac80a0e952e0b97b697d4fe6938",
+        "response_sha256": "f1afce19b0b8d8581c57842c36a77d59f6eb3fc1dd762c7fd2f0b891e48bafbe",
+        "slot": "OWN-GUIDE-PAIR-003/baseline/I_NATIVE",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 68,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-003",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "ec837a6286ac3ce2eb437b2cf1ca3343bca12a83ec013bc116bfbfe9061e6814",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6567,
+        "output_tokens": 1268,
+        "reasoning_tokens": 488,
+        "total_tokens": 7835
+      }
+    },
+    "OWN-GUIDE-PAIR-003/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "646f8e6bda928ef5a19262d16982933241a47a4d3a1a0a0283e49cb34d994607",
+        "response_sha256": "2597c121fa51e5a30eb13e51367ac2ff4d99d74a5b69f85d4259c58bb72bea8c",
+        "slot": "OWN-GUIDE-PAIR-003/clarified/D_FULL",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-003",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "793357223fc97439bf4ab6a8f7a9d27c31d6ec3579cdf178ff399bd307b23199",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7206,
+        "output_tokens": 1440,
+        "reasoning_tokens": 737,
+        "total_tokens": 8646
+      }
+    },
+    "OWN-GUIDE-PAIR-003/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "aad678f09dcfc1f4d3903a914fcd34f3d1303616e582639e6b95473aca44b5b8",
+        "response_sha256": "06e5646c1c8a062900e721d0d5a61fcf6e49f7672df69f90cfef79f5cdffc17b",
+        "slot": "OWN-GUIDE-PAIR-003/clarified/D_MANAGED",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-003",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "e9f624c988bb1a408d2829a1dceec386a7ade1a4772a10929c4330184d024f06",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7214,
+        "output_tokens": 291,
+        "reasoning_tokens": 148,
+        "total_tokens": 7505
+      }
+    },
+    "OWN-GUIDE-PAIR-003/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "0648c81bd6c86e4e95f0b0c75238ebfaca37e3f31c30d84e26be0c5e919f4c3e",
+        "slot": "OWN-GUIDE-PAIR-003/clarified/I_NATIVE",
+        "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Invalid file identity",
+          "stage": "TEXT_EDIT_ENVELOPE"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7227,
+        "output_tokens": 812,
+        "reasoning_tokens": 398,
+        "total_tokens": 8039
+      }
+    },
+    "OWN-GUIDE-PAIR-004/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "09390fec6cca2a29b58de8551e37f25340f0fd08972893e844ad00e978a7b1b3",
+        "slot": "OWN-GUIDE-PAIR-004/baseline/D_FULL",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6556,
+        "output_tokens": 1422,
+        "reasoning_tokens": 717,
+        "total_tokens": 7978
+      }
+    },
+    "OWN-GUIDE-PAIR-004/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "34a3e4a96f945cd2b59e0e2f38852537bad1b1363c2ecc08951c99b105cf93e8",
+        "response_sha256": "03b88ae956329a4a429e8c1dcb1e85c08f15f7cdf18f5d6d56c701f42305df1d",
+        "slot": "OWN-GUIDE-PAIR-004/baseline/D_MANAGED",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-004",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "42df081840d1002e03b519f97363bb600707dcdd6383f992cbc7801e2d261f5f",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6558,
+        "output_tokens": 370,
+        "reasoning_tokens": 229,
+        "total_tokens": 6928
+      }
+    },
+    "OWN-GUIDE-PAIR-004/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "e3b2bc0c0f904e30efcc3c228e484c26743a317e926f2a644b610e36e46e939a",
+        "response_sha256": "c5ab4d1341a0a83580ce8b0c0ed2138a85ca15687461712ba5805ae96476a9b1",
+        "slot": "OWN-GUIDE-PAIR-004/baseline/I_NATIVE",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-004",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "b1793f343092ca638f9d86ab5ba4e1c947909a3a1ee61bbbee58c3a34671c8e2",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6575,
+        "output_tokens": 902,
+        "reasoning_tokens": 508,
+        "total_tokens": 7477
+      }
+    },
+    "OWN-GUIDE-PAIR-004/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "c8bc5c1b3c365d364df65dcc14679fa2b4ff3545a205bb563c0f5bc7e6e5c8b2",
+        "slot": "OWN-GUIDE-PAIR-004/clarified/D_FULL",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Duplicate object/resource ID",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7216,
+        "output_tokens": 681,
+        "reasoning_tokens": 0,
+        "total_tokens": 7897
+      }
+    },
+    "OWN-GUIDE-PAIR-004/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "267f869994d9b7b0d296bc0d87c593fcc429fbadbbdc3fc41765eb74e0040d94",
+        "response_sha256": "00cb5041d6aca42c287422c792a780c7b056849fd0836c91d3341c57af7b6ca1",
+        "slot": "OWN-GUIDE-PAIR-004/clarified/D_MANAGED",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-004",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "f1b02f22a6a4caf05920ebd36d670a80a570846f4c24a73cad777b311cb3c0cb",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7218,
+        "output_tokens": 268,
+        "reasoning_tokens": 128,
+        "total_tokens": 7486
+      }
+    },
+    "OWN-GUIDE-PAIR-004/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "e625d5b1c374b7b1f13ab6cc8bcc9427c2ecebddfedf7ea3955e8bb95845d980",
+        "response_sha256": "a0f48e06bfb5f7b91fdcc78a461c5819d295d51d75d71398d5c81df340699f7b",
+        "slot": "OWN-GUIDE-PAIR-004/clarified/I_NATIVE",
+        "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-004",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "eecb4523ede90b258f87e68d5a00d93519a6b7f9adf69847db7ddab0c135ed1e",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7235,
+        "output_tokens": 781,
+        "reasoning_tokens": 353,
+        "total_tokens": 8016
+      }
+    },
+    "OWN-GUIDE-PAIR-005/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "f6399afae7bab434dacdb6e16f6ddf68891ba2256758d609375cc441b35abf72",
+        "slot": "OWN-GUIDE-PAIR-005/baseline/D_FULL",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Duplicate native/lifted value",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6598,
+        "output_tokens": 1301,
+        "reasoning_tokens": 581,
+        "total_tokens": 7899
+      }
+    },
+    "OWN-GUIDE-PAIR-005/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "57c85550b9210faf1c9642438e33d22d2828bfea1d30a1ac4edbdca4c5583c62",
+        "slot": "OWN-GUIDE-PAIR-005/baseline/D_MANAGED",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6601,
+        "output_tokens": 667,
+        "reasoning_tokens": 455,
+        "total_tokens": 7268
+      }
+    },
+    "OWN-GUIDE-PAIR-005/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "f5a3d381501b8f65bb1dc0bd1af052112d9b5fa1ba4e76b6e98c705b95cf03d9",
+        "response_sha256": "17d8846119ea4660fa6e0d986bb4bb814476d004d339bfb64eeeb714d8eae3bb",
+        "slot": "OWN-GUIDE-PAIR-005/baseline/I_NATIVE",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-005",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "49b8308ffe394c04b450364ca05edb473164e28e52719b5435e255d7925e5f96",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6616,
+        "output_tokens": 953,
+        "reasoning_tokens": 486,
+        "total_tokens": 7569
+      }
+    },
+    "OWN-GUIDE-PAIR-005/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "af1caf0efada769f736cc55d9da4e6fbe3cdc0416d9920aa931c850ff415e9a5",
+        "slot": "OWN-GUIDE-PAIR-005/clarified/D_FULL",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "TextSubmissionBlocked",
+          "reason": "Incomplete or foreign document",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7258,
+        "output_tokens": 1374,
+        "reasoning_tokens": 669,
+        "total_tokens": 8632
+      }
+    },
+    "OWN-GUIDE-PAIR-005/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "d473afb1913b891d55df13ed334226102e1f7697cb0048030eb6af0dc4408044",
+        "response_sha256": "c556f5c56ff791437a8280d9a7345a9eb89a6a83f063a7ce509838482b01e3e1",
+        "slot": "OWN-GUIDE-PAIR-005/clarified/D_MANAGED",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-005",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "b299edafe50597e050c1bc803c9ed7384b3ddf1baf02d321c2f3864a9aeba170",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7261,
+        "output_tokens": 286,
+        "reasoning_tokens": 147,
+        "total_tokens": 7547
+      }
+    },
+    "OWN-GUIDE-PAIR-005/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "f42060b6a03fc85af73e4751b10bca5a9fef71a12db931b94374fd80b21db893",
+        "response_sha256": "4b97a97d41bfcb30cb2f1cc675fe5be29e8fc353d3e7f4bcacc6cff094adae82",
+        "slot": "OWN-GUIDE-PAIR-005/clarified/I_NATIVE",
+        "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 73,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-005",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "498399370b7d6407e8c7bbc47b4af38b3031c81502b260419cc07c234a00351a",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7276,
+        "output_tokens": 1310,
+        "reasoning_tokens": 617,
+        "total_tokens": 8586
+      }
+    },
+    "OWN-GUIDE-PAIR-006/baseline/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "af3902f8a6b0b4dbd8a8da873f1291d6114b1068e4dfbf20950ee9332edad86f",
+        "slot": "OWN-GUIDE-PAIR-006/baseline/D_FULL",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Duplicate native/lifted value",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6573,
+        "output_tokens": 1562,
+        "reasoning_tokens": 836,
+        "total_tokens": 8135
+      }
+    },
+    "OWN-GUIDE-PAIR-006/baseline/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "f6b6212d2e40272774694dbe6f9e054bb7713fc0ebce52174b110d6b3f4ca363",
+        "response_sha256": "7444f119b2b055167dea7cfd50077a136b96994be930b0321a892542dc5e226a",
+        "slot": "OWN-GUIDE-PAIR-006/baseline/D_MANAGED",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-006",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "ffbfb15341ca581508e55551f116452c0e971745af18e2b0b45bd59e0d6157ad",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6571,
+        "output_tokens": 334,
+        "reasoning_tokens": 191,
+        "total_tokens": 6905
+      }
+    },
+    "OWN-GUIDE-PAIR-006/baseline/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "7d55b2b6091e4e1f4b1a7b1bb7dfbb83255dce774d0840ac4966ba5d484f6288",
+        "response_sha256": "1defa48685a447342e51847fecff4aff6ec806b11a7e43e4b7a5b7ddef4583a1",
+        "slot": "OWN-GUIDE-PAIR-006/baseline/I_NATIVE",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-006",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "e596307a7f3cddee3d69697af970ffd2c58a3ad891eeff0af1617186515483aa",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6589,
+        "output_tokens": 919,
+        "reasoning_tokens": 372,
+        "total_tokens": 7508
+      }
+    },
+    "OWN-GUIDE-PAIR-006/clarified/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "3a16f412e04fe1bec3e4bd4b70a106f01ce24d2e9c6a6d4ae22a481ee6d3020f",
+        "slot": "OWN-GUIDE-PAIR-006/clarified/D_FULL",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Duplicate object/resource ID",
+          "stage": "XML_SUBMISSION_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7233,
+        "output_tokens": 1646,
+        "reasoning_tokens": 935,
+        "total_tokens": 8879
+      }
+    },
+    "OWN-GUIDE-PAIR-006/clarified/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": "a4e1673246606fda3a258aef13dfc0aa3d8ee608ce685c88707cab468d86526e",
+        "response_sha256": "297c572b3c2a4ce70cef9e7ed410baa92f8c807b2aacb17a0fc6e3d882a476b7",
+        "slot": "OWN-GUIDE-PAIR-006/clarified/D_MANAGED",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-GUIDE-PAIR-006",
+          "untouched_records_exact": true
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "itt_success": true,
+        "result_sha256": "fd3675d17c52ca3ba95aad385e6775495fc00a132dc24d4a8e2f7587dcca9775",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7231,
+        "output_tokens": 293,
+        "reasoning_tokens": 155,
+        "total_tokens": 7524
+      }
+    },
+    "OWN-GUIDE-PAIR-006/clarified/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+        "final_sha256": null,
+        "response_sha256": "7608aa108a089ff3b402b41e74079df5ca38d9af0e5b734f4094323901e68b0a",
+        "slot": "OWN-GUIDE-PAIR-006/clarified/I_NATIVE",
+        "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": {
+          "error_type": "ImperativePreflightError",
+          "reason": "Unapproved Python module import",
+          "stage": "PYTHON_PREFLIGHT"
+        },
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7249,
+        "output_tokens": 908,
+        "reasoning_tokens": 492,
+        "total_tokens": 8157
+      }
+    }
+  },
+  "shared_isolated_native_grader": true,
+  "slots": 36,
+  "status": "ACTUAL_36_SLOT_EVALUATED",
+  "unresolved": 0
+}
