@@ -1,0 +1,433 @@
+{
+  "additional_provider_calls": 0,
+  "by_arm": {
+    "D_FULL": {
+      "fail": 11,
+      "pass": 0,
+      "scored": 1,
+      "total": 11,
+      "unresolved": 0
+    },
+    "D_MANAGED": {
+      "fail": 9,
+      "pass": 2,
+      "scored": 3,
+      "total": 11,
+      "unresolved": 0
+    },
+    "I_NATIVE": {
+      "fail": 0,
+      "pass": 0,
+      "scored": 0,
+      "total": 11,
+      "unresolved": 11
+    }
+  },
+  "candidate_repair": false,
+  "collection_sha256": "f99f2547379400282b5705f47e095f475df83b803c70953b3424957fce2a24aa",
+  "generated_python_executed": false,
+  "heldout": false,
+  "manifest_sha256": "71d371e14789f35991a929ba43645536b957fd50849bd23258c800c5a598029e",
+  "official_equivalence": false,
+  "results": {
+    "COL-DEL-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "492011cff0406a4256018fab8f03d5c045c618e4eb8e7429e7bae19de6a1de41"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "COL-DEL-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "COL-DEL-SPA-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "7021bd974693f420db13562f883bd49dfac9b89118a6d9e0c3f2768ca382278d",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "DOR-CRE-TOP-A-002/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "DOR-CRE-TOP-A-002/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 0.0,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_NOT_FOUND",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.0,
+        "geometry": 0.0,
+        "ground_truth_ifc_sha256": "c0cdf2edbb5b9e7974187c962450e4cc61ff8e8792c6c572d08bf22792394efc",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.0,
+        "strict_pass": false,
+        "topology": 0.0
+      },
+      "result_bytes": 191754,
+      "result_ifc_sha256": "28441f5ecc7075c73a252214be38f1edb927a3f5b22066983ace3f72d094dae7",
+      "route": "EXTENDED_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false
+    },
+    "DOR-CRE-TOP-A-002/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "059b21314f3bcb4cd063fb3e3211878659260d329d52cb0efb4e0d93e85eb1da",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "DOR-DEL-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "VISIBLE_ANCHOR_MISMATCH",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "a270b683ba1bb1449ae978b46ba6ff1e6da233f7e62c48d2962e2046f179973f"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "DOR-DEL-DIR-A-001/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "6ad0feb3ad48a617536bead80908f76103e6888c57a48cd98fd6716ddd76f504",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 134485,
+      "result_ifc_sha256": "22d875e13e6e85c598bd58d9fe99c59acb6279a1f68005477a64578e27b4b043",
+      "route": "LEGACY_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "52b05fba8ec586c4eb6180b17d16159fdc8e3d94b4f9bddedbd3ee5f8bdd02e6",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "ROM-CRE-TOP-A-002/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "MISSING_REFERENCE_OR_FIELD",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-CRE-TOP-A-002/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "fc24ef819502de4151cb92d31597290d1534e0332f9109a497927fe1f23290f9"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-CRE-TOP-A-002/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "f5f958bb399ae2a1fc50a5427a13842f874688564ed6b9c817faccd12b15f8ae",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "ROM-DEL-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "46f2b9c0e0b41dfe3a132f993768a412aa211648f1a76e13acb6141b8c4c0921"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-DEL-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "819730143334af2374793b6896f6d4a30eee1a0bf3b76c94751d4ba9a56c1e51"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-DEL-DIR-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "095fb7f1256520632c56e3ed92c3431dac8a87fafa41a719da82170e4eece2bc",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "ROM-UPD-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "OTHER",
+        "error_type": "MarkupParseError",
+        "message_sha256": "38b10ab7dce67419fbeb9ce4bb96979e5f9d23eeb1acd8a44889eb501a888ee9"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-DIR-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "afc4d21923f3374e50bfc73807fc115b30dac03f6b89010f2711c006bf9146ad",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "ROM-UPD-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "ROM-UPD-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "f988727f1931171c781c98405349dfef35a6df14500af98c7d5bb869e284bfab"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-SPA-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "f0c870adcd7e53f96b1ad586aac00a63e74059ef10a96a4efaf1f14d2a169288",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "ROM-UPD-TOP-A-003/D_FULL": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "047c19fe36e3cccccef7625233efeb3b60dd36bff970beaa26a21ed93cb0dd3d"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-TOP-A-003/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "GRAMMAR_OR_COMPILER_CONSTRAINT",
+        "error_type": "ManagedEditBlocked",
+        "message_sha256": "83bb03054eda9373533384fa474511ff2fe661d3c418521536e5086d0b96cd91"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "ROM-UPD-TOP-A-003/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "f9feb416de502c1a2a4f0f0c05b4c55e4302339fc6d3d9d458f905c75842a906",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "SLB-CRE-SPA-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "MISSING_REFERENCE_OR_FIELD",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "SLB-CRE-SPA-A-001/D_MANAGED": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "INVALID_STRUCTURE_OR_VALUE",
+        "error_type": "TextSubmissionBlocked",
+        "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "SLB-CRE-SPA-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "e1d95b78667977fb0da6c50b5f55139a72c080446f92c9bb5d5f502ebc8127c2",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "WIN-CRE-DIR-A-001/D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "rejection": {
+        "category": "OTHER",
+        "error_type": "JSONDecodeError",
+        "message_sha256": "8bf24b05d5da9b892acd0149a396f72286ee4cbe1770b63b2b0e1b07d93e8b50"
+      },
+      "status": "SUBMISSION_REJECTED_OR_INCOMPLETE",
+      "strict_itt": false
+    },
+    "WIN-CRE-DIR-A-001/D_MANAGED": {
+      "compiled": false,
+      "diagnostic": {
+        "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+        "error_type": "CompilerError",
+        "message_sha256": "b17f2fcd4d57a87de4f8e66a174670537467d3ec5be634dc6b9d473c50fae255"
+      },
+      "itt_score": 0.0,
+      "native_score": null,
+      "stage": "XML_COMPILE",
+      "status": "XML_COMPILER_REJECTED",
+      "strict_itt": false
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "3dd9867214ffc507dce6d19ce98d062b8689dc79eadccd9800fd5881313a2eec",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    },
+    "WIN-UPD-DIR-A-002/D_FULL": {
+      "compiled": true,
+      "itt_score": 0.5337977616475135,
+      "native_score": {
+        "failure_codes": [
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.5337977616475135,
+        "geometry": 0.10139328494254042,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 1.0
+      },
+      "result_bytes": 147620,
+      "result_ifc_sha256": "12de8e1759f8610bde059505ad202a6666e9f7a5f71f0755077b41d2282a38ad",
+      "route": "FULL_SOURCE_DELTA",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false
+    },
+    "WIN-UPD-DIR-A-002/D_MANAGED": {
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 150487,
+      "result_ifc_sha256": "10c68b5a1320f51e1f75f0e12868e1b38f84bc316a92a3c123059d0358bdfe16",
+      "route": "LEGACY_MANAGED",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "compiled": false,
+      "final_sha256": "30330270d6f327dc502cdf57d77fe5078cc81ee1321fde4f54f887742e5019c4",
+      "itt_score": null,
+      "native_score": null,
+      "status": "NATIVE_REVIEW_AND_EXECUTION_PENDING",
+      "strict_itt": null
+    }
+  },
+  "status": "V2_XML_EVALUATION_NATIVE_EXECUTION_PENDING"
+}
