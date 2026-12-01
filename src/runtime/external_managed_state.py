@@ -117,7 +117,7 @@ def compile_managed_external(source,raw,destination,*,source_sha):
     after=bind_document(parse_xml(full,expected_source_sha256=source_sha),projection=p,verify_native_edges=False)
     d=graph_diff(before.graph,after.graph);old=before.graph.by_id();new=after.graph.by_id()
     m=ifcopenshell.open(str(source));initial=audit.findings(m);old_records=audit.records(m)
-    changed=set();removed=set();created_products=set();checks=[]
+    changed=set();removed=set();created_products=set();checks=[];dependency_report={}
     edges=lambda rows:{(e.relation,e.source,e.target) for e in rows}
     added=edges(d.added_edges);deleted=edges(d.removed_edges)
     if len(d.added_nodes)==2 and not d.removed_nodes and not d.changed_nodes and not deleted:
@@ -159,16 +159,19 @@ def compile_managed_external(source,raw,destination,*,source_sha):
     elif len(d.changed_nodes)==1 and not d.added_nodes and not d.removed_nodes and not added and not deleted:
         n=new[d.changed_nodes[0]];prev=old[n.id]
         need(n.kind==prev.kind=="Space" and n.ifc_guid==prev.ifc_guid and dict(n.attributes)["level"]==dict(prev.attributes)["level"],"Only independent cuboid resize/translation supported")
-        e=m.by_guid(n.ifc_guid);room_membership(m,e);removed=private_geometry(m,e)
-        params=space_box(m,e,n);changed={e.id()};remove_ids(m,removed)
+        from src.runtime.external_space_dependencies import update_space
+        e=m.by_guid(n.ifc_guid)
+        changed,removed,params,dependency_report=update_space(m,e,prev,n)
         checks.append(lambda f:assert_box(f,f.by_guid(n.ifc_guid),params));op="UPDATE_SPACE"
     elif len(d.removed_nodes)==1 and not d.added_nodes and not d.changed_nodes and not added:
-        n=old[d.removed_nodes[0]];need(n.kind=="Space" and deleted=={("aggregated_in_storey",dict(n.attributes)["level"],n.id)},"Only independent cuboid deletion supported")
-        e=m.by_guid(n.ifc_guid);r=room_membership(m,e);removed=private_geometry(m,e)|{e.id()}
-        members=tuple(x for x in r.RelatedObjects if x!=e)
-        if members:r.RelatedObjects=members;changed={r.id()}
-        else:removed.add(r.id())
-        remove_ids(m,removed);op="DELETE_SPACE"
+        n=old[d.removed_nodes[0]]
+        expected_edges=edges(e for e in before.graph.edges if e.source==n.id or e.target==n.id)
+        need(n.kind=="Space" and deleted==expected_edges and
+             all((rel=="aggregated_in_storey" and right==n.id) or
+                 (rel=="space_boundary" and left==n.id) for rel,left,right in deleted),
+             "Unsupported Space removal delta")
+        from src.runtime.external_space_dependencies import plan_delete
+        changed,removed,dependency_report=plan_delete(m,m.by_guid(n.ifc_guid));op="DELETE_SPACE"
     else:raise ManagedEditBlocked("Unsupported managed state delta")
     expected=audit.records(m)
     need(set(old_records)-set(expected)==removed and {k for k in old_records.keys()&expected.keys() if old_records[k]!=expected[k]}==changed,"Unexpected original native record delta")
@@ -186,4 +189,4 @@ def compile_managed_external(source,raw,destination,*,source_sha):
         need(canonical_graph(bound.graph)==expected_graph,"Reprojected managed state differs")
         need(snapshot_source(source).source_sha256==source_sha,"Source drift before commit")
     stage_and_commit(destination,writer,validator)
-    return {"status":"PASS","policy":POLICY,"operation":op,"changed_original_records":len(changed),"removed_original_records":len(removed),"new_records":len(set(expected)-set(old_records)),"source_findings":sum(initial.values()),"introduced_or_changed_findings":0,"reprojected_graph_equal":True,"original_source_sha256":source_sha}
+    return {"status":"PASS","policy":POLICY,"operation":op,"changed_original_records":len(changed),"removed_original_records":len(removed),"new_records":len(set(expected)-set(old_records)),"source_findings":sum(initial.values()),"introduced_or_changed_findings":0,"reprojected_graph_equal":True,"original_source_sha256":source_sha,"dependencies":dependency_report}
