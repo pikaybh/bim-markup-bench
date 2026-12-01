@@ -1,0 +1,100 @@
+{
+  "actual_provider_calls": 0,
+  "actual_provider_tokens": null,
+  "approved_spend_usd": "0",
+  "arms": {
+    "D_FULL": {
+      "base_sha256": "38e9665a5bef78a250a61e5a16491ae8f512a3020c23573c6e45b2e525fb2869",
+      "count_request_sha256": "0e4538f745ff0d3b8971d62767504014804d96e49dfd2c4b6320f4f8a188ecf4",
+      "local_render_sha256": "d418876322481f69fc17d3dcfe13639dc8f1c0527e98ee4d2a4f68a101008ad8",
+      "local_rendered_tokens": {
+        "cl100k_base": 137384,
+        "o200k_base": 137021
+      },
+      "request_sha256": "18e4868bfa47acf91f7be613493f4565766dbab48e60bde961563ca238c2c0ef"
+    },
+    "D_MANAGED": {
+      "base_sha256": "76eb808a0d0d8a9669196e448e2c82ed7988a273a9c0f6e066b68cc8eb4d94c1",
+      "count_request_sha256": "9baf00b438098af0bcb0e35fb2b31473d3a5a34239ebf347c6cab81914d84f3c",
+      "local_render_sha256": "a476a346019d08f21881659ae0dbf381c9e75945bee3f77b80475d87eb1b2993",
+      "local_rendered_tokens": {
+        "cl100k_base": 137320,
+        "o200k_base": 136957
+      },
+      "request_sha256": "2efb6b79ea3e8c5f0459769d7c8af8794ea53bd31b4730c289b78d0cd389f87f"
+    },
+    "I_NATIVE": {
+      "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "count_request_sha256": "50c56d9f4d6a3adf33d8fca74b88fc29587a16b837582d1d9685b0dd646683a5",
+      "local_render_sha256": "406fe77b072612da4980c8ee846b9e8dc69fec6552d254f10f6a420a9b8805af",
+      "local_rendered_tokens": {
+        "cl100k_base": 137332,
+        "o200k_base": 136968
+      },
+      "request_sha256": "e793b3b4677797859ba3f43ca6e2ec53f30863e4ac2c1df45f2a2f181c692355"
+    }
+  },
+  "candidate_execution_authorized": false,
+  "control_sha256": "7bedbb28eeb02b83ecf6839ae608434c91efb3a9c17743655ee8028895b3be86",
+  "input_cap": 160000,
+  "known_metadata_minimization_only_not_certified_anonymous": true,
+  "live_launch_allowed": false,
+  "metric_origin": "independent-reimplementation",
+  "model": "gpt-6-luna",
+  "model_revision": "0ae510bd21865def4e2c6145c1244f01a1e3bcb9",
+  "observation_sha256": {
+    "full.xml": "fc66887f9071946172629e9ec81e1f6fea4ff5af5d84a78b747b65a4c3799ef9",
+    "input.ifc": "551523f4a83023b35040d2467094e1d76d2bfab55e843b3ed8ed602a4a24055d",
+    "managed.xml": "76eb808a0d0d8a9669196e448e2c82ed7988a273a9c0f6e066b68cc8eb4d94c1"
+  },
+  "official_equivalence": false,
+  "order": [
+    "D_MANAGED",
+    "I_NATIVE",
+    "D_FULL"
+  ],
+  "original_36_roster_sha256": "75b4847814dbefad95340556c0b62f9cda72cac319cd82ecb23ea4933c9ab694",
+  "output_cap": 6000,
+  "proposed_cap_micro": 150000,
+  "protected_ids": [
+    1,
+    15,
+    16,
+    31,
+    233,
+    2014
+  ],
+  "protocol_id": "EXTERNAL-BIM-EDIT-SMOKE-V1",
+  "provider_transfer_approval_required": true,
+  "public_prompt_sha256": "31a00588498f68ef6791a133b033cc3da442749d5a237e76f0f5817cf095d14d",
+  "publisher_license": "CC BY 4.0",
+  "publisher_original_bytes_match_verified_20261201": true,
+  "publisher_readme_sha256": "8f0c7e5b67cd5f155f6570a713fd5f75ed8202614734e37df3566efa045460d2",
+  "rates_per_million": {
+    "cached": "0.01",
+    "count_contingency": "0.10",
+    "input": "0.10",
+    "output": "0.50",
+    "write_30m": "0.125"
+  },
+  "reasoning_effort": "low",
+  "references": "current",
+  "reserve_micro_per_slot": 39000,
+  "reserve_micro_total": 117000,
+  "scope": "one original public task; exploratory three-arm smoke only",
+  "shared_sha256": "8a347bd664485aad3dba26b76ae26da98eb12a611b8ca1e9108796d120dddd22",
+  "source_original_remains_local": true,
+  "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+  "source_specific_third_party_rights_certified": false,
+  "status": "PROPOSED_EXTERNAL_SINGLE_TASK_NO_LAUNCH",
+  "task_id": "WAL-CRE-SPA-A-003",
+  "task_revision": "2dc6462bfab145ddf81b43e9954322855b8443dc",
+  "tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "transport": "exact"
+}
