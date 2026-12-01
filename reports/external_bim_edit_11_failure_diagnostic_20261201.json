@@ -1,0 +1,376 @@
+{
+  "candidate_repair": false,
+  "category_counts": {
+    "INVALID_STRUCTURE_OR_VALUE": 2,
+    "MISSING_REFERENCE_OR_FIELD": 5,
+    "NATIVE_SCORED": 7,
+    "OBJECT_SECTION_RULE": 1,
+    "OTHER": 7,
+    "PYTHON_API_OR_SIGNATURE_ERROR": 4,
+    "PYTHON_ATTRIBUTE_POLICY": 2,
+    "UNSUPPORTED_OPERATION_OR_TYPE": 4,
+    "VISIBLE_ANCHOR_MISMATCH": 1
+  },
+  "diagnostic_native_runs": 4,
+  "diagnostic_scoring": false,
+  "first_attempt_scores_changed": false,
+  "frozen_report_sha256": "e25cf0d03cc3a531d062f3fab2c4516390214d31b3aea7dd7977040137c5dab9",
+  "limitations": [
+    "diagnostic reproductions are separate from frozen first-attempt outcomes",
+    "compiler error categories do not establish model vs engine causality without source-only control",
+    "worker stderr private and bounded"
+  ],
+  "provider_calls": 0,
+  "slots": {
+    "COL-DEL-SPA-A-001/D_FULL": {
+      "category": "MISSING_REFERENCE_OR_FIELD",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "9b7ff457bd45812a6d0f21e7ad9ec175707f116019f39a5345574091460236d9",
+      "request_sha256": "f9a2364d5738cd05dfe078f3afd32cd5357bb70d7fa95fb9542e5946f2574e0d",
+      "response_body_sha256": "91e2a0795f00d5b78bd809feb4150a2e663577c960a538e16f9f49b4af403dcb"
+    },
+    "COL-DEL-SPA-A-001/D_MANAGED": {
+      "category": "INVALID_STRUCTURE_OR_VALUE",
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267",
+      "request_sha256": "519aead9cb26310345334d6983f962291269332b8f943fac3b57de66f5c7cb16",
+      "response_body_sha256": "24f27b3c54f2c79449ad3f322ce2c1fac28d44cad6de82f54e279a0805a115a2"
+    },
+    "COL-DEL-SPA-A-001/I_NATIVE": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": true,
+      "request_sha256": "54d5cf8eecbe822547cd816b4b3005e8c3c41892358818b028785e5387094278",
+      "response_body_sha256": "43ff2a87af44fd11410f9718f3495b917bd2eb926c24208fb27c0aef6df3aaa8"
+    },
+    "DOR-CRE-TOP-A-002/D_FULL": {
+      "category": "MISSING_REFERENCE_OR_FIELD",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706",
+      "request_sha256": "cd69121c012c58a22a07a45e9fcdcad759255726c87ef8071fa7516f78882859",
+      "response_body_sha256": "05e8c1cfc96c0eac8acc8b3e44cfe910ee1008ba32b6e06d1cfdc2f5cfc7422a"
+    },
+    "DOR-CRE-TOP-A-002/D_MANAGED": {
+      "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+      "error_type": "CompilerError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "b17f2fcd4d57a87de4f8e66a174670537467d3ec5be634dc6b9d473c50fae255",
+      "request_sha256": "c0bdfcd8a6ae6b5df1084fce5d4dea35dc884487dbedae9efac5c7e94505c8c2",
+      "response_body_sha256": "59b4abdf0aa7c436eca403d658549e9f30f2051b54e1cddf85a76ad14cf5b559"
+    },
+    "DOR-CRE-TOP-A-002/I_NATIVE": {
+      "category": "PYTHON_API_OR_SIGNATURE_ERROR",
+      "diagnostic_output_recovered": false,
+      "diagnostic_output_sha256": null,
+      "diagnostic_returncode": 1,
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "UNRESOLVED",
+      "frozen_strict_itt": null,
+      "python_exception_type": "ModuleNotFoundError",
+      "request_sha256": "86fb64e7a89a1b16ed5f8dca77c83bd333320d6edcb6668adfd8667e31044c7e",
+      "response_body_sha256": "c41d4d1bc64c9db11211126f828bcb65aa4f024a7db8a857cae9cab0b2e0c1ab",
+      "stderr_sha256": "dc18578df774225bb6e3d1c2c999b6da1d3695314bdbc29945e9ec0925322273"
+    },
+    "DOR-DEL-DIR-A-001/D_FULL": {
+      "category": "MISSING_REFERENCE_OR_FIELD",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "9b7ff457bd45812a6d0f21e7ad9ec175707f116019f39a5345574091460236d9",
+      "request_sha256": "ea71a09224a4ca4b92a21666e7afa1a3cfe43e34b1fc5fc7d56399afa5f6b552",
+      "response_body_sha256": "e378bbbb91a9bb2aeb1e7e66558b09fd61a412a876905420dd6ba3e880857f51"
+    },
+    "DOR-DEL-DIR-A-001/D_MANAGED": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": true,
+      "request_sha256": "2b613f0b606677a8d547f31eacf2d5751a2e9d194b69ef89c2ec27a6aa1575cf",
+      "response_body_sha256": "fbd2c70367b7949baf727c649ab55fae91ac6f54c70c3d9ede5dd9dcc385567f"
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "category": "PYTHON_ATTRIBUTE_POLICY",
+      "error_type": "ImperativePreflightError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "e497d67092c9defe5f62c9433477449a316979626b9804675f3864e58897ed04",
+      "request_sha256": "5f096b1833cac8d38ccfa7b50fd176a97799d7d9010bc5f6f99f59c811a0e772",
+      "response_body_sha256": "f58417329a72ea2154b4ba334ab71854d1a2fc9b9892b2f543d14e61be893f08"
+    },
+    "ROM-CRE-TOP-A-002/D_FULL": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "request_sha256": "e0acc001cc4da2b9684f829f6463f81e059fae0ac67675601eaab28a5a006d93",
+      "response_body_sha256": "a4dd648dc2c21410d1f526bf64ed16f4bad2b7c2379b3ee7304fc7815869ddae",
+      "unmodified_graph_control": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+        "status": "UNMODIFIED_GRAPH_REJECTED"
+      }
+    },
+    "ROM-CRE-TOP-A-002/D_MANAGED": {
+      "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+      "error_type": "CompilerError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "bb78e0ebcfe6f1791752a722a88cd191c6e09ddbe02f47f613c596a1a6929bcf",
+      "request_sha256": "a91550c1f48ec900c3446265415e406175859205c392353a080787dc657d0676",
+      "response_body_sha256": "f67da003b132401b36049bfd9327ecbea94eab5bc3afce046dafe7f65a42089e"
+    },
+    "ROM-CRE-TOP-A-002/I_NATIVE": {
+      "category": "PYTHON_API_OR_SIGNATURE_ERROR",
+      "diagnostic_output_recovered": false,
+      "diagnostic_output_sha256": null,
+      "diagnostic_returncode": 1,
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "UNRESOLVED",
+      "frozen_strict_itt": null,
+      "python_exception_type": "TypeError",
+      "request_sha256": "bfd8cdb3752a335f88154911bae4040d2a2027d761ef2009804559b1a2941c27",
+      "response_body_sha256": "94e8bca65c9f85960d20d27c7c8449268c33a16acf909599b42d79b9deff642e",
+      "stderr_sha256": "d8d6c66805870ac72f404f2136de2b4ca12ba54b1a488f6b319866b34f6a0010"
+    },
+    "ROM-DEL-DIR-A-001/D_FULL": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "request_sha256": "700f3f90b14dd1f52c54d5fae613b1334f9a685e75b9806d15d8cff141c8d568",
+      "response_body_sha256": "3f8b228528545ad0c0b45eba32e2d6d5c6b026bd0f9f78b91c8ecc9428e84e95",
+      "unmodified_graph_control": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+        "status": "UNMODIFIED_GRAPH_REJECTED"
+      }
+    },
+    "ROM-DEL-DIR-A-001/D_MANAGED": {
+      "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+      "error_type": "CompilerError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "5a529b56873a3d7a7afaf9ef9e3edb06ec1e31b5ed6016dd8014dfc7552122f5",
+      "request_sha256": "dcb6bbce485ed75812d7150215222efadf4b0277ae434b664d5fc6705a6701cc",
+      "response_body_sha256": "cc67fe14ccced02bd35ef146b08e245d4ec3ad959216020a3d502df08cf81b6a"
+    },
+    "ROM-DEL-DIR-A-001/I_NATIVE": {
+      "category": "PYTHON_API_OR_SIGNATURE_ERROR",
+      "diagnostic_output_recovered": false,
+      "diagnostic_output_sha256": null,
+      "diagnostic_returncode": 1,
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "UNRESOLVED",
+      "frozen_strict_itt": null,
+      "python_exception_type": "AttributeError",
+      "request_sha256": "d0d6599a52597acbca69ab3c60be110942eabe682c7840e5f467edc1affcd50a",
+      "response_body_sha256": "b83a321679c46b4934ada6882294bac7a327950a9861486452431cbefcb06e70",
+      "stderr_sha256": "2b48039959767448c3c4ab1571759a078ff1c231c40a90abbf09c327fa954bb6"
+    },
+    "ROM-UPD-DIR-A-001/D_FULL": {
+      "category": "VISIBLE_ANCHOR_MISMATCH",
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "a270b683ba1bb1449ae978b46ba6ff1e6da233f7e62c48d2962e2046f179973f",
+      "request_sha256": "5af2b38704fa8116789a28e53aa735cb08a5c49dc005fd243b520ff38ea30ee8",
+      "response_body_sha256": "1d91ca93560160cdfa8d831fcdb5cadfd71b8fd27a4b1d3f1f704d533b04db32"
+    },
+    "ROM-UPD-DIR-A-001/D_MANAGED": {
+      "category": "OTHER",
+      "error_type": "MarkupParseError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "38b10ab7dce67419fbeb9ce4bb96979e5f9d23eeb1acd8a44889eb501a888ee9",
+      "request_sha256": "36c803ec690fa3a7bdbb00ee5b22c833cab6adee1203580b5eb0bba0c36f3e22",
+      "response_body_sha256": "b476856b0dbdc1080f2cd1712d580bad919dcd538b8962fb003c970925f65de5"
+    },
+    "ROM-UPD-DIR-A-001/I_NATIVE": {
+      "category": "PYTHON_ATTRIBUTE_POLICY",
+      "error_type": "ImperativePreflightError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "e497d67092c9defe5f62c9433477449a316979626b9804675f3864e58897ed04",
+      "request_sha256": "fd52daeda5c74783e01cefeb468dff5d315a8bb7a589bd39398a6327d5cd4e3c",
+      "response_body_sha256": "bf0f0441451e43a6d0f18879dfbddfbf49abc842d0e2c9f6cf718badde98c582"
+    },
+    "ROM-UPD-SPA-A-001/D_FULL": {
+      "category": "MISSING_REFERENCE_OR_FIELD",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "9b7ff457bd45812a6d0f21e7ad9ec175707f116019f39a5345574091460236d9",
+      "request_sha256": "db65014edf1e3e591daca8a3434451fcb4f85ad0db0c82c0f937676029e9c383",
+      "response_body_sha256": "72eff96a5ae4d051d01d415a970f5507cf3f7d82a032880b6cd2230f4ff310eb"
+    },
+    "ROM-UPD-SPA-A-001/D_MANAGED": {
+      "category": "OTHER",
+      "error_type": "MarkupParseError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "4707c41fd1f6ede2bf6bf30e989599722451de52fcdfd11b2b53befa6d0aa84d",
+      "request_sha256": "6b52bb5e491abbb55829f503342de28a08158bb74173f81a0a5278d0509b5b70",
+      "response_body_sha256": "b84978e78d9dee9df2ead10253be2f9991a2c5c0489a405de8e0638fa4a0bd34"
+    },
+    "ROM-UPD-SPA-A-001/I_NATIVE": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": false,
+      "request_sha256": "08de1f372ed46e70c6113131ce5886c717ffedc96ed9efc8216d44f3bc5161ed",
+      "response_body_sha256": "bd9c74f378f30a62e34e12bee6decc07038fb360a95ca632c207082ddd5906c8"
+    },
+    "ROM-UPD-TOP-A-003/D_FULL": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "57f6559e29422646f808002281fea9b2370e4696cee289d3a6274afa07e757d8",
+      "request_sha256": "b5b4f0eec06c9fd788a9356734cd166bac47a0ce4fb1d97c3daa440f5cbbbabd",
+      "response_body_sha256": "6feb5944d7200eefef45ab88e3c4a805a436a84ef8528c73637809788d2dae1e",
+      "unmodified_graph_control": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "57f6559e29422646f808002281fea9b2370e4696cee289d3a6274afa07e757d8",
+        "status": "UNMODIFIED_GRAPH_REJECTED"
+      }
+    },
+    "ROM-UPD-TOP-A-003/D_MANAGED": {
+      "category": "UNSUPPORTED_OPERATION_OR_TYPE",
+      "error_type": "CompilerError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "bb78e0ebcfe6f1791752a722a88cd191c6e09ddbe02f47f613c596a1a6929bcf",
+      "request_sha256": "c4dcdd01b1872bb1deb741be90919131289e4d428bb861064f18671426ca8863",
+      "response_body_sha256": "b0227ceb2cbe4027a64000ca4f0a8096a3f3b6745eb985519cec2fe8a608b62f"
+    },
+    "ROM-UPD-TOP-A-003/I_NATIVE": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": false,
+      "request_sha256": "38885623d41a8873678fd8261cd2457e7f28f0c674d0f395401ceb61484f115a",
+      "response_body_sha256": "376a7c837e409bbeaa7c52bc8f2ac3ce3fdf38cb5fe6841fce6c59d7e592dca7"
+    },
+    "SLB-CRE-SPA-A-001/D_FULL": {
+      "category": "MISSING_REFERENCE_OR_FIELD",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "690849595877a33f1320dc5522a1c9bb327dcb3efee631a02c68acd894f76706",
+      "request_sha256": "383c5053c7cf56889ab75fd629070026d593609127c78150c1d7202cfe26efb0",
+      "response_body_sha256": "5a47ecdf0c225a50e8adc507380e4f47a7959b8e5b5ba151cd972847b6197c4b"
+    },
+    "SLB-CRE-SPA-A-001/D_MANAGED": {
+      "category": "INVALID_STRUCTURE_OR_VALUE",
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "059624303c938383cb16ec02511abf4f1ef20951b2e76d25d8ba8e85189fc267",
+      "request_sha256": "42b442d0d33b35e6fa8ce2019edbdb0601beb99eeda8c52e50d4f98294d9f169",
+      "response_body_sha256": "f840a656a9823de6035298c579c13cab8a3d6bd7307bb59228a60cff62460d28"
+    },
+    "SLB-CRE-SPA-A-001/I_NATIVE": {
+      "category": "PYTHON_API_OR_SIGNATURE_ERROR",
+      "diagnostic_output_recovered": false,
+      "diagnostic_output_sha256": null,
+      "diagnostic_returncode": 1,
+      "error_type": "TextSubmissionBlocked",
+      "frozen_status": "UNRESOLVED",
+      "frozen_strict_itt": null,
+      "python_exception_type": "TypeError",
+      "request_sha256": "c6e74a9a7ab74e9315f66425ebcca49ceb284d643c2a8fb6f83fd339910149c2",
+      "response_body_sha256": "ee1289d99b88040f19097536a96897a2da45980f548f896c767a510613a9aef4",
+      "stderr_sha256": "4553fe78eaedac35e1a48d5418089bb89df93463a0a52bf6b1ef4d14fff8d92d"
+    },
+    "WIN-CRE-DIR-A-001/D_FULL": {
+      "category": "OBJECT_SECTION_RULE",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "9d9e5cdc69d6d70288fce94e9751f35e1cb6f11e915022013ffca581f58f3597",
+      "request_sha256": "3f984ebbc0a3a20a613d2c0cbf1567fa5c3b6f94be1fcedda93e0dd015d39ab9",
+      "response_body_sha256": "bb3c6fff055e41a2295d7ebf12de440e8bcbfd4bb750e367b891584f3319e16c"
+    },
+    "WIN-CRE-DIR-A-001/D_MANAGED": {
+      "category": "OTHER",
+      "error_type": "MarkupParseError",
+      "frozen_status": "SUBMISSION_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "64a27affd25a7ce77e3d9444fa620aee3339d3c73e8375ebd2d02e7cae42897b",
+      "request_sha256": "638a3d520a26a7906a4306c731395582b49ea3765194f8463c02e65e15b72e69",
+      "response_body_sha256": "c9d55f7bf7f49db774f26be0f4eb75a3164497d7d8ff39f3cb5729d7a57b4287"
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": false,
+      "request_sha256": "904c6a92e60f364af95380f9968f16aa0a64a5b6681c7c944c93b873efaaf56e",
+      "response_body_sha256": "8ac0a9cbfab5b77685d1ed6edfcc4494732ffbbe6a01b3c6ee2715264e99157d"
+    },
+    "WIN-UPD-DIR-A-002/D_FULL": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "frozen_status": "XML_COMPILER_REJECTED",
+      "frozen_strict_itt": false,
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "request_sha256": "8b1c9bda17ca264f4d14f40055d24ac005c1af80f595e3bb302087ef973537f4",
+      "response_body_sha256": "fe84badc8eb7404ab4ae5b2c11da1b354d2f5c38c4e5f4350d0d449bcad1dbd2",
+      "unmodified_graph_control": {
+        "category": "OTHER",
+        "error_type": "StandaloneGraphError",
+        "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+        "status": "UNMODIFIED_GRAPH_REJECTED"
+      }
+    },
+    "WIN-UPD-DIR-A-002/D_MANAGED": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": true,
+      "request_sha256": "62326efa8c5f13442c8f7a36a252d7c5aa33c50c7bc04f6fd4d699475521961e",
+      "response_body_sha256": "6b68a5a87aef9f43a40369b29c2aac4cc787fc94dae51d74949552e6dc976b75"
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "category": "NATIVE_SCORED",
+      "frozen_status": "INDEPENDENT_IFC_SCORED",
+      "frozen_strict_itt": false,
+      "request_sha256": "76de787a50e8cc4e1ed5fdfeebf697fa24080fc91337eb85fb16bec28997ad8e",
+      "response_body_sha256": "7d7118035a47d3ced44d7e265648b4b3c63976a1860b798dcbdbf356b2853c2f"
+    }
+  },
+  "status": "FROZEN_33_SLOT_FAILURE_DIAGNOSTICS",
+  "unmodified_full_graph_controls": {
+    "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "status": "UNMODIFIED_GRAPH_REJECTED"
+    },
+    "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "status": "UNMODIFIED_GRAPH_REJECTED"
+    },
+    "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "status": "UNMODIFIED_GRAPH_REJECTED"
+    },
+    "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985": {
+      "category": "OTHER",
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "57f6559e29422646f808002281fea9b2370e4696cee289d3a6274afa07e757d8",
+      "status": "UNMODIFIED_GRAPH_REJECTED"
+    }
+  }
+}

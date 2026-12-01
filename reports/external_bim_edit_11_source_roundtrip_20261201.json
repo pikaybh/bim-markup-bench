@@ -1,0 +1,200 @@
+{
+  "diagnostic_sha256": "e9651725bdfc27193c5293a88001b7f3ed2b989f532c9c532dca7f5b05bd8bf8",
+  "first_attempt_scores_changed": false,
+  "provider_calls": 0,
+  "roundtrip_compiled": 0,
+  "source_count": 9,
+  "source_native_validator_clean": 0,
+  "sources": {
+    "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 2,
+      "native_source_validation_findings": [
+        {
+          "attribute": "RelatedObjects",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 2,
+          "entity_class": "IfcRelAssociatesClassification"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18",
+      "tasks": [
+        "SLB-CRE-SPA-A-001"
+      ]
+    },
+    "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 3,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcOwnerHistory"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b",
+      "tasks": [
+        "ROM-CRE-TOP-A-002"
+      ]
+    },
+    "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 3,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcOwnerHistory"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb",
+      "tasks": [
+        "DOR-DEL-DIR-A-001"
+      ]
+    },
+    "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 3,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcOwnerHistory"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf",
+      "tasks": [
+        "ROM-DEL-DIR-A-001",
+        "ROM-UPD-DIR-A-001",
+        "ROM-UPD-SPA-A-001"
+      ]
+    },
+    "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "57f6559e29422646f808002281fea9b2370e4696cee289d3a6274afa07e757d8",
+      "native_source_finding_count": 4,
+      "native_source_validation_findings": [
+        {
+          "attribute": "IfcCurveBoundedPlane.InnerBoundaries",
+          "category": "REQUIRED_NULL",
+          "count": 4,
+          "entity_class": "IfcCurveBoundedPlane"
+        }
+      ],
+      "reason": "Required attribute absent",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3",
+      "source_sha256": "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348",
+      "tasks": [
+        "DOR-CRE-TOP-A-002"
+      ]
+    },
+    "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 7,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 4,
+          "entity_class": "IfcOwnerHistory"
+        },
+        {
+          "attribute": "RelatedObjects",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcRelAssociatesClassification"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3",
+      "tasks": [
+        "COL-DEL-SPA-A-001"
+      ]
+    },
+    "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 3,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcOwnerHistory"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083",
+      "tasks": [
+        "WIN-CRE-DIR-A-001"
+      ]
+    },
+    "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "c750d9556d8ee11a6c260d894f9c47b5d358b78cabb75598aaf5f46e9e69e5c1",
+      "native_source_finding_count": 3,
+      "native_source_validation_findings": [
+        {
+          "attribute": "LastModifyingApplication",
+          "category": "NATIVE_VALIDATOR_OTHER",
+          "count": 3,
+          "entity_class": "IfcOwnerHistory"
+        }
+      ],
+      "reason": "Native IFC schema validation rejected graph",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3_ADD2",
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9",
+      "tasks": [
+        "WIN-UPD-DIR-A-002"
+      ]
+    },
+    "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985": {
+      "error_type": "StandaloneGraphError",
+      "message_sha256": "57f6559e29422646f808002281fea9b2370e4696cee289d3a6274afa07e757d8",
+      "native_source_finding_count": 6,
+      "native_source_validation_findings": [
+        {
+          "attribute": "IfcCurveBoundedPlane.InnerBoundaries",
+          "category": "REQUIRED_NULL",
+          "count": 6,
+          "entity_class": "IfcCurveBoundedPlane"
+        }
+      ],
+      "reason": "Required attribute absent",
+      "roundtrip_status": "REJECTED",
+      "schema_identifier": "IFC4X3",
+      "source_sha256": "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985",
+      "tasks": [
+        "ROM-UPD-TOP-A-003"
+      ]
+    }
+  },
+  "status": "SOURCE_ONLY_NATIVE_VALIDATION_AND_STRICT_ROUNDTRIP",
+  "target_data_read": false
+}
