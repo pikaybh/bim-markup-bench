@@ -1,0 +1,174 @@
+{
+  "actual_count_calls": 3,
+  "actual_generation_calls": 3,
+  "additional_provider_calls": 0,
+  "approval_sha256": "9d4be376c2a9b81830f5f0a9bb5cbe8e0bb785fdddcb6a4dba10347eda3fd7b0",
+  "candidate_repair": false,
+  "cost": {
+    "count_request_contingency_usd": "0.0410976",
+    "generation_cost_estimate_usd": "0.053172275",
+    "invoice_reconciled": false,
+    "remaining_reserve_micro_usd": 0,
+    "rounded_accounted_micro_usd": 94271
+  },
+  "generated_python_executions": 0,
+  "independent_external_tasks": 1,
+  "limitations": [
+    "one developer-exposed original task, not blinded or representative",
+    "shared metadata-masked observations; original source local",
+    "rejected submissions have zero ITT score, not a native grader measurement",
+    "native preflight is part of the tested workflow",
+    "official executable not reproduced; no published-score equivalence"
+  ],
+  "manifest_sha256": "e1263588796d227dbc9edfe1d0936f101bda97d873a1675ce2c55e03d23a8994",
+  "metric_origin": "independent-reimplementation",
+  "model": "gpt-6-luna",
+  "official_equivalence": false,
+  "order": [
+    "D_MANAGED",
+    "I_NATIVE",
+    "D_FULL"
+  ],
+  "results": {
+    "D_FULL": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "status": "SUBMISSION_REJECTED",
+      "strict_itt": false
+    },
+    "D_MANAGED": {
+      "compiled": true,
+      "itt_score": 0.3865384223602182,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE"
+        ],
+        "final_score": 0.3865384223602182,
+        "geometry": 0.12628193374732122,
+        "ground_truth_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 0.5333333333333333
+      },
+      "result_ifc_sha256": "e15ac354bac059673f6082f72f3e49f8bdd0f4f1a449c98195015e7871d0d981",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false
+    },
+    "I_NATIVE": {
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "status": "SUBMISSION_REJECTED",
+      "strict_itt": false
+    }
+  },
+  "retries": 0,
+  "slots": {
+    "D_FULL": {
+      "count_body_sha256": "6a7e03be4953816af83d14bbd4dfd3e06a8ef72eca1e9a7ef2ee6b238397217c",
+      "count_request_sha256": "0e4538f745ff0d3b8971d62767504014804d96e49dfd2c4b6320f4f8a188ecf4",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 137028,
+        "cache_write_tokens": 137028,
+        "count_request_contingency_usd": "0.0137031",
+        "estimated_generation_cost_usd": "0.0181873",
+        "estimated_total_with_count_contingency_micro_usd": 31891,
+        "preflight_input_count": 137031,
+        "response_id_sha256": "34e7b70cf5ae3b5f7181f7c8ec29c0fe7945e65581e3a50c7d4a99fce8af4935",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 3577,
+        "submission_sha256": "9fa8cd571a478a5611cdc3b848c78085f9e3619b56af0da35261f9c478ecc293",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 137031,
+          "output_tokens": 2117,
+          "reasoning_tokens": 837,
+          "total_tokens": 139148
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "StandaloneGraphError",
+        "reason": "BIM object cannot be hidden in resources",
+        "stage": "XML_VALIDATION"
+      },
+      "request_sha256": "18e4868bfa47acf91f7be613493f4565766dbab48e60bde961563ca238c2c0ef",
+      "response_body_sha256": "549d4b1850ab6c1cafd09b4d8d4a2b394c1a3dfebddf272c0d6ddcaf976899ef"
+    },
+    "D_MANAGED": {
+      "count_body_sha256": "548622dbe49b38175192342b6dfb70066163322f255ad8b88d34d8ff2c8603ca",
+      "count_request_sha256": "9baf00b438098af0bcb0e35fb2b31473d3a5a34239ebf347c6cab81914d84f3c",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 136964,
+        "cache_write_tokens": 136964,
+        "count_request_contingency_usd": "0.0136967",
+        "estimated_generation_cost_usd": "0.0174303",
+        "estimated_total_with_count_contingency_micro_usd": 31127,
+        "final_sha256": "94819bc463eb305ae9e5b87167af5037ee94cc69441dd25fb2f1d4bc092b8332",
+        "preflight_input_count": 136967,
+        "response_id_sha256": "2771a9529eace2d67644b2f925f8081627088cc618b1ec12a345e1ea88eaa885",
+        "status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "submission_bytes": 339,
+        "submission_sha256": "9ed661c076e0015c338774b71ab3484df17a5945ef5a32dd6ef4bfef3705a621",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 136967,
+          "output_tokens": 619,
+          "reasoning_tokens": 462,
+          "total_tokens": 137586
+        }
+      },
+      "rejection_diagnostic": null,
+      "request_sha256": "2efb6b79ea3e8c5f0459769d7c8af8794ea53bd31b4730c289b78d0cd389f87f",
+      "response_body_sha256": "a4215bb543ecadc3dfba614f01742a4697165b0ade4939d33a90b87ce80450ea"
+    },
+    "I_NATIVE": {
+      "count_body_sha256": "bb23fbb51b51858f12a4201f126d3b7fcf2732765e9d637637504d2793837b40",
+      "count_request_sha256": "50c56d9f4d6a3adf33d8fca74b88fc29587a16b837582d1d9685b0dd646683a5",
+      "provider_status": "completed",
+      "receipt": {
+        "cache_pricing_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+        "cache_write_12h_tokens": 0,
+        "cache_write_30m_tokens": 136975,
+        "cache_write_tokens": 136975,
+        "count_request_contingency_usd": "0.0136978",
+        "estimated_generation_cost_usd": "0.017554675",
+        "estimated_total_with_count_contingency_micro_usd": 31253,
+        "preflight_input_count": 136978,
+        "response_id_sha256": "8cb3a8f6561f8f5d870fe03f0cc8344bdf5e63c5e6734c750c85ade985255898",
+        "status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "submission_bytes": 1293,
+        "submission_sha256": "82313f1d742b67dd423facd9bf539bf3e4367bb5793b6360eb807a2d93fc4242",
+        "uncached_input_tokens": 3,
+        "usage": {
+          "cached_tokens": 0,
+          "input_tokens": 136978,
+          "output_tokens": 865,
+          "reasoning_tokens": 423,
+          "total_tokens": 137843
+        }
+      },
+      "rejection_diagnostic": {
+        "error_type": "ImperativePreflightError",
+        "reason": "Unsafe Python identifier",
+        "stage": "PYTHON_PREFLIGHT"
+      },
+      "request_sha256": "e793b3b4677797859ba3f43ca6e2ec53f30863e4ac2c1df45f2a2f181c692355",
+      "response_body_sha256": "ac0544c07b1dbf0a3e2a512d59f4eda09071733bebc27aa8f5e7f6854bad9631"
+    }
+  },
+  "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+  "status": "ACTUAL_EXTERNAL_ONE_TASK_THREE_ARM_EVALUATED",
+  "task_id": "WAL-CRE-SPA-A-003"
+}
