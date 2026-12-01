@@ -1,0 +1,103 @@
+{
+  "actual_model_tasks_scored": 0,
+  "authoring_assumption": "looking east, right is lower-Y door edge; offset applies to lower-Y wall face; span between inner faces",
+  "cached_task_inputs": 30,
+  "candidate_attempts": {
+    "D_MANAGED": {
+      "final_xml_sha256": "a3aa52cee95f4485a2991349cc99cde0f30c0bef9fc9c9734d89ca0f5bcc0847",
+      "sha256": "d9daf9d04668c645bd41c0a16b4ef54696af2972e56a597ae33fadaccfb15a55",
+      "status": "NATIVE_WRITTEN",
+      "submission_sha256": "3ee6bc31a88fc2761080ead4de11720c70ca1f38e658304a0476ac0d8302cc98"
+    },
+    "I_NATIVE": {
+      "sha256": "64a4b03aa3d9267981904bf77d0d9e8364463ccff43c5ceb5f919ce2b74ae300",
+      "status": "NATIVE_WRITTEN"
+    }
+  },
+  "data_transferred_to_provider": false,
+  "existing_pilot_tasks": 36,
+  "gt_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+  "ifcopenshell_version": "0.8.4.post1",
+  "limitations": [
+    "one already public external task, developer control only",
+    "not a model trial or paper score",
+    "host runtime; no ground-truth leakage to authoring stage",
+    "public dataset level CC BY 4.0; separate provider transfer review remains"
+  ],
+  "metric_origin": "independent-reimplementation",
+  "model_calls": 0,
+  "no_candidate_repairs": true,
+  "official_equivalence": false,
+  "public_prompt_sha256": "31a00588498f68ef6791a133b033cc3da442749d5a237e76f0f5817cf095d14d",
+  "scores": {
+    "D_MANAGED": {
+      "failure_codes": [
+        "IFC_TOPOLOGY_DIFFERENCE",
+        "TARGET_GEOMETRY_DIFFERENCE",
+        "TARGET_SEMANTICS_DIFFERENCE"
+      ],
+      "final_score": 0.38466101006835696,
+      "geometry": 0.1206496968717375,
+      "ground_truth_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+      "metric_origin": "independent-reimplementation",
+      "result_ifc_sha256": "d9daf9d04668c645bd41c0a16b4ef54696af2972e56a597ae33fadaccfb15a55",
+      "semantics": 0.5,
+      "source_ifc_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_pass": false,
+      "topology": 0.5333333333333333
+    },
+    "I_NATIVE": {
+      "failure_codes": [
+        "IFC_TOPOLOGY_DIFFERENCE",
+        "TARGET_GEOMETRY_DIFFERENCE",
+        "TARGET_SEMANTICS_DIFFERENCE"
+      ],
+      "final_score": 0.38466101006835696,
+      "geometry": 0.1206496968717375,
+      "ground_truth_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+      "metric_origin": "independent-reimplementation",
+      "result_ifc_sha256": "64a4b03aa3d9267981904bf77d0d9e8364463ccff43c5ceb5f919ce2b74ae300",
+      "semantics": 0.5,
+      "source_ifc_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_pass": false,
+      "topology": 0.5333333333333333
+    },
+    "REFERENCE_SELF_CONTROL": {
+      "failure_codes": [],
+      "final_score": 1.0,
+      "geometry": 1.0,
+      "ground_truth_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+      "metric_origin": "independent-reimplementation",
+      "result_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+      "semantics": 1.0,
+      "source_ifc_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_pass": true,
+      "topology": 1.0
+    },
+    "UNCHANGED_CONTROL": {
+      "failure_codes": [
+        "IFC_TOPOLOGY_DIFFERENCE",
+        "TARGET_GEOMETRY_DIFFERENCE",
+        "TARGET_NOT_FOUND",
+        "TARGET_SEMANTICS_DIFFERENCE"
+      ],
+      "final_score": 0.0,
+      "geometry": 0.0,
+      "ground_truth_ifc_sha256": "2495154c416b1c654d9267e8d6833940082df4f531ffb714394ef8be660d5383",
+      "metric_origin": "independent-reimplementation",
+      "result_ifc_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "semantics": 0.0,
+      "source_ifc_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_pass": false,
+      "topology": 0.0
+    }
+  },
+  "selected_by": "smallest locally available input among fixed 36 candidate tasks; not a replacement cohort",
+  "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de",
+  "status": "ORIGINAL_EXTERNAL_DEVELOPER_CONTROL",
+  "task_id": "WAL-CRE-SPA-A-003"
+}

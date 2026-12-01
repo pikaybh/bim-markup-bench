@@ -1,0 +1,4649 @@
+{
+  "additional_provider_calls": 0,
+  "analysis_unit": "12 paired synthetic wall creation tasks",
+  "by_arm": {
+    "D_FULL": {
+      "confirmed_success_rate": 0.6041666666666666,
+      "failed": 19,
+      "input_tokens": 309016,
+      "output_tokens": 77202,
+      "passed": 29,
+      "reasoning_tokens": 24277,
+      "slots": 48,
+      "total_tokens": 386218,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.6041666666666666
+    },
+    "D_MANAGED": {
+      "confirmed_success_rate": 0.9583333333333334,
+      "failed": 2,
+      "input_tokens": 309216,
+      "output_tokens": 17079,
+      "passed": 46,
+      "reasoning_tokens": 8583,
+      "slots": 48,
+      "total_tokens": 326295,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.9583333333333334
+    },
+    "I_NATIVE": {
+      "confirmed_success_rate": 0.7916666666666666,
+      "failed": 7,
+      "input_tokens": 309920,
+      "output_tokens": 41862,
+      "passed": 38,
+      "reasoning_tokens": 20165,
+      "slots": 48,
+      "total_tokens": 351782,
+      "unresolved": 3,
+      "upper_if_all_unresolved_pass": 0.8541666666666666
+    }
+  },
+  "by_condition": {
+    "current/exact/D_FULL": {
+      "confirmed_success_rate": 0.75,
+      "failed": 3,
+      "input_tokens": 71980,
+      "output_tokens": 13731,
+      "passed": 9,
+      "reasoning_tokens": 4346,
+      "slots": 12,
+      "total_tokens": 85711,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.75
+    },
+    "current/exact/D_MANAGED": {
+      "confirmed_success_rate": 1.0,
+      "failed": 0,
+      "input_tokens": 72030,
+      "output_tokens": 3429,
+      "passed": 12,
+      "reasoning_tokens": 1298,
+      "slots": 12,
+      "total_tokens": 75459,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 1.0
+    },
+    "current/exact/I_NATIVE": {
+      "confirmed_success_rate": 0.8333333333333334,
+      "failed": 2,
+      "input_tokens": 72206,
+      "output_tokens": 9097,
+      "passed": 10,
+      "reasoning_tokens": 4534,
+      "slots": 12,
+      "total_tokens": 81303,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.8333333333333334
+    },
+    "current/line/D_FULL": {
+      "confirmed_success_rate": 0.5833333333333334,
+      "failed": 5,
+      "input_tokens": 71500,
+      "output_tokens": 26183,
+      "passed": 7,
+      "reasoning_tokens": 6806,
+      "slots": 12,
+      "total_tokens": 97683,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.5833333333333334
+    },
+    "current/line/D_MANAGED": {
+      "confirmed_success_rate": 1.0,
+      "failed": 0,
+      "input_tokens": 71550,
+      "output_tokens": 4438,
+      "passed": 12,
+      "reasoning_tokens": 2339,
+      "slots": 12,
+      "total_tokens": 75988,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 1.0
+    },
+    "current/line/I_NATIVE": {
+      "confirmed_success_rate": 0.8333333333333334,
+      "failed": 1,
+      "input_tokens": 71726,
+      "output_tokens": 10752,
+      "passed": 10,
+      "reasoning_tokens": 4691,
+      "slots": 12,
+      "total_tokens": 82478,
+      "unresolved": 1,
+      "upper_if_all_unresolved_pass": 0.9166666666666666
+    },
+    "legacy/exact/D_FULL": {
+      "confirmed_success_rate": 0.6666666666666666,
+      "failed": 4,
+      "input_tokens": 83008,
+      "output_tokens": 14945,
+      "passed": 8,
+      "reasoning_tokens": 4806,
+      "slots": 12,
+      "total_tokens": 97953,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.6666666666666666
+    },
+    "legacy/exact/D_MANAGED": {
+      "confirmed_success_rate": 0.9166666666666666,
+      "failed": 1,
+      "input_tokens": 83058,
+      "output_tokens": 4076,
+      "passed": 11,
+      "reasoning_tokens": 1909,
+      "slots": 12,
+      "total_tokens": 87134,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.9166666666666666
+    },
+    "legacy/exact/I_NATIVE": {
+      "confirmed_success_rate": 0.6666666666666666,
+      "failed": 3,
+      "input_tokens": 83234,
+      "output_tokens": 11013,
+      "passed": 8,
+      "reasoning_tokens": 5506,
+      "slots": 12,
+      "total_tokens": 94247,
+      "unresolved": 1,
+      "upper_if_all_unresolved_pass": 0.75
+    },
+    "legacy/line/D_FULL": {
+      "confirmed_success_rate": 0.4166666666666667,
+      "failed": 7,
+      "input_tokens": 82528,
+      "output_tokens": 22343,
+      "passed": 5,
+      "reasoning_tokens": 8319,
+      "slots": 12,
+      "total_tokens": 104871,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.4166666666666667
+    },
+    "legacy/line/D_MANAGED": {
+      "confirmed_success_rate": 0.9166666666666666,
+      "failed": 1,
+      "input_tokens": 82578,
+      "output_tokens": 5136,
+      "passed": 11,
+      "reasoning_tokens": 3037,
+      "slots": 12,
+      "total_tokens": 87714,
+      "unresolved": 0,
+      "upper_if_all_unresolved_pass": 0.9166666666666666
+    },
+    "legacy/line/I_NATIVE": {
+      "confirmed_success_rate": 0.8333333333333334,
+      "failed": 1,
+      "input_tokens": 82754,
+      "output_tokens": 11000,
+      "passed": 10,
+      "reasoning_tokens": 5434,
+      "slots": 12,
+      "total_tokens": 93754,
+      "unresolved": 1,
+      "upper_if_all_unresolved_pass": 0.9166666666666666
+    }
+  },
+  "collection_sha256": "c9c02a06ab870c6108e63ffa719accdd3e7500c4cf2038511181db2a60a205b3",
+  "cost": {
+    "count_request_contingency_usd": "0.0928152",
+    "generation_cost_estimate_usd": "0.184079700",
+    "invoice_reconciled": false,
+    "rounded_accounted_micro_usd": 276964
+  },
+  "evaluation_sha256": "67b10f5042e938738eb0b0db13b72a4dd52d3f492db0d73be6e894fa394b85e5",
+  "limitations": [
+    "developmental wall creation only",
+    "twelve paired tasks, not 144 independent samples",
+    "reference bundles differ in content and length",
+    "host XML vs isolated Python runtime",
+    "three unresolved Python executions",
+    "surrogate native evaluator, not official external benchmark"
+  ],
+  "manifest_sha256": "ad484d3b872fe3a1ff77696fb9356a1f1b5caffac357ca805c9433d8daad368f",
+  "official_tasks_scored": 0,
+  "paired_comparisons": {
+    "reference": [
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": 3840,
+          "reasoning_tokens": -1513,
+          "total_tokens": -7188
+        },
+        "both_pass_secondary": {
+          "n": 3,
+          "token_difference": {
+            "input_tokens": -2757,
+            "output_tokens": 332,
+            "reasoning_tokens": 139,
+            "total_tokens": -2425
+          }
+        },
+        "categories": {
+          "both_pass": 3,
+          "left_only": 2,
+          "neither": 3,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "legacy/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          2,
+          2
+        ],
+        "pairs": 12,
+        "right": "current/line/D_FULL",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 3,
+              "reasoning_tokens": 8,
+              "total_tokens": -916
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 1497,
+              "reasoning_tokens": -301,
+              "total_tokens": 578
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -57,
+              "reasoning_tokens": -41,
+              "total_tokens": -976
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -1083,
+              "reasoning_tokens": 553,
+              "total_tokens": -2002
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -1310,
+              "reasoning_tokens": 466,
+              "total_tokens": -2229
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 1202,
+              "reasoning_tokens": -598,
+              "total_tokens": 283
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 1119,
+              "reasoning_tokens": -737,
+              "total_tokens": 200
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 269,
+              "reasoning_tokens": 264,
+              "total_tokens": -650
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 1397,
+              "reasoning_tokens": -391,
+              "total_tokens": 478
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -32,
+              "reasoning_tokens": 265,
+              "total_tokens": -951
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -577,
+              "reasoning_tokens": -579,
+              "total_tokens": -1496
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 1412,
+              "reasoning_tokens": -422,
+              "total_tokens": 493
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": -698,
+          "reasoning_tokens": -698,
+          "total_tokens": -11726
+        },
+        "both_pass_secondary": {
+          "n": 11,
+          "token_difference": {
+            "input_tokens": -10109,
+            "output_tokens": -629,
+            "reasoning_tokens": -648,
+            "total_tokens": -10738
+          }
+        },
+        "categories": {
+          "both_pass": 11,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 0
+        },
+        "left": "legacy/line/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          1,
+          1
+        ],
+        "pairs": 12,
+        "right": "current/line/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -69,
+              "reasoning_tokens": -50,
+              "total_tokens": -988
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -166,
+              "reasoning_tokens": -172,
+              "total_tokens": -1085
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 2,
+              "reasoning_tokens": 6,
+              "total_tokens": -917
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -131,
+              "reasoning_tokens": -133,
+              "total_tokens": -1050
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -21,
+              "reasoning_tokens": -28,
+              "total_tokens": -940
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -81,
+              "reasoning_tokens": -81,
+              "total_tokens": -1000
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -294,
+              "reasoning_tokens": 58,
+              "total_tokens": -1213
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -163,
+              "reasoning_tokens": -166,
+              "total_tokens": -1082
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 288,
+              "reasoning_tokens": -66,
+              "total_tokens": -631
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -17,
+              "reasoning_tokens": -15,
+              "total_tokens": -936
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -28,
+              "reasoning_tokens": -29,
+              "total_tokens": -947
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -18,
+              "reasoning_tokens": -22,
+              "total_tokens": -937
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": -248,
+          "reasoning_tokens": -743,
+          "total_tokens": -11276
+        },
+        "both_pass_secondary": {
+          "n": 9,
+          "token_difference": {
+            "input_tokens": -8271,
+            "output_tokens": 354,
+            "reasoning_tokens": 77,
+            "total_tokens": -7917
+          }
+        },
+        "categories": {
+          "both_pass": 9,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 0,
+          "unresolved": 2
+        },
+        "left": "legacy/line/I_NATIVE",
+        "net_success_difference_bounds_right_minus_left": [
+          -1,
+          1
+        ],
+        "pairs": 12,
+        "right": "current/line/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -439,
+              "reasoning_tokens": -147,
+              "total_tokens": -1358
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 256,
+              "reasoning_tokens": 127,
+              "total_tokens": -663
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -219,
+              "reasoning_tokens": -162,
+              "total_tokens": -1138
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": false,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -277,
+              "reasoning_tokens": -191,
+              "total_tokens": -1196
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -263,
+              "reasoning_tokens": -552,
+              "total_tokens": -1182
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 103,
+              "reasoning_tokens": 108,
+              "total_tokens": -816
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 398,
+              "reasoning_tokens": 244,
+              "total_tokens": -521
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 301,
+              "reasoning_tokens": 14,
+              "total_tokens": -618
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -147,
+              "reasoning_tokens": -135,
+              "total_tokens": -1066
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -85,
+              "reasoning_tokens": -51,
+              "total_tokens": -1004
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": null,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -62,
+              "reasoning_tokens": -77,
+              "total_tokens": -981
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 186,
+              "reasoning_tokens": 79,
+              "total_tokens": -733
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": -1214,
+          "reasoning_tokens": -460,
+          "total_tokens": -12242
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": -6433,
+            "output_tokens": -532,
+            "reasoning_tokens": -424,
+            "total_tokens": -6965
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 1,
+          "neither": 2,
+          "right_only": 2,
+          "unresolved": 0
+        },
+        "left": "legacy/exact/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          1,
+          1
+        ],
+        "pairs": 12,
+        "right": "current/exact/D_FULL",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 18,
+              "reasoning_tokens": -48,
+              "total_tokens": -901
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -193,
+              "reasoning_tokens": 22,
+              "total_tokens": -1112
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -232,
+              "reasoning_tokens": -11,
+              "total_tokens": -1151
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -143,
+              "reasoning_tokens": -63,
+              "total_tokens": -1062
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -137,
+              "reasoning_tokens": -51,
+              "total_tokens": -1056
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -189,
+              "reasoning_tokens": -243,
+              "total_tokens": -1108
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 16,
+              "reasoning_tokens": -51,
+              "total_tokens": -903
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -182,
+              "reasoning_tokens": 80,
+              "total_tokens": -1101
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 362,
+              "reasoning_tokens": 135,
+              "total_tokens": -557
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -155,
+              "reasoning_tokens": -236,
+              "total_tokens": -1074
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -182,
+              "reasoning_tokens": -27,
+              "total_tokens": -1101
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -197,
+              "reasoning_tokens": 33,
+              "total_tokens": -1116
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": -647,
+          "reasoning_tokens": -611,
+          "total_tokens": -11675
+        },
+        "both_pass_secondary": {
+          "n": 11,
+          "token_difference": {
+            "input_tokens": -10109,
+            "output_tokens": -772,
+            "reasoning_tokens": -559,
+            "total_tokens": -10881
+          }
+        },
+        "categories": {
+          "both_pass": 11,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 0
+        },
+        "left": "legacy/exact/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          1,
+          1
+        ],
+        "pairs": 12,
+        "right": "current/exact/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -203,
+              "reasoning_tokens": -29,
+              "total_tokens": -1122
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -18,
+              "reasoning_tokens": -15,
+              "total_tokens": -937
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -92,
+              "reasoning_tokens": -89,
+              "total_tokens": -1011
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -34,
+              "reasoning_tokens": -24,
+              "total_tokens": -953
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 125,
+              "reasoning_tokens": -52,
+              "total_tokens": -794
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -64,
+              "reasoning_tokens": -64,
+              "total_tokens": -983
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -116,
+              "reasoning_tokens": -102,
+              "total_tokens": -1035
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -67,
+              "reasoning_tokens": -67,
+              "total_tokens": -986
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -253,
+              "reasoning_tokens": -71,
+              "total_tokens": -1172
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": 189,
+              "reasoning_tokens": 11,
+              "total_tokens": -730
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -67,
+              "reasoning_tokens": -58,
+              "total_tokens": -986
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -47,
+              "reasoning_tokens": -51,
+              "total_tokens": -966
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": -11028,
+          "output_tokens": -1916,
+          "reasoning_tokens": -972,
+          "total_tokens": -12944
+        },
+        "both_pass_secondary": {
+          "n": 6,
+          "token_difference": {
+            "input_tokens": -5514,
+            "output_tokens": -1075,
+            "reasoning_tokens": -455,
+            "total_tokens": -6589
+          }
+        },
+        "categories": {
+          "both_pass": 6,
+          "left_only": 2,
+          "neither": 0,
+          "right_only": 3,
+          "unresolved": 1
+        },
+        "left": "legacy/exact/I_NATIVE",
+        "net_success_difference_bounds_right_minus_left": [
+          1,
+          2
+        ],
+        "pairs": 12,
+        "right": "current/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -12,
+              "reasoning_tokens": 53,
+              "total_tokens": -931
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -67,
+              "reasoning_tokens": 38,
+              "total_tokens": -986
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -117,
+              "reasoning_tokens": -94,
+              "total_tokens": -1036
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -195,
+              "reasoning_tokens": -110,
+              "total_tokens": -1114
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -92,
+              "reasoning_tokens": -38,
+              "total_tokens": -1011
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": null,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -64,
+              "reasoning_tokens": -65,
+              "total_tokens": -983
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -95,
+              "reasoning_tokens": -64,
+              "total_tokens": -1014
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -539,
+              "reasoning_tokens": -241,
+              "total_tokens": -1458
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -520,
+              "reasoning_tokens": -345,
+              "total_tokens": -1439
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -13,
+              "reasoning_tokens": 24,
+              "total_tokens": -932
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -82,
+              "reasoning_tokens": -105,
+              "total_tokens": -1001
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -919,
+              "output_tokens": -120,
+              "reasoning_tokens": -25,
+              "total_tokens": -1039
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      }
+    ],
+    "representation": [
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 50,
+          "output_tokens": -17207,
+          "reasoning_tokens": -5282,
+          "total_tokens": -17157
+        },
+        "both_pass_secondary": {
+          "n": 4,
+          "token_difference": {
+            "input_tokens": 14,
+            "output_tokens": -5930,
+            "reasoning_tokens": -1897,
+            "total_tokens": -5916
+          }
+        },
+        "categories": {
+          "both_pass": 4,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 7,
+          "unresolved": 0
+        },
+        "left": "legacy/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          6,
+          6
+        ],
+        "pairs": 12,
+        "right": "legacy/line/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -2535,
+              "reasoning_tokens": -181,
+              "total_tokens": -2534
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": -904,
+              "reasoning_tokens": -344,
+              "total_tokens": -897
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -1132,
+              "reasoning_tokens": -574,
+              "total_tokens": -1126
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 0,
+              "output_tokens": -2436,
+              "reasoning_tokens": -63,
+              "total_tokens": -2436
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 10,
+              "output_tokens": -2405,
+              "reasoning_tokens": -87,
+              "total_tokens": -2395
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -1231,
+              "reasoning_tokens": -666,
+              "total_tokens": -1228
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -1142,
+              "reasoning_tokens": -993,
+              "total_tokens": -1136
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": -753,
+              "reasoning_tokens": -204,
+              "total_tokens": -742
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -1126,
+              "reasoning_tokens": -552,
+              "total_tokens": -1127
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -1061,
+              "reasoning_tokens": -238,
+              "total_tokens": -1060
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -1351,
+              "reasoning_tokens": -786,
+              "total_tokens": -1350
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 5,
+              "output_tokens": -1131,
+              "reasoning_tokens": -594,
+              "total_tokens": -1126
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 226,
+          "output_tokens": -11343,
+          "reasoning_tokens": -2885,
+          "total_tokens": -11117
+        },
+        "both_pass_secondary": {
+          "n": 4,
+          "token_difference": {
+            "input_tokens": 76,
+            "output_tokens": -3750,
+            "reasoning_tokens": -1182,
+            "total_tokens": -3674
+          }
+        },
+        "categories": {
+          "both_pass": 4,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 6,
+          "unresolved": 1
+        },
+        "left": "legacy/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          5,
+          6
+        ],
+        "pairs": 12,
+        "right": "legacy/line/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -1825,
+              "reasoning_tokens": 30,
+              "total_tokens": -1804
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -556,
+              "reasoning_tokens": -376,
+              "total_tokens": -534
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -438,
+              "reasoning_tokens": -191,
+              "total_tokens": -421
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -1762,
+              "reasoning_tokens": 286,
+              "total_tokens": -1745
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -1886,
+              "reasoning_tokens": 191,
+              "total_tokens": -1870
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -845,
+              "reasoning_tokens": -561,
+              "total_tokens": -824
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -877,
+              "reasoning_tokens": -724,
+              "total_tokens": -855
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -536,
+              "reasoning_tokens": -265,
+              "total_tokens": -518
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -659,
+              "reasoning_tokens": -338,
+              "total_tokens": -642
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -614,
+              "reasoning_tokens": -69,
+              "total_tokens": -596
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -703,
+              "reasoning_tokens": -408,
+              "total_tokens": -683
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -642,
+              "reasoning_tokens": -460,
+              "total_tokens": -625
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 176,
+          "output_tokens": 5864,
+          "reasoning_tokens": 2397,
+          "total_tokens": 6040
+        },
+        "both_pass_secondary": {
+          "n": 9,
+          "token_difference": {
+            "input_tokens": 120,
+            "output_tokens": 3832,
+            "reasoning_tokens": 1459,
+            "total_tokens": 3952
+          }
+        },
+        "categories": {
+          "both_pass": 9,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 1
+        },
+        "left": "legacy/line/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          -1,
+          0
+        ],
+        "pairs": 12,
+        "right": "legacy/line/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": 710,
+              "reasoning_tokens": 211,
+              "total_tokens": 730
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 348,
+              "reasoning_tokens": -32,
+              "total_tokens": 363
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": 694,
+              "reasoning_tokens": 383,
+              "total_tokens": 705
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 674,
+              "reasoning_tokens": 349,
+              "total_tokens": 691
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": 519,
+              "reasoning_tokens": 278,
+              "total_tokens": 525
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 386,
+              "reasoning_tokens": 105,
+              "total_tokens": 404
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": 265,
+              "reasoning_tokens": 269,
+              "total_tokens": 281
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": 217,
+              "reasoning_tokens": -61,
+              "total_tokens": 224
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 467,
+              "reasoning_tokens": 214,
+              "total_tokens": 485
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 447,
+              "reasoning_tokens": 169,
+              "total_tokens": 464
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 648,
+              "reasoning_tokens": 378,
+              "total_tokens": 667
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 12,
+              "output_tokens": 489,
+              "reasoning_tokens": 134,
+              "total_tokens": 501
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 50,
+          "output_tokens": -10869,
+          "reasoning_tokens": -2897,
+          "total_tokens": -10819
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": 20,
+            "output_tokens": -6162,
+            "reasoning_tokens": -1767,
+            "total_tokens": -6142
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "legacy/exact/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          3,
+          3
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -722,
+              "reasoning_tokens": -204,
+              "total_tokens": -721
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": -1047,
+              "reasoning_tokens": -271,
+              "total_tokens": -1040
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -939,
+              "reasoning_tokens": -179,
+              "total_tokens": -933
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 0,
+              "output_tokens": -893,
+              "reasoning_tokens": -280,
+              "total_tokens": -893
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 10,
+              "output_tokens": -954,
+              "reasoning_tokens": -199,
+              "total_tokens": -944
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -926,
+              "reasoning_tokens": -311,
+              "total_tokens": -923
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -845,
+              "reasoning_tokens": -196,
+              "total_tokens": -839
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": -979,
+              "reasoning_tokens": -205,
+              "total_tokens": -968
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -544,
+              "reasoning_tokens": -177,
+              "total_tokens": -545
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -971,
+              "reasoning_tokens": -349,
+              "total_tokens": -970
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -1005,
+              "reasoning_tokens": -251,
+              "total_tokens": -1004
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 5,
+              "output_tokens": -1044,
+              "reasoning_tokens": -275,
+              "total_tokens": -1039
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 226,
+          "output_tokens": -3932,
+          "reasoning_tokens": 700,
+          "total_tokens": -3706
+        },
+        "both_pass_secondary": {
+          "n": 5,
+          "token_difference": {
+            "input_tokens": 85,
+            "output_tokens": -1977,
+            "reasoning_tokens": 150,
+            "total_tokens": -1892
+          }
+        },
+        "categories": {
+          "both_pass": 5,
+          "left_only": 2,
+          "neither": 1,
+          "right_only": 3,
+          "unresolved": 1
+        },
+        "left": "legacy/exact/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          0,
+          1
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -439,
+              "reasoning_tokens": -24,
+              "total_tokens": -418
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -420,
+              "reasoning_tokens": 19,
+              "total_tokens": -398
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -425,
+              "reasoning_tokens": 97,
+              "total_tokens": -408
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -238,
+              "reasoning_tokens": 65,
+              "total_tokens": -221
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -490,
+              "reasoning_tokens": 8,
+              "total_tokens": -474
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -496,
+              "reasoning_tokens": -111,
+              "total_tokens": -475
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -337,
+              "reasoning_tokens": 22,
+              "total_tokens": -315
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -32,
+              "reasoning_tokens": 243,
+              "total_tokens": -14
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 246,
+              "reasoning_tokens": 377,
+              "total_tokens": 263
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -380,
+              "reasoning_tokens": -40,
+              "total_tokens": -362
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -477,
+              "reasoning_tokens": 24,
+              "total_tokens": -457
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -444,
+              "reasoning_tokens": 20,
+              "total_tokens": -427
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 176,
+          "output_tokens": 6937,
+          "reasoning_tokens": 3597,
+          "total_tokens": 7113
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": 99,
+            "output_tokens": 4217,
+            "reasoning_tokens": 2143,
+            "total_tokens": 4316
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 3,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 1
+        },
+        "left": "legacy/exact/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          -3,
+          -2
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": 283,
+              "reasoning_tokens": 180,
+              "total_tokens": 303
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 627,
+              "reasoning_tokens": 290,
+              "total_tokens": 642
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": 514,
+              "reasoning_tokens": 276,
+              "total_tokens": 525
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 655,
+              "reasoning_tokens": 345,
+              "total_tokens": 672
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": 464,
+              "reasoning_tokens": 207,
+              "total_tokens": 470
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 430,
+              "reasoning_tokens": 200,
+              "total_tokens": 448
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": 508,
+              "reasoning_tokens": 218,
+              "total_tokens": 524
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": 947,
+              "reasoning_tokens": 448,
+              "total_tokens": 954
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 790,
+              "reasoning_tokens": 554,
+              "total_tokens": 808
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 591,
+              "reasoning_tokens": 309,
+              "total_tokens": 608
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 528,
+              "reasoning_tokens": 275,
+              "total_tokens": 547
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 12,
+              "output_tokens": 600,
+              "reasoning_tokens": 295,
+              "total_tokens": 612
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 50,
+          "output_tokens": -21745,
+          "reasoning_tokens": -4467,
+          "total_tokens": -21695
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": 29,
+            "output_tokens": -15194,
+            "reasoning_tokens": -2456,
+            "total_tokens": -15165
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 5,
+          "unresolved": 0
+        },
+        "left": "current/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          5,
+          5
+        ],
+        "pairs": 12,
+        "right": "current/line/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -2607,
+              "reasoning_tokens": -239,
+              "total_tokens": -2606
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": -2567,
+              "reasoning_tokens": -215,
+              "total_tokens": -2560
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -1073,
+              "reasoning_tokens": -527,
+              "total_tokens": -1067
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 0,
+              "output_tokens": -1484,
+              "reasoning_tokens": -749,
+              "total_tokens": -1484
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 10,
+              "output_tokens": -1116,
+              "reasoning_tokens": -581,
+              "total_tokens": -1106
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -2514,
+              "reasoning_tokens": -149,
+              "total_tokens": -2511
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -2555,
+              "reasoning_tokens": -198,
+              "total_tokens": -2549
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": -1185,
+              "reasoning_tokens": -634,
+              "total_tokens": -1174
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -2235,
+              "reasoning_tokens": -227,
+              "total_tokens": -2236
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -1046,
+              "reasoning_tokens": -518,
+              "total_tokens": -1045
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -802,
+              "reasoning_tokens": -236,
+              "total_tokens": -801
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 5,
+              "output_tokens": -2561,
+              "reasoning_tokens": -194,
+              "total_tokens": -2556
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 226,
+          "output_tokens": -15431,
+          "reasoning_tokens": -2115,
+          "total_tokens": -15205
+        },
+        "both_pass_secondary": {
+          "n": 6,
+          "token_difference": {
+            "input_tokens": 117,
+            "output_tokens": -10237,
+            "reasoning_tokens": -372,
+            "total_tokens": -10120
+          }
+        },
+        "categories": {
+          "both_pass": 6,
+          "left_only": 0,
+          "neither": 1,
+          "right_only": 4,
+          "unresolved": 1
+        },
+        "left": "current/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          3,
+          4
+        ],
+        "pairs": 12,
+        "right": "current/line/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -2267,
+              "reasoning_tokens": -125,
+              "total_tokens": -2246
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -1797,
+              "reasoning_tokens": 52,
+              "total_tokens": -1775
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -600,
+              "reasoning_tokens": -312,
+              "total_tokens": -583
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -956,
+              "reasoning_tokens": -458,
+              "total_tokens": -939
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -839,
+              "reasoning_tokens": -827,
+              "total_tokens": -823
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -1944,
+              "reasoning_tokens": 145,
+              "total_tokens": -1923
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -1598,
+              "reasoning_tokens": 257,
+              "total_tokens": -1576
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -504,
+              "reasoning_tokens": -515,
+              "total_tokens": -486
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -2203,
+              "reasoning_tokens": -82,
+              "total_tokens": -2186
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -667,
+              "reasoning_tokens": -385,
+              "total_tokens": -649
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -188,
+              "reasoning_tokens": 94,
+              "total_tokens": -168
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -1868,
+              "reasoning_tokens": 41,
+              "total_tokens": -1851
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 176,
+          "output_tokens": 6314,
+          "reasoning_tokens": 2352,
+          "total_tokens": 6490
+        },
+        "both_pass_secondary": {
+          "n": 10,
+          "token_difference": {
+            "input_tokens": 153,
+            "output_tokens": 5509,
+            "reasoning_tokens": 2307,
+            "total_tokens": 5662
+          }
+        },
+        "categories": {
+          "both_pass": 10,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 0,
+          "unresolved": 1
+        },
+        "left": "current/line/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          -2,
+          -1
+        ],
+        "pairs": 12,
+        "right": "current/line/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": 340,
+              "reasoning_tokens": 114,
+              "total_tokens": 360
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 770,
+              "reasoning_tokens": 267,
+              "total_tokens": 785
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": 473,
+              "reasoning_tokens": 215,
+              "total_tokens": 484
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 528,
+              "reasoning_tokens": 291,
+              "total_tokens": 545
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": 277,
+              "reasoning_tokens": -246,
+              "total_tokens": 283
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 570,
+              "reasoning_tokens": 294,
+              "total_tokens": 588
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": 957,
+              "reasoning_tokens": 455,
+              "total_tokens": 973
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": 681,
+              "reasoning_tokens": 119,
+              "total_tokens": 688
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 32,
+              "reasoning_tokens": 145,
+              "total_tokens": 50
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 379,
+              "reasoning_tokens": 133,
+              "total_tokens": 396
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 614,
+              "reasoning_tokens": 330,
+              "total_tokens": 633
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 12,
+              "output_tokens": 693,
+              "reasoning_tokens": 235,
+              "total_tokens": 705
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 50,
+          "output_tokens": -10302,
+          "reasoning_tokens": -3048,
+          "total_tokens": -10252
+        },
+        "both_pass_secondary": {
+          "n": 9,
+          "token_difference": {
+            "input_tokens": 38,
+            "output_tokens": -7711,
+            "reasoning_tokens": -2270,
+            "total_tokens": -7673
+          }
+        },
+        "categories": {
+          "both_pass": 9,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 3,
+          "unresolved": 0
+        },
+        "left": "current/exact/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          3,
+          3
+        ],
+        "pairs": 12,
+        "right": "current/exact/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -943,
+              "reasoning_tokens": -185,
+              "total_tokens": -942
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": -872,
+              "reasoning_tokens": -308,
+              "total_tokens": -865
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -799,
+              "reasoning_tokens": -257,
+              "total_tokens": -793
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 0,
+              "output_tokens": -784,
+              "reasoning_tokens": -241,
+              "total_tokens": -784
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 10,
+              "output_tokens": -692,
+              "reasoning_tokens": -200,
+              "total_tokens": -682
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -801,
+              "reasoning_tokens": -132,
+              "total_tokens": -798
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": -977,
+              "reasoning_tokens": -247,
+              "total_tokens": -971
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": -864,
+              "reasoning_tokens": -352,
+              "total_tokens": -853
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -1159,
+              "reasoning_tokens": -383,
+              "total_tokens": -1160
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -627,
+              "reasoning_tokens": -102,
+              "total_tokens": -626
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -890,
+              "reasoning_tokens": -282,
+              "total_tokens": -889
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 5,
+              "output_tokens": -894,
+              "reasoning_tokens": -359,
+              "total_tokens": -889
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 226,
+          "output_tokens": -4634,
+          "reasoning_tokens": 188,
+          "total_tokens": -4408
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": 130,
+            "output_tokens": -2954,
+            "reasoning_tokens": -84,
+            "total_tokens": -2824
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 2,
+          "neither": 0,
+          "right_only": 3,
+          "unresolved": 0
+        },
+        "left": "current/exact/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          1,
+          1
+        ],
+        "pairs": 12,
+        "right": "current/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -469,
+              "reasoning_tokens": 77,
+              "total_tokens": -448
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -294,
+              "reasoning_tokens": 35,
+              "total_tokens": -272
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -310,
+              "reasoning_tokens": 14,
+              "total_tokens": -293
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -290,
+              "reasoning_tokens": 18,
+              "total_tokens": -273
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -445,
+              "reasoning_tokens": 21,
+              "total_tokens": -429
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -371,
+              "reasoning_tokens": 67,
+              "total_tokens": -350
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 22,
+              "output_tokens": -448,
+              "reasoning_tokens": 9,
+              "total_tokens": -426
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -389,
+              "reasoning_tokens": -78,
+              "total_tokens": -371
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -636,
+              "reasoning_tokens": -103,
+              "total_tokens": -619
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -238,
+              "reasoning_tokens": 220,
+              "total_tokens": -220
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -377,
+              "reasoning_tokens": -54,
+              "total_tokens": -357
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": -367,
+              "reasoning_tokens": -38,
+              "total_tokens": -350
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 176,
+          "output_tokens": 5668,
+          "reasoning_tokens": 3236,
+          "total_tokens": 5844
+        },
+        "both_pass_secondary": {
+          "n": 10,
+          "token_difference": {
+            "input_tokens": 144,
+            "output_tokens": 4701,
+            "reasoning_tokens": 2571,
+            "total_tokens": 4845
+          }
+        },
+        "categories": {
+          "both_pass": 10,
+          "left_only": 2,
+          "neither": 0,
+          "right_only": 0,
+          "unresolved": 0
+        },
+        "left": "current/exact/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          -2,
+          -2
+        ],
+        "pairs": 12,
+        "right": "current/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": 474,
+              "reasoning_tokens": 262,
+              "total_tokens": 494
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 578,
+              "reasoning_tokens": 343,
+              "total_tokens": 593
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 11,
+              "output_tokens": 489,
+              "reasoning_tokens": 271,
+              "total_tokens": 500
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 494,
+              "reasoning_tokens": 259,
+              "total_tokens": 511
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 6,
+              "output_tokens": 247,
+              "reasoning_tokens": 221,
+              "total_tokens": 253
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 430,
+              "reasoning_tokens": 199,
+              "total_tokens": 448
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": 529,
+              "reasoning_tokens": 256,
+              "total_tokens": 545
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 7,
+              "output_tokens": 475,
+              "reasoning_tokens": 274,
+              "total_tokens": 482
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 523,
+              "reasoning_tokens": 280,
+              "total_tokens": 541
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 389,
+              "reasoning_tokens": 322,
+              "total_tokens": 406
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 513,
+              "reasoning_tokens": 228,
+              "total_tokens": 532
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 12,
+              "output_tokens": 527,
+              "reasoning_tokens": 321,
+              "total_tokens": 539
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      }
+    ],
+    "transport": [
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": -7398,
+          "reasoning_tokens": -3513,
+          "total_tokens": -6918
+        },
+        "both_pass_secondary": {
+          "n": 4,
+          "token_difference": {
+            "input_tokens": 160,
+            "output_tokens": -2421,
+            "reasoning_tokens": -1171,
+            "total_tokens": -2261
+          }
+        },
+        "categories": {
+          "both_pass": 4,
+          "left_only": 1,
+          "neither": 3,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "legacy/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          3,
+          3
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/D_FULL",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1702,
+              "reasoning_tokens": -24,
+              "total_tokens": -1662
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -88,
+              "reasoning_tokens": -307,
+              "total_tokens": -48
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -175,
+              "reasoning_tokens": -377,
+              "total_tokens": -135
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1700,
+              "reasoning_tokens": 47,
+              "total_tokens": -1660
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1556,
+              "reasoning_tokens": -4,
+              "total_tokens": -1516
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -330,
+              "reasoning_tokens": -390,
+              "total_tokens": -290
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -581,
+              "reasoning_tokens": -746,
+              "total_tokens": -541
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -45,
+              "reasoning_tokens": -276,
+              "total_tokens": -5
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -429,
+              "reasoning_tokens": -407,
+              "total_tokens": -389
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -172,
+              "reasoning_tokens": 28,
+              "total_tokens": -132
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "neither",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -404,
+              "reasoning_tokens": -606,
+              "total_tokens": -364
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -216,
+              "reasoning_tokens": -451,
+              "total_tokens": -176
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": -1060,
+          "reasoning_tokens": -1128,
+          "total_tokens": -580
+        },
+        "both_pass_secondary": {
+          "n": 10,
+          "token_difference": {
+            "input_tokens": 400,
+            "output_tokens": -1066,
+            "reasoning_tokens": -965,
+            "total_tokens": -666
+          }
+        },
+        "categories": {
+          "both_pass": 10,
+          "left_only": 1,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 0
+        },
+        "left": "legacy/line/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          0,
+          0
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 111,
+              "reasoning_tokens": -47,
+              "total_tokens": 151
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -231,
+              "reasoning_tokens": -234,
+              "total_tokens": -191
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 18,
+              "reasoning_tokens": 18,
+              "total_tokens": 58
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -157,
+              "reasoning_tokens": -170,
+              "total_tokens": -117
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -105,
+              "reasoning_tokens": -116,
+              "total_tokens": -65
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -25,
+              "reasoning_tokens": -35,
+              "total_tokens": 15
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -284,
+              "reasoning_tokens": 51,
+              "total_tokens": -244
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -271,
+              "reasoning_tokens": -277,
+              "total_tokens": -231
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 153,
+              "reasoning_tokens": -32,
+              "total_tokens": 193
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -82,
+              "reasoning_tokens": -83,
+              "total_tokens": -42
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -58,
+              "reasoning_tokens": -71,
+              "total_tokens": -18
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -129,
+              "reasoning_tokens": -132,
+              "total_tokens": -89
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": 13,
+          "reasoning_tokens": 72,
+          "total_tokens": 493
+        },
+        "both_pass_secondary": {
+          "n": 7,
+          "token_difference": {
+            "input_tokens": 280,
+            "output_tokens": -87,
+            "reasoning_tokens": 52,
+            "total_tokens": 193
+          }
+        },
+        "categories": {
+          "both_pass": 7,
+          "left_only": 2,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 2
+        },
+        "left": "legacy/line/I_NATIVE",
+        "net_success_difference_bounds_right_minus_left": [
+          -3,
+          -1
+        ],
+        "pairs": 12,
+        "right": "legacy/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -316,
+              "reasoning_tokens": -78,
+              "total_tokens": -276
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 48,
+              "reasoning_tokens": 88,
+              "total_tokens": 88
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -162,
+              "reasoning_tokens": -89,
+              "total_tokens": -122
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -176,
+              "reasoning_tokens": -174,
+              "total_tokens": -136
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -160,
+              "reasoning_tokens": -187,
+              "total_tokens": -120
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 19,
+              "reasoning_tokens": 60,
+              "total_tokens": 59
+            },
+            "right_success": null,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -41,
+              "reasoning_tokens": 0,
+              "total_tokens": -1
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 459,
+              "reasoning_tokens": 232,
+              "total_tokens": 499
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 476,
+              "reasoning_tokens": 308,
+              "total_tokens": 516
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 62,
+              "reasoning_tokens": 57,
+              "total_tokens": 102
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": null,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -178,
+              "reasoning_tokens": -174,
+              "total_tokens": -138
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -18,
+              "reasoning_tokens": 29,
+              "total_tokens": 22
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": -12452,
+          "reasoning_tokens": -2460,
+          "total_tokens": -11972
+        },
+        "both_pass_secondary": {
+          "n": 4,
+          "token_difference": {
+            "input_tokens": 160,
+            "output_tokens": -6751,
+            "reasoning_tokens": 79,
+            "total_tokens": -6591
+          }
+        },
+        "categories": {
+          "both_pass": 4,
+          "left_only": 3,
+          "neither": 0,
+          "right_only": 5,
+          "unresolved": 0
+        },
+        "left": "current/line/D_FULL",
+        "net_success_difference_bounds_right_minus_left": [
+          2,
+          2
+        ],
+        "pairs": 12,
+        "right": "current/exact/D_FULL",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1687,
+              "reasoning_tokens": -80,
+              "total_tokens": -1647
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1778,
+              "reasoning_tokens": 16,
+              "total_tokens": -1738
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -350,
+              "reasoning_tokens": -347,
+              "total_tokens": -310
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -760,
+              "reasoning_tokens": -569,
+              "total_tokens": -720
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -383,
+              "reasoning_tokens": -521,
+              "total_tokens": -343
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1721,
+              "reasoning_tokens": -35,
+              "total_tokens": -1681
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1684,
+              "reasoning_tokens": -60,
+              "total_tokens": -1644
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -496,
+              "reasoning_tokens": -460,
+              "total_tokens": -456
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1464,
+              "reasoning_tokens": 119,
+              "total_tokens": -1424
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -295,
+              "reasoning_tokens": -473,
+              "total_tokens": -255
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -9,
+              "reasoning_tokens": -54,
+              "total_tokens": 31
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -1825,
+              "reasoning_tokens": 4,
+              "total_tokens": -1785
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": -1009,
+          "reasoning_tokens": -1041,
+          "total_tokens": -529
+        },
+        "both_pass_secondary": {
+          "n": 12,
+          "token_difference": {
+            "input_tokens": 480,
+            "output_tokens": -1009,
+            "reasoning_tokens": -1041,
+            "total_tokens": -529
+          }
+        },
+        "categories": {
+          "both_pass": 12,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 0,
+          "unresolved": 0
+        },
+        "left": "current/line/D_MANAGED",
+        "net_success_difference_bounds_right_minus_left": [
+          0,
+          0
+        ],
+        "pairs": 12,
+        "right": "current/exact/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -23,
+              "reasoning_tokens": -26,
+              "total_tokens": 17
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -83,
+              "reasoning_tokens": -77,
+              "total_tokens": -43
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -76,
+              "reasoning_tokens": -77,
+              "total_tokens": -36
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -60,
+              "reasoning_tokens": -61,
+              "total_tokens": -20
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 41,
+              "reasoning_tokens": -140,
+              "total_tokens": 81
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -8,
+              "reasoning_tokens": -18,
+              "total_tokens": 32
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -106,
+              "reasoning_tokens": -109,
+              "total_tokens": -66
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -175,
+              "reasoning_tokens": -178,
+              "total_tokens": -135
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -388,
+              "reasoning_tokens": -37,
+              "total_tokens": -348
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 124,
+              "reasoning_tokens": -57,
+              "total_tokens": 164
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -97,
+              "reasoning_tokens": -100,
+              "total_tokens": -57
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -158,
+              "reasoning_tokens": -161,
+              "total_tokens": -118
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      },
+      {
+        "all_attempt_token_difference": {
+          "input_tokens": 480,
+          "output_tokens": -1655,
+          "reasoning_tokens": -157,
+          "total_tokens": -1175
+        },
+        "both_pass_secondary": {
+          "n": 8,
+          "token_difference": {
+            "input_tokens": 320,
+            "output_tokens": -1431,
+            "reasoning_tokens": -522,
+            "total_tokens": -1111
+          }
+        },
+        "categories": {
+          "both_pass": 8,
+          "left_only": 2,
+          "neither": 0,
+          "right_only": 1,
+          "unresolved": 1
+        },
+        "left": "current/line/I_NATIVE",
+        "net_success_difference_bounds_right_minus_left": [
+          -1,
+          0
+        ],
+        "pairs": 12,
+        "right": "current/exact/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 111,
+              "reasoning_tokens": 122,
+              "total_tokens": 151
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-001"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -275,
+              "reasoning_tokens": -1,
+              "total_tokens": -235
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -60,
+              "reasoning_tokens": -21,
+              "total_tokens": -20
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-003"
+          },
+          {
+            "left_success": null,
+            "pair": "unresolved",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -94,
+              "reasoning_tokens": -93,
+              "total_tokens": -54
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 11,
+              "reasoning_tokens": 327,
+              "total_tokens": 51
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -148,
+              "reasoning_tokens": -113,
+              "total_tokens": -108
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-006"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -534,
+              "reasoning_tokens": -308,
+              "total_tokens": -494
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-007"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -381,
+              "reasoning_tokens": -23,
+              "total_tokens": -341
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-008"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 103,
+              "reasoning_tokens": 98,
+              "total_tokens": 143
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-009"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": 134,
+              "reasoning_tokens": 132,
+              "total_tokens": 174
+            },
+            "right_success": false,
+            "task_id": "OWN-REF-TRANS-010"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -198,
+              "reasoning_tokens": -202,
+              "total_tokens": -158
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-011"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 40,
+              "output_tokens": -324,
+              "reasoning_tokens": -75,
+              "total_tokens": -284
+            },
+            "right_success": true,
+            "task_id": "OWN-REF-TRANS-012"
+          }
+        ]
+      }
+    ]
+  },
+  "reference_transport_interaction": {
+    "D_FULL": {
+      "resolved_mean": -0.08333333333333333,
+      "resolved_tasks": 12,
+      "task_rows": [
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-001"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-002"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-003"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-004"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-005"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-006"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-007"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-008"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-009"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-010"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-011"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-012"
+        }
+      ],
+      "unresolved_tasks": 0
+    },
+    "D_MANAGED": {
+      "resolved_mean": 0.0,
+      "resolved_tasks": 12,
+      "task_rows": [
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-001"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-002"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-003"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-004"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-005"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-006"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-007"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-008"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-009"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-010"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-011"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-012"
+        }
+      ],
+      "unresolved_tasks": 0
+    },
+    "I_NATIVE": {
+      "resolved_mean": 0.1111111111111111,
+      "resolved_tasks": 9,
+      "task_rows": [
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-001"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-002"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-003"
+        },
+        {
+          "difference_in_differences": null,
+          "task_id": "OWN-REF-TRANS-004"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-005"
+        },
+        {
+          "difference_in_differences": null,
+          "task_id": "OWN-REF-TRANS-006"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-007"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-008"
+        },
+        {
+          "difference_in_differences": 1,
+          "task_id": "OWN-REF-TRANS-009"
+        },
+        {
+          "difference_in_differences": -1,
+          "task_id": "OWN-REF-TRANS-010"
+        },
+        {
+          "difference_in_differences": null,
+          "task_id": "OWN-REF-TRANS-011"
+        },
+        {
+          "difference_in_differences": 0,
+          "task_id": "OWN-REF-TRANS-012"
+        }
+      ],
+      "unresolved_tasks": 3
+    }
+  },
+  "status": "FINAL_DESCRIPTIVE_PAIRED_ANALYSIS",
+  "statuses": {
+    "NATIVE_GRADE_REJECTED": 3,
+    "PASS": 113,
+    "SUBMISSION_REJECTED": 23,
+    "UNRESOLVED_EXECUTION_OR_ENVIRONMENT": 3,
+    "XML_COMPILER_REJECTED": 2
+  },
+  "total": {
+    "confirmed_success_rate": 0.7847222222222222,
+    "failed": 28,
+    "input_tokens": 928152,
+    "output_tokens": 136143,
+    "passed": 113,
+    "reasoning_tokens": 53025,
+    "slots": 144,
+    "total_tokens": 1064295,
+    "unresolved": 3,
+    "upper_if_all_unresolved_pass": 0.8055555555555556
+  }
+}
