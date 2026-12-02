@@ -1,0 +1,946 @@
+{
+  "acquisition_sha256": "f0a67cf29e9246e9cf8864f12d1adec5397ea894bae66861618639bd67e79fce",
+  "approved_spend_usd": "0",
+  "engine_sha256": {
+    "src/evaluation/bim_edit_scorer.py": "d6e4ccb238a7deaf9bcd6c9d6b0998cfaeb367c1d3036ebd332e503327c12288",
+    "src/imperative_control/tool_policy.py": "4efa421e310ab5a0a8932dae6376086db45fc6c9ae01e9351fb6c85810a0a389",
+    "src/runner/external_worker_diagnostics.py": "deb39a5d2f32dddd5371a4b6f666d78658bc2784bf970d88ba71759f9a1fcfc2",
+    "src/runner/generated_candidate.py": "6b1b3e80d645d6b690ca41a3a6345fc9b0f07a2ebd68de26fd82346b7c003c76",
+    "src/runner/own_crud_isolated_worker.py": "482dbe1280e72f5d64a1be195a3050fbfb9ce2f2412d1ecfc4f7cd468d272f8c",
+    "src/runtime/compiler.py": "d031727f1e5c5fcad81205167547d26ef062c8be805e2fb0383bcc8ab4751ed4",
+    "src/runtime/external_managed_state.py": "45e721e118ef0cc5b2cfc03ed524442997ff392e446b4b24b34bc8dc2bc0dc21",
+    "src/runtime/external_source_delta.py": "58a09868d6ba8420e76ccbc768a587d2c2f07b063a8dd44d3f154cfcd3dbe2ec",
+    "src/runtime/external_space_dependencies.py": "8b4121b2877e51c6060bd358069199dc703414e246910ec8ef33c5926ed00ce4",
+    "src/runtime/external_space_topology.py": "a4b2ef87a80aeba3362360abf9ab91ccd4a9f919c86fb9e62a150b91e2ab9971",
+    "src/runtime/managed_projected_state.py": "31cca10bf17ec1f050a84d85b0cb45b39c468eb1619d5f34ff18db57ebc7257a",
+    "src/runtime/standalone_ifc_graph.py": "7a2c2e797bfa570e4ffe7fcfbbaadd781b8e9824fddc273b0f3a2a8f22b0b03b",
+    "tools/exact_text_replacement_candidate.py": "6d533f81560f55d99bc16e8a51e1e71e2bd7a12a19e949f67eb375ea6aa98ffb",
+    "tools/external_bim_edit_v2_candidate.py": "d48ba3b2588af446d70a2623433d6e794611f8f469011d72662415c5bdfe9d7a",
+    "tools/reference_transport_admission.py": "e7dcdca431f35989e1ce2f7e40d8a2a0cd3f96f716cd46031d3c120660b0f9a7"
+  },
+  "exposure": {
+    "distinct_prior_byte_hashes": 225,
+    "prior_bytes_scanned": 95245567,
+    "prior_cached_ifc_paths_scanned": 502,
+    "prior_ifc_paths_skipped": 0,
+    "rows": {
+      "COL-CRE-TOP-A-002": {
+        "max_prior_shared_element_guids": 6,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 8,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 10,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 6
+      },
+      "DOR-UPD-TOP-A-001": {
+        "max_prior_shared_element_guids": 7,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 6,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 7,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 10,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 7
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 16,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 7
+      },
+      "ROM-CRE-SPA-A-003": {
+        "max_prior_shared_element_guids": 11,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 11,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 8,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 27,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 6
+      },
+      "ROM-DEL-SPA-A-003": {
+        "max_prior_shared_element_guids": 19,
+        "max_prior_shared_spatial_guids": 7,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 11,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 7,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 5,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 21,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 7
+      },
+      "ROM-DEL-TOP-A-004": {
+        "max_prior_shared_element_guids": 5,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 4,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 5,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 10,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 7
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 17,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 8
+      },
+      "SLB-CRE-TOP-A-004": {
+        "max_prior_shared_element_guids": 0,
+        "max_prior_shared_spatial_guids": 5,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 5
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 7,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 5
+      },
+      "SLB-DEL-TOP-A-004": {
+        "max_prior_shared_element_guids": 0,
+        "max_prior_shared_spatial_guids": 5,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 5
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 7,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 5
+      },
+      "SLB-UPD-SPA-A-003": {
+        "max_prior_shared_element_guids": 4,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 4,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 4,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "WAL-UPD-DIR-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 6,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 6
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 6
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 10,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 6
+      },
+      "WAL-UPD-DIR-A-002": {
+        "max_prior_shared_element_guids": 12,
+        "max_prior_shared_spatial_guids": 6,
+        "new_source_guid_overlaps": [
+          {
+            "element_guids": 3,
+            "other_task_id": "ROM-CRE-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "ROM-DEL-SPA-A-003",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "DOR-UPD-TOP-A-001",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-CRE-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 0,
+            "other_task_id": "SLB-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "COL-CRE-TOP-A-002",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 3,
+            "other_task_id": "ROM-DEL-TOP-A-004",
+            "spatial_guids": 5
+          },
+          {
+            "element_guids": 2,
+            "other_task_id": "SLB-UPD-SPA-A-003",
+            "spatial_guids": 5
+          }
+        ],
+        "reference_exact_duplicate_in_prior_cache": false,
+        "source_element_guid_count": 13,
+        "source_exact_duplicate_in_prior_cache": false,
+        "source_spatial_guid_count": 6
+      }
+    },
+    "scope": "repository data/tests and named local benchmark directories; not complete historical or publisher lineage proof"
+  },
+  "hypothetical_reserve_micro_all_slots": 1660500,
+  "independent_lineage_verified": false,
+  "launch_allowed": false,
+  "local_token_totals_ready": {
+    "cl100k_base": 3053481,
+    "o200k_base": 3042397
+  },
+  "max_reference_tokens": 275489,
+  "new_reference_semantics_read": false,
+  "per_asset_rights_certified": false,
+  "planned_slots": 27,
+  "provider_calls": 0,
+  "provider_transfer_approved": false,
+  "ready_slots": 24,
+  "ready_tasks": 8,
+  "rows": [
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "98204e0478b629aff59790cc1dd871637db86dab566eae83901f3887c6632b66",
+          "count_request_sha256": "f6fe008afb99d182892bd775d7baf9233d8635a6ee4c9139fc555e2e8cbd701f",
+          "local_tokens": {
+            "cl100k_base": 210970,
+            "o200k_base": 210295
+          },
+          "request_sha256": "bf29a55afabf44252f994e4ab4c0704bd2152bede19f112b9b37b1f23db09625",
+          "shared_sha256": "9518f7f835f7d1e3cbd96278829d1df154a799d29b4e1032376755d9561dcd91",
+          "source_sha256": "c86fd5dc679aca1ecb314b63f0a3f9651fd01cfdf2a01c85fd81596748808096"
+        },
+        "D_MANAGED": {
+          "base_sha256": "3e04d938437bf470eab896d5ba21991a310a46bb057bcc1a2b3da91e1e7947c4",
+          "count_request_sha256": "ad661a90ae6cc14200f8b0e592bbcd8bec0214bf350eed893bc7bb6000574d96",
+          "local_tokens": {
+            "cl100k_base": 210910,
+            "o200k_base": 210236
+          },
+          "request_sha256": "8bcd4e756227b94b7b49d35774dcc9905a4d50a3f78221c6188f0a8fb8771fdb",
+          "shared_sha256": "9518f7f835f7d1e3cbd96278829d1df154a799d29b4e1032376755d9561dcd91",
+          "source_sha256": "c86fd5dc679aca1ecb314b63f0a3f9651fd01cfdf2a01c85fd81596748808096"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "737e56744dce4f341ed125d3289866b9675febe4469596a61d485b568c2fd52c",
+          "local_tokens": {
+            "cl100k_base": 210927,
+            "o200k_base": 210252
+          },
+          "request_sha256": "749bfc106f71cebfff1c25bcd392912e8316e6aa2a8e3b914ff4b68fe9253128",
+          "shared_sha256": "9518f7f835f7d1e3cbd96278829d1df154a799d29b4e1032376755d9561dcd91",
+          "source_sha256": "c86fd5dc679aca1ecb314b63f0a3f9651fd01cfdf2a01c85fd81596748808096"
+        }
+      },
+      "masked_entity_count": 7,
+      "max_reference_tokens": 210970,
+      "operation": "create",
+      "shared_sha256": "9518f7f835f7d1e3cbd96278829d1df154a799d29b4e1032376755d9561dcd91",
+      "source_sha256": "c86fd5dc679aca1ecb314b63f0a3f9651fd01cfdf2a01c85fd81596748808096",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "ROM-CRE-SPA-A-003"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "5f336c840671ce1c0c583c4bfb23a9becc1c035bf53238e78bfd955f536aaf2a",
+          "count_request_sha256": "c530c9965e3329524d896d7ec0d0c425ab5e6df96fc8cee9a52cbe346126807d",
+          "local_tokens": {
+            "cl100k_base": 190208,
+            "o200k_base": 189613
+          },
+          "request_sha256": "3da5a1152754111a6d9beba3d0595b95cee04156f9f90bc81dad0862d7ed688d",
+          "shared_sha256": "4e1a57c6617a897961bc700d56ea3b9b861b23f924ea775d26c6463588e8eb51",
+          "source_sha256": "d2e7fbb20542c5c7410d5c9e4f234f085e4b89180f5d7b625c832e6888b692e7"
+        },
+        "D_MANAGED": {
+          "base_sha256": "cd0fdf8541f8f9d9bd08ee66a76a989862d1e3b8a92fc09361bf241e99f7d46d",
+          "count_request_sha256": "45d9de646f5ce68732f2914ee84b89f3cd01345df162eebc4de4c7072dde2053",
+          "local_tokens": {
+            "cl100k_base": 190143,
+            "o200k_base": 189549
+          },
+          "request_sha256": "16eebb86d588b0684351c957eb21d10eca19b615058b16fc179485185214f7bb",
+          "shared_sha256": "4e1a57c6617a897961bc700d56ea3b9b861b23f924ea775d26c6463588e8eb51",
+          "source_sha256": "d2e7fbb20542c5c7410d5c9e4f234f085e4b89180f5d7b625c832e6888b692e7"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "3c384eb2ceda3b2d7911112f344e4167f845f4dc8d151ba160262b9afa2b85e4",
+          "local_tokens": {
+            "cl100k_base": 190157,
+            "o200k_base": 189561
+          },
+          "request_sha256": "2c9254d0fc49cb27ae808cb2ed9b52b67e81aa0a4967a09c3679804f8bf715e9",
+          "shared_sha256": "4e1a57c6617a897961bc700d56ea3b9b861b23f924ea775d26c6463588e8eb51",
+          "source_sha256": "d2e7fbb20542c5c7410d5c9e4f234f085e4b89180f5d7b625c832e6888b692e7"
+        }
+      },
+      "masked_entity_count": 7,
+      "max_reference_tokens": 190208,
+      "operation": "delete",
+      "shared_sha256": "4e1a57c6617a897961bc700d56ea3b9b861b23f924ea775d26c6463588e8eb51",
+      "source_sha256": "d2e7fbb20542c5c7410d5c9e4f234f085e4b89180f5d7b625c832e6888b692e7",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "ROM-DEL-SPA-A-003"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "8506054e4834c043a6960a5563b152f849b632c0c1a1c9788c644fc980fa893a",
+          "count_request_sha256": "3b20a60ae192be2a666077cf3c421b1faac38a502f1024a70c5a6970f4e2a224",
+          "local_tokens": {
+            "cl100k_base": 275489,
+            "o200k_base": 275020
+          },
+          "request_sha256": "7e578e654db182447dab61402058ba94a6b30d53c82e070c6f29c195d8951894",
+          "shared_sha256": "ca4a25576802720e05a0ce6434a2c5c58a2941089b38e8bb5ae9d519617b976c",
+          "source_sha256": "998c7427b520e475ac8fe2afc284de439b948ef7538015ce5bdbd6c226104b88"
+        },
+        "D_MANAGED": {
+          "base_sha256": "359e93ffd918a1bd28088191f8149c391a70357717014a9420e949e47e16418a",
+          "count_request_sha256": "f175b2619b86bbf19069501a74bb16273b3322edc470f7df000e54eacfb97174",
+          "local_tokens": {
+            "cl100k_base": 275421,
+            "o200k_base": 274952
+          },
+          "request_sha256": "6d506a9d23df289782b655e422451b416251f82eba4b96ff87d9f6c62c7b5f33",
+          "shared_sha256": "ca4a25576802720e05a0ce6434a2c5c58a2941089b38e8bb5ae9d519617b976c",
+          "source_sha256": "998c7427b520e475ac8fe2afc284de439b948ef7538015ce5bdbd6c226104b88"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "444549b2a3a58f52b6c3c1019cd2a940f91bb36a39dfd1612dc6d939ae19e058",
+          "local_tokens": {
+            "cl100k_base": 275443,
+            "o200k_base": 274973
+          },
+          "request_sha256": "494184afdf57548a40c94c6ab451b0012d2568937b1bad5f01e9e3ddb2d42de4",
+          "shared_sha256": "ca4a25576802720e05a0ce6434a2c5c58a2941089b38e8bb5ae9d519617b976c",
+          "source_sha256": "998c7427b520e475ac8fe2afc284de439b948ef7538015ce5bdbd6c226104b88"
+        }
+      },
+      "masked_entity_count": 7,
+      "max_reference_tokens": 275489,
+      "operation": "update",
+      "shared_sha256": "ca4a25576802720e05a0ce6434a2c5c58a2941089b38e8bb5ae9d519617b976c",
+      "source_sha256": "998c7427b520e475ac8fe2afc284de439b948ef7538015ce5bdbd6c226104b88",
+      "status": "REFERENCE_INPUT_CAP_EXCEEDED",
+      "task_id": "DOR-UPD-TOP-A-001"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "cca75ac527a535fba45d8b5734b575bcef55b46d6392e40cbd81f1eb445096a5",
+          "count_request_sha256": "f7f0e9f5975c1e258217058bb09537f4ade1383fa33ff538fbb4f6b89eb8138f",
+          "local_tokens": {
+            "cl100k_base": 34343,
+            "o200k_base": 34057
+          },
+          "request_sha256": "fc9f44c034b60c55d1347f85e2591e1817d0a30554911a2ebe073c496d61991e",
+          "shared_sha256": "9ec63585ee985c53bc95f43ef1025a5a04bf8e118e502c28dea0e84d4d2769d2",
+          "source_sha256": "51ae0950a8e761c1bc59d076ce203bc967a443855b5fead669b4f5d48eba2d6b"
+        },
+        "D_MANAGED": {
+          "base_sha256": "0da322b94173269ccd94e91cae7156928fcd4eb81f2abf1699a352128d23239b",
+          "count_request_sha256": "aa8df2b268c3677084717b45931a90c3d24fa60740e974643074c276e426df78",
+          "local_tokens": {
+            "cl100k_base": 34273,
+            "o200k_base": 33987
+          },
+          "request_sha256": "0be1ebc5f84409e7e34153728b3ee420d00f15782ba6f6192aab6d63051d9931",
+          "shared_sha256": "9ec63585ee985c53bc95f43ef1025a5a04bf8e118e502c28dea0e84d4d2769d2",
+          "source_sha256": "51ae0950a8e761c1bc59d076ce203bc967a443855b5fead669b4f5d48eba2d6b"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "419571beae101c7743f0893806b738d43cbc377131d42172bc7268f97a8ba999",
+          "local_tokens": {
+            "cl100k_base": 34294,
+            "o200k_base": 34006
+          },
+          "request_sha256": "f716337c86fc4d9d2179d85685be95b066580c2c335b99b366f7662cea7b27f0",
+          "shared_sha256": "9ec63585ee985c53bc95f43ef1025a5a04bf8e118e502c28dea0e84d4d2769d2",
+          "source_sha256": "51ae0950a8e761c1bc59d076ce203bc967a443855b5fead669b4f5d48eba2d6b"
+        }
+      },
+      "masked_entity_count": 5,
+      "max_reference_tokens": 34343,
+      "operation": "create",
+      "shared_sha256": "9ec63585ee985c53bc95f43ef1025a5a04bf8e118e502c28dea0e84d4d2769d2",
+      "source_sha256": "51ae0950a8e761c1bc59d076ce203bc967a443855b5fead669b4f5d48eba2d6b",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "SLB-CRE-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "0cc8955f7092d38a29ce0dbe3c09af26ae75ca02fbb0ce5028c4fbd53eebaf2e",
+          "count_request_sha256": "53c12dca3f56607476704424272301bcc960e6374141682e566765770ee1319c",
+          "local_tokens": {
+            "cl100k_base": 33638,
+            "o200k_base": 33361
+          },
+          "request_sha256": "f9e591d4a64be92d64f71839214c417623942563014d3cbde9fb5e261adadd53",
+          "shared_sha256": "071910c02f248505fadb8d341b60ea5c89a7e3e269f65654dd660189cddadd31",
+          "source_sha256": "5f26b762b78c338a50c664824eaa31cb6d23f58613bf3a8ab069709b4f35d048"
+        },
+        "D_MANAGED": {
+          "base_sha256": "10b5ae52bf152ded1d64354b01da2c2cf2afd9e5cddfe2d7b8b7ae6719709d10",
+          "count_request_sha256": "372487ae2cc8ae51c733daaf73700d58d3b6db3cab99b2f64bfcd1cd4969a0d3",
+          "local_tokens": {
+            "cl100k_base": 33572,
+            "o200k_base": 33294
+          },
+          "request_sha256": "3c5571d3e31f2cc0b6a0666c05946fc02a662f64ee18842d6dd2b081807e91ce",
+          "shared_sha256": "071910c02f248505fadb8d341b60ea5c89a7e3e269f65654dd660189cddadd31",
+          "source_sha256": "5f26b762b78c338a50c664824eaa31cb6d23f58613bf3a8ab069709b4f35d048"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "364a672d1d3032e3cf23c47d8a3a3a5b7160055782774df65b8db3ca2d8837d8",
+          "local_tokens": {
+            "cl100k_base": 33586,
+            "o200k_base": 33307
+          },
+          "request_sha256": "da00beab9640b6dd39438ec309999a6dd203eba3b403136152c8f587d714efcd",
+          "shared_sha256": "071910c02f248505fadb8d341b60ea5c89a7e3e269f65654dd660189cddadd31",
+          "source_sha256": "5f26b762b78c338a50c664824eaa31cb6d23f58613bf3a8ab069709b4f35d048"
+        }
+      },
+      "masked_entity_count": 5,
+      "max_reference_tokens": 33638,
+      "operation": "delete",
+      "shared_sha256": "071910c02f248505fadb8d341b60ea5c89a7e3e269f65654dd660189cddadd31",
+      "source_sha256": "5f26b762b78c338a50c664824eaa31cb6d23f58613bf3a8ab069709b4f35d048",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "SLB-DEL-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "6a2f46b5de6208c7269d2527aa6b72a3f7e751322758cdaa60fcdc011516f40d",
+          "count_request_sha256": "623141d8abcc3f28583437dcc5be6e09f9303cc9c9a380932300a3b6a8158e3e",
+          "local_tokens": {
+            "cl100k_base": 176415,
+            "o200k_base": 175913
+          },
+          "request_sha256": "168310c0970314b14331c5130952dd5b7e2ab0487103806b7ae32547d3704314",
+          "shared_sha256": "148ec1ad206e9950de5b8bcd8a3562635b3fd8d0141fda7d062e7640f45324ca",
+          "source_sha256": "813ee77edb7fcf58586696803e91139e62d9706469cbe7539c85c7469f4867dd"
+        },
+        "D_MANAGED": {
+          "base_sha256": "d6a266d3d375f7361cb9ec50a9a09e92a64d6165fbdbc0f7c2133f005157944c",
+          "count_request_sha256": "902f35eb837530be5ae76b6b5dda9d1e30375739ba6ad8cfb3f4e6662d2dac2d",
+          "local_tokens": {
+            "cl100k_base": 176351,
+            "o200k_base": 175850
+          },
+          "request_sha256": "6b1958ffab7e1cd674bdca7c75dd5dd9b29d16ac7e46a4c78052c506c30d5ba6",
+          "shared_sha256": "148ec1ad206e9950de5b8bcd8a3562635b3fd8d0141fda7d062e7640f45324ca",
+          "source_sha256": "813ee77edb7fcf58586696803e91139e62d9706469cbe7539c85c7469f4867dd"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "5011c4a6d2aa2ab865a86c4ba3358e55323511ab39b7c7611812d1329bdf7c0c",
+          "local_tokens": {
+            "cl100k_base": 176366,
+            "o200k_base": 175864
+          },
+          "request_sha256": "2c8a7046444fca9207f957bc2bd32f00918ccee4ab8e190e480264e0cd0d38cf",
+          "shared_sha256": "148ec1ad206e9950de5b8bcd8a3562635b3fd8d0141fda7d062e7640f45324ca",
+          "source_sha256": "813ee77edb7fcf58586696803e91139e62d9706469cbe7539c85c7469f4867dd"
+        }
+      },
+      "masked_entity_count": 7,
+      "max_reference_tokens": 176415,
+      "operation": "update",
+      "shared_sha256": "148ec1ad206e9950de5b8bcd8a3562635b3fd8d0141fda7d062e7640f45324ca",
+      "source_sha256": "813ee77edb7fcf58586696803e91139e62d9706469cbe7539c85c7469f4867dd",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "WAL-UPD-DIR-A-002"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "c0949b6283ec3c8c2558b89a1109d257d37cef083d515b0f2f4412ce1ce3cc18",
+          "count_request_sha256": "70baa0e8f6c43cdc9204249f5372e59753e832aa36d3b95de2d07eabadd9e2e8",
+          "local_tokens": {
+            "cl100k_base": 150980,
+            "o200k_base": 150552
+          },
+          "request_sha256": "e504d55b69bf7312c891dd5b90f6b7d24c325bc4f520bd81d8983eb58adc1c3f",
+          "shared_sha256": "83a19d732ecac8872edc5e0d7757bd9ac82f837ad9901cb5ba7137770b96de0e",
+          "source_sha256": "4de8b399f0619720bf665d742ef6de8d06eb310680befab2f9ff99e3e2f45085"
+        },
+        "D_MANAGED": {
+          "base_sha256": "b6e2d055ee54e9b4bab857903823796e084b44d405816d1a14f85545186edfae",
+          "count_request_sha256": "a169b60ff11d7e486fd61425f156629c51dcb942a73988ed79c3ae069f685d18",
+          "local_tokens": {
+            "cl100k_base": 150908,
+            "o200k_base": 150480
+          },
+          "request_sha256": "90d345660384ae7ad7c53bf8147c4ea7e42c4fcce538f89970d34993ff65a735",
+          "shared_sha256": "83a19d732ecac8872edc5e0d7757bd9ac82f837ad9901cb5ba7137770b96de0e",
+          "source_sha256": "4de8b399f0619720bf665d742ef6de8d06eb310680befab2f9ff99e3e2f45085"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "473957762b81abed45f67baa6e23621578c57ac5044004fc1545d364c614afe1",
+          "local_tokens": {
+            "cl100k_base": 150927,
+            "o200k_base": 150498
+          },
+          "request_sha256": "68e61ace8ae6dc49673fc03130dfe2312922112e0d677f12a45a1c76126ec294",
+          "shared_sha256": "83a19d732ecac8872edc5e0d7757bd9ac82f837ad9901cb5ba7137770b96de0e",
+          "source_sha256": "4de8b399f0619720bf665d742ef6de8d06eb310680befab2f9ff99e3e2f45085"
+        }
+      },
+      "masked_entity_count": 6,
+      "max_reference_tokens": 150980,
+      "operation": "create",
+      "shared_sha256": "83a19d732ecac8872edc5e0d7757bd9ac82f837ad9901cb5ba7137770b96de0e",
+      "source_sha256": "4de8b399f0619720bf665d742ef6de8d06eb310680befab2f9ff99e3e2f45085",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "COL-CRE-TOP-A-002"
+    },
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "a25fdc5c563557be238a383616c14c59c43bdf1dd9bf83067e2f4a5bc4d8232d",
+          "count_request_sha256": "3dd8a6bd3b9fc9092d9276df5f16a0113631b1465d4a55dcd351b948756793eb",
+          "local_tokens": {
+            "cl100k_base": 174130,
+            "o200k_base": 173551
+          },
+          "request_sha256": "afe6b5d3232acf1120dad87d58dae923ebf802e7501fa3a718dd627e3ebada1e",
+          "shared_sha256": "37bb82dabfe0b13eec42bb5af627221c43d4ad4b7385cf7f9810c2bdf2ef78de",
+          "source_sha256": "dc3cf948a50538a4817c533889fa8877737b89b3226b3cd6647907aaf91067c7"
+        },
+        "D_MANAGED": {
+          "base_sha256": "6c96f55a6cdc107153332b7693b355ea826d89c540521add67a882f2f9fbaf24",
+          "count_request_sha256": "ee88120bd3d28fe449292b9841065635d7209850469faa78f4233e615266a06e",
+          "local_tokens": {
+            "cl100k_base": 174057,
+            "o200k_base": 173477
+          },
+          "request_sha256": "d164e392f43324a2cc4bb10993aeb6947cc6eb9bc5e1244b21b890dea1ad1467",
+          "shared_sha256": "37bb82dabfe0b13eec42bb5af627221c43d4ad4b7385cf7f9810c2bdf2ef78de",
+          "source_sha256": "dc3cf948a50538a4817c533889fa8877737b89b3226b3cd6647907aaf91067c7"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "e3142626ade29159308d13484007f84abbcb179fd639d8e025a0fcdbf46ecef9",
+          "local_tokens": {
+            "cl100k_base": 174077,
+            "o200k_base": 173496
+          },
+          "request_sha256": "45251697b367aa49b03b75fd1d54b16e16d79b666a862213a16701bdf22d12b4",
+          "shared_sha256": "37bb82dabfe0b13eec42bb5af627221c43d4ad4b7385cf7f9810c2bdf2ef78de",
+          "source_sha256": "dc3cf948a50538a4817c533889fa8877737b89b3226b3cd6647907aaf91067c7"
+        }
+      },
+      "masked_entity_count": 6,
+      "max_reference_tokens": 174130,
+      "operation": "delete",
+      "shared_sha256": "37bb82dabfe0b13eec42bb5af627221c43d4ad4b7385cf7f9810c2bdf2ef78de",
+      "source_sha256": "dc3cf948a50538a4817c533889fa8877737b89b3226b3cd6647907aaf91067c7",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "ROM-DEL-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "arms": {
+        "D_FULL": {
+          "base_sha256": "20db134eb1b7b3f247fe2ea1050d049713e2f64e0bbeaa01736f498526c24dd7",
+          "count_request_sha256": "5c9fa5b242b7a2fd92b2f6e64b581067dd86c80d4ee4324ce4ddee8f21bff2e4",
+          "local_tokens": {
+            "cl100k_base": 47450,
+            "o200k_base": 47100
+          },
+          "request_sha256": "3d7e1ce3c8f58ccf91be2d878210406710009653893dd0f545ea33961a58d84f",
+          "shared_sha256": "ad8990d38d5c65c2d601df09b8162483bad1b7a42395a8da041347806a412aa7",
+          "source_sha256": "69a34a6072a287d81945263970e579a4425e128a240675e5fe6cec95f36fbd7e"
+        },
+        "D_MANAGED": {
+          "base_sha256": "db453a6b05363ed82af9202196ce635d1b3e8e05e4709bd43c3ac9c3d30d72db",
+          "count_request_sha256": "2a1c7bf3a23523878e65754d26fc81c00e7195ab61093a1149678d99992135ad",
+          "local_tokens": {
+            "cl100k_base": 47392,
+            "o200k_base": 47042
+          },
+          "request_sha256": "dd2995a8bd547653d87bab7d5761655850f246244680dcf6f16836da2d2e4665",
+          "shared_sha256": "ad8990d38d5c65c2d601df09b8162483bad1b7a42395a8da041347806a412aa7",
+          "source_sha256": "69a34a6072a287d81945263970e579a4425e128a240675e5fe6cec95f36fbd7e"
+        },
+        "I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "870cbe2adf04707bc61ec0ff466d4c28cda9c9060269f60da235ff678a1acf8c",
+          "local_tokens": {
+            "cl100k_base": 47407,
+            "o200k_base": 47056
+          },
+          "request_sha256": "e3b8902addd7f395441509c629a1800556eb36642763fcfa26a861ff520f46c8",
+          "shared_sha256": "ad8990d38d5c65c2d601df09b8162483bad1b7a42395a8da041347806a412aa7",
+          "source_sha256": "69a34a6072a287d81945263970e579a4425e128a240675e5fe6cec95f36fbd7e"
+        }
+      },
+      "masked_entity_count": 5,
+      "max_reference_tokens": 47450,
+      "operation": "update",
+      "shared_sha256": "ad8990d38d5c65c2d601df09b8162483bad1b7a42395a8da041347806a412aa7",
+      "source_sha256": "69a34a6072a287d81945263970e579a4425e128a240675e5fe6cec95f36fbd7e",
+      "status": "OFFLINE_REQUEST_READY",
+      "task_id": "SLB-UPD-SPA-A-003"
+    }
+  ],
+  "selection_sha256": "2516586656714b572b4f6765907df9cea17028ccc10b234aa7c040e20735f3ac",
+  "status": "SOURCE_ONLY_SCREEN_NOT_EXECUTION_AUTHORIZED",
+  "status_counts": {
+    "OFFLINE_REQUEST_READY": 8,
+    "REFERENCE_INPUT_CAP_EXCEEDED": 1
+  },
+  "task_count": 9,
+  "v2_manifest_sha256": "71d371e14789f35991a929ba43645536b957fd50849bd23258c800c5a598029e"
+}

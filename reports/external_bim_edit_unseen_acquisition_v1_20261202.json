@@ -1,0 +1,205 @@
+{
+  "independent_lineage_verified": false,
+  "model_revision": "0ae510bd21865def4e2c6145c1244f01a1e3bcb9",
+  "per_asset_third_party_rights_certified": false,
+  "private_separate_source_reference_paths": true,
+  "provider_calls": 0,
+  "provider_transfer_approved": false,
+  "publisher_license": "CC BY 4.0",
+  "publisher_readme_sha256": "8f0c7e5b67cd5f155f6570a713fd5f75ed8202614734e37df3566efa045460d2",
+  "reference_semantics_read": false,
+  "rows": [
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "operation": "create",
+      "reference": {
+        "git_blob_sha1": "a610efca5ce549d4231fb758ec37f32d485762f9",
+        "publisher_path": "simple/13_gt.ifc",
+        "sha256": "62915f2ac7c00e34a7272064aea7273c6d664f8d4cbb491549907e8aa9dc91ed",
+        "size": 177774
+      },
+      "source": {
+        "git_blob_sha1": "a7b29d5cd6ea2d3cee4ed9278bf3d6049b84625e",
+        "publisher_path": "simple/13_input.ifc",
+        "sha256": "c86fd5dc679aca1ecb314b63f0a3f9651fd01cfdf2a01c85fd81596748808096",
+        "size": 171926
+      },
+      "task_id": "ROM-CRE-SPA-A-003"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "operation": "delete",
+      "reference": {
+        "git_blob_sha1": "71aa1a85707b19efdde5966d78df5dd766d16d05",
+        "publisher_path": "simple/15_gt.ifc",
+        "sha256": "d23912f6b81ed0eea8ff1064abc09341e9357f483cc6b2f5fde4af043bb8ef82",
+        "size": 149502
+      },
+      "source": {
+        "git_blob_sha1": "19f2982dafd00c120c57e2a9a86fdc1aaf1848aa",
+        "publisher_path": "simple/15_input.ifc",
+        "sha256": "d2e7fbb20542c5c7410d5c9e4f234f085e4b89180f5d7b625c832e6888b692e7",
+        "size": 154750
+      },
+      "task_id": "ROM-DEL-SPA-A-003"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "operation": "update",
+      "reference": {
+        "git_blob_sha1": "cf4773f4056653993720ab255314165ebae66812",
+        "publisher_path": "simple/20_gt.ifc",
+        "sha256": "52171e03ebe657010e11afdd6a71b14254b6b5d5871280d0d2f83668fbb3b1e4",
+        "size": 219568
+      },
+      "source": {
+        "git_blob_sha1": "85567d8742c150c80e87880724257aa13a0fc222",
+        "publisher_path": "simple/20_input.ifc",
+        "sha256": "998c7427b520e475ac8fe2afc284de439b948ef7538015ce5bdbd6c226104b88",
+        "size": 219586
+      },
+      "task_id": "DOR-UPD-TOP-A-001"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "operation": "create",
+      "reference": {
+        "git_blob_sha1": "843b530a3888a69fa5504fd82985e32a93066386",
+        "publisher_path": "simple/22_gt.ifc",
+        "sha256": "094a62d21d905d2cd4d42e81b11dc8d865de9a5a7121b22bbeac49ebbceb42b9",
+        "size": 28440
+      },
+      "source": {
+        "git_blob_sha1": "6370931f647927ef23339e1e4f89e4b89456ad10",
+        "publisher_path": "simple/22_input.ifc",
+        "sha256": "51ae0950a8e761c1bc59d076ce203bc967a443855b5fead669b4f5d48eba2d6b",
+        "size": 26511
+      },
+      "task_id": "SLB-CRE-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "operation": "delete",
+      "reference": {
+        "git_blob_sha1": "d93f406b2b41334df2a936d16d30cc8be2e78a14",
+        "publisher_path": "simple/24_gt.ifc",
+        "sha256": "7cc8564616b9aab982a5d61e4135de986045bffbabc7b18620d552f4e251a775",
+        "size": 23918
+      },
+      "source": {
+        "git_blob_sha1": "89a60d24adc8708ddd8bd65a216373a487c68386",
+        "publisher_path": "simple/24_input.ifc",
+        "sha256": "5f26b762b78c338a50c664824eaa31cb6d23f58613bf3a8ab069709b4f35d048",
+        "size": 25874
+      },
+      "task_id": "SLB-DEL-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "operation": "update",
+      "reference": {
+        "git_blob_sha1": "abfef0c72dfdc7dee8e8816849e89950b979ea0e",
+        "publisher_path": "simple/task006-update-ground-truth.ifc",
+        "sha256": "d96b7f378fae01088be1aae3832a011e7163924fae0cad4e9f79a7e77f0a98bb",
+        "size": 137175
+      },
+      "source": {
+        "git_blob_sha1": "a55196bf5f2b8bcadca4348a2475960aa25fbed1",
+        "publisher_path": "simple/task006-update-input.ifc",
+        "sha256": "813ee77edb7fcf58586696803e91139e62d9706469cbe7539c85c7469f4867dd",
+        "size": 137152
+      },
+      "task_id": "WAL-UPD-DIR-A-002"
+    },
+    {
+      "arm_order": [
+        "D_FULL",
+        "D_MANAGED",
+        "I_NATIVE"
+      ],
+      "operation": "create",
+      "reference": {
+        "git_blob_sha1": "71b707d9025f096453be769c2a60e18b942f46bd",
+        "publisher_path": "simple/10_gt.ifc",
+        "sha256": "0011e99e92ed53b298ba803de84c0907b9eedada647a51a8226710d81f1278d6",
+        "size": 125449
+      },
+      "source": {
+        "git_blob_sha1": "47fe86c5eccf07acdc6d0a450c608f0a2bde438e",
+        "publisher_path": "simple/10_input.ifc",
+        "sha256": "4de8b399f0619720bf665d742ef6de8d06eb310680befab2f9ff99e3e2f45085",
+        "size": 121626
+      },
+      "task_id": "COL-CRE-TOP-A-002"
+    },
+    {
+      "arm_order": [
+        "D_MANAGED",
+        "I_NATIVE",
+        "D_FULL"
+      ],
+      "operation": "delete",
+      "reference": {
+        "git_blob_sha1": "a0ee25f6aa02a8b77c7d6a1e248f683615d10150",
+        "publisher_path": "simple/27_gt.ifc",
+        "sha256": "6dfd9a7c8027fb2bf5c1ada89cb4b1f7fc9895725394444fb3e4bde9456c877f",
+        "size": 136855
+      },
+      "source": {
+        "git_blob_sha1": "f6adf358239f928ab99120d8e9ebf114aa039647",
+        "publisher_path": "simple/27_input.ifc",
+        "sha256": "dc3cf948a50538a4817c533889fa8877737b89b3226b3cd6647907aaf91067c7",
+        "size": 141523
+      },
+      "task_id": "ROM-DEL-TOP-A-004"
+    },
+    {
+      "arm_order": [
+        "I_NATIVE",
+        "D_FULL",
+        "D_MANAGED"
+      ],
+      "operation": "update",
+      "reference": {
+        "git_blob_sha1": "3d46019582a0770d9b148456b1833a496859b364",
+        "publisher_path": "simple/08_gt.ifc",
+        "sha256": "f5604fd3cf4290dd86d770e7f3d954ead683add88af27dd3c006d2f9e73d9bd7",
+        "size": 37967
+      },
+      "source": {
+        "git_blob_sha1": "bfedc9d749a298c36a21e197eff38243dc4b3e95",
+        "publisher_path": "simple/08_input.ifc",
+        "sha256": "69a34a6072a287d81945263970e579a4425e128a240675e5fe6cec95f36fbd7e",
+        "size": 37970
+      },
+      "task_id": "SLB-UPD-SPA-A-003"
+    }
+  ],
+  "selection_sha256": "2516586656714b572b4f6765907df9cea17028ccc10b234aa7c040e20735f3ac",
+  "status": "PUBLISHER_BYTES_VERIFIED_NOT_LAUNCH_AUTHORIZED",
+  "total_bytes": 2073566
+}
