@@ -1,0 +1,89 @@
+{
+  "actual_provider_tokens": null,
+  "approved": false,
+  "approved_spend_usd": "0",
+  "arms": {
+    "D_FULL": {
+      "count_request_sha256": "fd4136109f05770fe564eda033a57e080835f3c5c136e3fe600a0f413b68379a",
+      "local_reference_tokens": {
+        "cl100k_base": 11843,
+        "o200k_base": 11740
+      },
+      "local_render_sha256": "83210ee5e4872437deb531ea0d289cf402b691d6c94b7050978081c1a85caa08",
+      "provider_input_count": null,
+      "request_sha256": "82d0241b0eb94e4fe0e190f9a9612dd54937bc77eb84628083ecf552b3e5eaa4"
+    },
+    "D_MANAGED": {
+      "count_request_sha256": "93fe95a96725d772b874c4a60907fbca20adb21c3be723ca99aaedc0035f7016",
+      "local_reference_tokens": {
+        "cl100k_base": 11850,
+        "o200k_base": 11746
+      },
+      "local_render_sha256": "71e2b767281fb8d133289f138ee552b738b1a0d204e4d4c445a6677945b723c0",
+      "provider_input_count": null,
+      "request_sha256": "989535a725b7dd947d4ce57c955ccf13855401dff19980640ee3ffca8c8fd865"
+    },
+    "I_NATIVE": {
+      "count_request_sha256": "3a2715ee9801a5fc84d77c42a0c37d77044c460b96f798ed151190e48dcb425d",
+      "local_reference_tokens": {
+        "cl100k_base": 11863,
+        "o200k_base": 11759
+      },
+      "local_render_sha256": "f1ca416a2dfb0f57bbfcb8d5d0ac4f861ec3a417a942204a455b06ea2effa38c",
+      "provider_input_count": null,
+      "request_sha256": "e03306b2e95f6e923254621830f062e4dfb7052b3e40de6f86a074a86ebc3dc6"
+    }
+  },
+  "concurrency": 1,
+  "feedback_rounds": 0,
+  "frozen_original_plan_changed": false,
+  "generation_attempts_per_arm": 1,
+  "generation_timeout_seconds": 90,
+  "input_cap": 20000,
+  "input_usd_per_million": "0.75",
+  "live_transport_implemented": false,
+  "local_evaluation_admission_seconds": 180,
+  "max_standard_token_cost_usd": "0.126",
+  "model_access_verified": false,
+  "model_generated_python_authorized": false,
+  "model_launch_allowed": false,
+  "model_snapshot_candidate": "gpt-5.4-mini-2026-03-17",
+  "official_tasks_scored": 0,
+  "order": [
+    "D_MANAGED",
+    "I_NATIVE",
+    "D_FULL"
+  ],
+  "output_cap_including_reasoning": 6000,
+  "output_usd_per_million": "4.50",
+  "price_quote_date": "2026-11-30",
+  "price_reference": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+  "proposed_cap_usd": "0.15",
+  "protocol_id": "OWN-G3-PILOT-PROPOSED-V1",
+  "provider_calls": 0,
+  "provider_token_count_calls": 0,
+  "python_worker_timeout_seconds": 15,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "required_before_live": [
+    "OWNER_APPROVAL_MODEL_BUDGET_AND_OWN_SOURCE_TRANSFER",
+    "VERIFY_MODEL_ACCESS_AND_SDK",
+    "EXACT_PROVIDER_INPUT_COUNT",
+    "DURABLE_LIVE_RESERVATION_AND_RECEIPT_RECONCILIATION",
+    "MODEL_GENERATED_PYTHON_EXECUTION_GATE",
+    "MODEL_OUTPUT_COMPILATION_AND_GRADING"
+  ],
+  "retries": 0,
+  "runtime_environment_matched": false,
+  "scope": "ONE_OWN_SYNTHETIC_TASK_SMOKE_TEST",
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "source_tool_calls": 0,
+  "status": "PROPOSED_NOT_APPROVED_NO_LIVE_TRANSPORT",
+  "submission_byte_cap": 32768,
+  "task_id": "OWN-G3-WALL-HEIGHT-001"
+}

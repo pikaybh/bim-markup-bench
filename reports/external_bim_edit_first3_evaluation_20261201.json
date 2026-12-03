@@ -1,0 +1,334 @@
+{
+  "actual_generation_calls": 9,
+  "additional_provider_calls": 0,
+  "candidate_repair": false,
+  "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+  "failed": 7,
+  "limitations": [
+    "three original tasks selected by first eligible operation, not a representative sample",
+    "metadata-masked common observations",
+    "rejected submissions counted zero ITT, no native score",
+    "trusted host XML compiler vs isolated Python worker",
+    "official executable not reproduced"
+  ],
+  "metric_origin": "independent-reimplementation",
+  "official_equivalence": false,
+  "order": [
+    "WIN-CRE-DIR-A-001/D_MANAGED",
+    "WIN-CRE-DIR-A-001/I_NATIVE",
+    "WIN-CRE-DIR-A-001/D_FULL",
+    "DOR-DEL-DIR-A-001/I_NATIVE",
+    "DOR-DEL-DIR-A-001/D_FULL",
+    "DOR-DEL-DIR-A-001/D_MANAGED",
+    "WIN-UPD-DIR-A-002/I_NATIVE",
+    "WIN-UPD-DIR-A-002/D_FULL",
+    "WIN-UPD-DIR-A-002/D_MANAGED"
+  ],
+  "passed": 2,
+  "results": {
+    "DOR-DEL-DIR-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": null,
+        "response_body_sha256": "e378bbbb91a9bb2aeb1e7e66558b09fd61a412a876905420dd6ba3e880857f51",
+        "slot": "DOR-DEL-DIR-A-001/D_FULL",
+        "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 173616,
+        "output_tokens": 961,
+        "reasoning_tokens": 261,
+        "total_tokens": 174577
+      }
+    },
+    "DOR-DEL-DIR-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": "5bc892bdde141bd1691b51fcb8e6eeed9aaa1484ea075263f8c5e9b95b47cfe1",
+        "response_body_sha256": "fbd2c70367b7949baf727c649ab55fae91ac6f54c70c3d9ede5dd9dcc385567f",
+        "slot": "DOR-DEL-DIR-A-001/D_MANAGED",
+        "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": false,
+        "itt_score": 1.0,
+        "native_score": {
+          "failure_codes": [],
+          "final_score": 1.0,
+          "geometry": 1.0,
+          "ground_truth_ifc_sha256": "6ad0feb3ad48a617536bead80908f76103e6888c57a48cd98fd6716ddd76f504",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 1.0,
+          "strict_pass": true,
+          "topology": 1.0
+        },
+        "result_ifc_sha256": "2655076cb067833a72a838bebfc31bdddf76111a6b87271217429e7598f5f063",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": true
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 173550,
+        "output_tokens": 356,
+        "reasoning_tokens": 145,
+        "total_tokens": 173906
+      }
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": null,
+        "response_body_sha256": "f58417329a72ea2154b4ba334ab71854d1a2fc9b9892b2f543d14e61be893f08",
+        "slot": "DOR-DEL-DIR-A-001/I_NATIVE",
+        "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "ImperativePreflightError",
+          "reason": "Unsafe dynamic attribute reflection or IFC attribute",
+          "stage": "PYTHON_PREFLIGHT"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 173566,
+        "output_tokens": 853,
+        "reasoning_tokens": 445,
+        "total_tokens": 174419
+      }
+    },
+    "WIN-CRE-DIR-A-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": null,
+        "response_body_sha256": "bb3c6fff055e41a2295d7ebf12de440e8bcbfd4bb750e367b891584f3319e16c",
+        "slot": "WIN-CRE-DIR-A-001/D_FULL",
+        "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "StandaloneGraphError",
+          "reason": "BIM object cannot be hidden in resources",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 184615,
+        "output_tokens": 1824,
+        "reasoning_tokens": 680,
+        "total_tokens": 186439
+      }
+    },
+    "WIN-CRE-DIR-A-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": null,
+        "response_body_sha256": "c9d55f7bf7f49db774f26be0f4eb75a3164497d7d8ff39f3cb5729d7a57b4287",
+        "slot": "WIN-CRE-DIR-A-001/D_MANAGED",
+        "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+      },
+      "result": {
+        "compiled": false,
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "rejection": {
+          "error_type": "MarkupParseError",
+          "reason": "Other validation rejection",
+          "stage": "XML_VALIDATION"
+        },
+        "status": "SUBMISSION_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 184546,
+        "output_tokens": 933,
+        "reasoning_tokens": 611,
+        "total_tokens": 185479
+      }
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": "e330a7196ea517fc734be65dfb380699f4704077ee086784c00732b9eb7cf017",
+        "response_body_sha256": "8ac0a9cbfab5b77685d1ed6edfcc4494732ffbbe6a01b3c6ee2715264e99157d",
+        "slot": "WIN-CRE-DIR-A-001/I_NATIVE",
+        "source_sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": true,
+        "itt_score": 0.041957332356916406,
+        "native_score": {
+          "failure_codes": [
+            "IFC_TOPOLOGY_DIFFERENCE",
+            "TARGET_GEOMETRY_DIFFERENCE",
+            "TARGET_SEMANTICS_DIFFERENCE",
+            "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+          ],
+          "final_score": 0.041957332356916406,
+          "geometry": 0.009205330404082562,
+          "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 0.0,
+          "strict_pass": false,
+          "topology": 0.11666666666666665
+        },
+        "result_ifc_sha256": "2fb5d7818f27c8a14b365d1a84049c878ff1510dabd4e58bf8f718bff80ca9d2",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 184565,
+        "output_tokens": 1355,
+        "reasoning_tokens": 356,
+        "total_tokens": 185920
+      }
+    },
+    "WIN-UPD-DIR-A-002/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": "6a47f6c384770822e4d47dcc10da46769468f2540aca97649315166527159216",
+        "response_body_sha256": "fe84badc8eb7404ab4ae5b2c11da1b354d2f5c38c4e5f4350d0d449bcad1dbd2",
+        "slot": "WIN-UPD-DIR-A-002/D_FULL",
+        "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+      },
+      "result": {
+        "compiled": false,
+        "error_type": "StandaloneGraphError",
+        "generated_python_executed": false,
+        "itt_score": 0.0,
+        "native_score": null,
+        "stage": "XML_COMPILE",
+        "status": "XML_COMPILER_REJECTED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 191103,
+        "output_tokens": 563,
+        "reasoning_tokens": 279,
+        "total_tokens": 191666
+      }
+    },
+    "WIN-UPD-DIR-A-002/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": "a2d2581274ea965c7447303d3d9dbc1785e9b2bfda3bfd05bf505462ae8af46f",
+        "response_body_sha256": "6b68a5a87aef9f43a40369b29c2aac4cc787fc94dae51d74949552e6dc976b75",
+        "slot": "WIN-UPD-DIR-A-002/D_MANAGED",
+        "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": false,
+        "itt_score": 1.0,
+        "native_score": {
+          "failure_codes": [],
+          "final_score": 1.0,
+          "geometry": 1.0,
+          "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 1.0,
+          "strict_pass": true,
+          "topology": 1.0
+        },
+        "result_ifc_sha256": "10c68b5a1320f51e1f75f0e12868e1b38f84bc316a92a3c123059d0358bdfe16",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": true
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 191031,
+        "output_tokens": 450,
+        "reasoning_tokens": 226,
+        "total_tokens": 191481
+      }
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+        "final_sha256": "fabfad315049c86864bc9814f515510c566447db3949e76edf00d5a1b91abf7e",
+        "response_body_sha256": "7d7118035a47d3ced44d7e265648b4b3c63976a1860b798dcbdbf356b2853c2f",
+        "slot": "WIN-UPD-DIR-A-002/I_NATIVE",
+        "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+      },
+      "result": {
+        "compiled": true,
+        "generated_python_executed": true,
+        "itt_score": 0.5337977616475135,
+        "native_score": {
+          "failure_codes": [
+            "TARGET_GEOMETRY_DIFFERENCE",
+            "TARGET_SEMANTICS_DIFFERENCE",
+            "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+          ],
+          "final_score": 0.5337977616475135,
+          "geometry": 0.10139328494254042,
+          "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+          "metric_origin": "independent-reimplementation",
+          "semantics": 0.5,
+          "strict_pass": false,
+          "topology": 1.0
+        },
+        "result_ifc_sha256": "2d7048939a9d3e1ef907681dc4f8f8962c0b54cb6e2b904d97742df14c361d2e",
+        "status": "INDEPENDENT_IFC_SCORED",
+        "strict_itt": false
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 191046,
+        "output_tokens": 455,
+        "reasoning_tokens": 205,
+        "total_tokens": 191501
+      }
+    }
+  },
+  "retries": 0,
+  "reviewed_native_script_sha256": {
+    "WIN-CRE-DIR-A-001/I_NATIVE": "e330a7196ea517fc734be65dfb380699f4704077ee086784c00732b9eb7cf017",
+    "WIN-UPD-DIR-A-002/I_NATIVE": "fabfad315049c86864bc9814f515510c566447db3949e76edf00d5a1b91abf7e"
+  },
+  "scope_sha256": "ab6fb2800d7c442f42f4f0a985261fe7959d917c4e257097d16ed6eb84cf172d",
+  "status": "ACTUAL_FIRST3_EXTERNAL_EVALUATION",
+  "unresolved": 0
+}

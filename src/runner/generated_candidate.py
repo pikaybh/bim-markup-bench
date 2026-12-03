@@ -54,7 +54,7 @@ def candidate_content_sha256(code:bytes)->str:
     return sha256(code).hexdigest()
 
 
-def _limited_attach(container_id:str,timeout_seconds:int)->subprocess.CompletedProcess:
+def _limited_attach(container_id:str,timeout_seconds:int,*,capture=None)->subprocess.CompletedProcess:
     """Bounded stdout/stderr byte collections even for hostile os.write loops.
 
     The Linux Docker daemon itself is configured with a 1MiB container log
@@ -125,8 +125,19 @@ def _limited_attach(container_id:str,timeout_seconds:int)->subprocess.CompletedP
         if child.poll() is None:
             child.kill()
             child.wait(timeout=3)
-        child.stdout.close()
-        child.stderr.close()
+        # Opt-in trusted diagnostic sink. Only the already bounded buffers
+        # are persisted; legacy callers retain the original behavior.
+        try:
+            if capture is not None:
+                for thread in readers:
+                    thread.join(timeout=2)
+                capture({"returncode":child.returncode,
+                         "stdout":bytes(outputs[0]),"stderr":bytes(outputs[1]),
+                         "capture_exceeded":exceeded.is_set(),
+                         "capture_failed":failed.is_set() or any(t.is_alive() for t in readers)})
+        finally:
+            child.stdout.close()
+            child.stderr.close()
 
 
 def _recover_ifc(result_text:str)->bytes:

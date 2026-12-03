@@ -1,0 +1,773 @@
+{
+  "actual_model_calls": 0,
+  "actual_provider_tokens": null,
+  "cases": {
+    "DOR-DEL-DIR-A-001": {
+      "arms": {
+        "D_FULL": {
+          "developer_submission_bytes": 1214,
+          "edit_footprint_required_lines": 37,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": false,
+                  "combined_output_if_submitted": 712,
+                  "developer_final_tokens": 449,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 10837,
+                  "measured_output_tokens": 712,
+                  "observed_required_lines": 15,
+                  "planned_input_tokens": 10837,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 263,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": false,
+                  "combined_output_if_submitted": 910,
+                  "developer_final_tokens": 449,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 10837,
+                  "measured_output_tokens": 461,
+                  "observed_required_lines": 15,
+                  "planned_input_tokens": 20146,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 461,
+                  "search_rejected": true
+                }
+              },
+              "initial": 814,
+              "previous_initial": 2435,
+              "previous_observed_required_lines": 14,
+              "previous_two_round_input": 14029
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": false,
+                  "combined_output_if_submitted": 718,
+                  "developer_final_tokens": 453,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 10773,
+                  "measured_output_tokens": 718,
+                  "observed_required_lines": 15,
+                  "planned_input_tokens": 10773,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 265,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": false,
+                  "combined_output_if_submitted": 918,
+                  "developer_final_tokens": 453,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 10773,
+                  "measured_output_tokens": 465,
+                  "observed_required_lines": 15,
+                  "planned_input_tokens": 20037,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 465,
+                  "search_rejected": true
+                }
+              },
+              "initial": 811,
+              "previous_initial": 2410,
+              "previous_observed_required_lines": 14,
+              "previous_two_round_input": 13854
+            }
+          }
+        },
+        "D_MANAGED": {
+          "developer_submission_bytes": 181,
+          "edit_footprint_required_lines": 2,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 337,
+                  "developer_final_tokens": 74,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 10840,
+                  "measured_output_tokens": 337,
+                  "observed_required_lines": 2,
+                  "planned_input_tokens": 10840,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 263,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 535,
+                  "developer_final_tokens": 74,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 10840,
+                  "measured_output_tokens": 461,
+                  "observed_required_lines": 2,
+                  "planned_input_tokens": 20150,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 461,
+                  "search_rejected": true
+                }
+              },
+              "initial": 815,
+              "previous_initial": 2436,
+              "previous_observed_required_lines": 2,
+              "previous_two_round_input": 14032
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 342,
+                  "developer_final_tokens": 77,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 10776,
+                  "measured_output_tokens": 342,
+                  "observed_required_lines": 2,
+                  "planned_input_tokens": 10776,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 265,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 542,
+                  "developer_final_tokens": 77,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 10776,
+                  "measured_output_tokens": 465,
+                  "observed_required_lines": 2,
+                  "planned_input_tokens": 20041,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 465,
+                  "search_rejected": true
+                }
+              },
+              "initial": 812,
+              "previous_initial": 2411,
+              "previous_observed_required_lines": 2,
+              "previous_two_round_input": 13857
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 10849,
+                  "planned_input_tokens": 10849,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 263,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 10849,
+                  "planned_input_tokens": 20162,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 461,
+                  "search_rejected": true
+                }
+              },
+              "initial": 818,
+              "previous_initial": 2699,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 14821
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 10782,
+                  "planned_input_tokens": 10782,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 265,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 10782,
+                  "planned_input_tokens": 20049,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 465,
+                  "search_rejected": true
+                }
+              },
+              "initial": 814,
+              "previous_initial": 2671,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 14637
+            }
+          }
+        }
+      },
+      "candidate_rounds": 3,
+      "pages": [
+        {
+          "range_lines": [
+            29
+          ],
+          "search_has_more": [
+            false,
+            false
+          ],
+          "search_hits": [
+            6,
+            2
+          ]
+        },
+        {
+          "range_lines": [
+            3,
+            3
+          ],
+          "search_has_more": [
+            false
+          ],
+          "search_hits": [
+            33
+          ]
+        },
+        {
+          "range_lines": [],
+          "search_has_more": [
+            false
+          ],
+          "search_hits": [
+            32
+          ]
+        }
+      ],
+      "source_sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    "WAL-CRE-SPA-A-003": {
+      "arms": {
+        "D_FULL": {
+          "developer_submission_bytes": 2473,
+          "edit_footprint_required_lines": 5,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 1142,
+                  "developer_final_tokens": 896,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 11274,
+                  "measured_output_tokens": 1142,
+                  "observed_required_lines": 5,
+                  "planned_input_tokens": 11274,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 246,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 1329,
+                  "developer_final_tokens": 896,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 11274,
+                  "measured_output_tokens": 433,
+                  "observed_required_lines": 5,
+                  "planned_input_tokens": 20765,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 433,
+                  "search_rejected": true
+                }
+              },
+              "initial": 833,
+              "previous_initial": 2454,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 15074
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 1135,
+                  "developer_final_tokens": 887,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 11167,
+                  "measured_output_tokens": 1135,
+                  "observed_required_lines": 5,
+                  "planned_input_tokens": 11167,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 248,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 1324,
+                  "developer_final_tokens": 887,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 11167,
+                  "measured_output_tokens": 437,
+                  "observed_required_lines": 5,
+                  "planned_input_tokens": 20585,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 437,
+                  "search_rejected": true
+                }
+              },
+              "initial": 829,
+              "previous_initial": 2428,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 14883
+            }
+          }
+        },
+        "D_MANAGED": {
+          "developer_submission_bytes": 556,
+          "edit_footprint_required_lines": 4,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 475,
+                  "developer_final_tokens": 229,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 11289,
+                  "measured_output_tokens": 475,
+                  "observed_required_lines": 4,
+                  "planned_input_tokens": 11289,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 246,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 662,
+                  "developer_final_tokens": 229,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 11289,
+                  "measured_output_tokens": 433,
+                  "observed_required_lines": 4,
+                  "planned_input_tokens": 20785,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 433,
+                  "search_rejected": true
+                }
+              },
+              "initial": 838,
+              "previous_initial": 2459,
+              "previous_observed_required_lines": 0,
+              "previous_two_round_input": 15089
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 481,
+                  "developer_final_tokens": 233,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 11182,
+                  "measured_output_tokens": 481,
+                  "observed_required_lines": 4,
+                  "planned_input_tokens": 11182,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 248,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 670,
+                  "developer_final_tokens": 233,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 11182,
+                  "measured_output_tokens": 437,
+                  "observed_required_lines": 4,
+                  "planned_input_tokens": 20605,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 437,
+                  "search_rejected": true
+                }
+              },
+              "initial": 834,
+              "previous_initial": 2433,
+              "previous_observed_required_lines": 0,
+              "previous_two_round_input": 14898
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 11283,
+                  "planned_input_tokens": 11283,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 246,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 11283,
+                  "planned_input_tokens": 20777,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 433,
+                  "search_rejected": true
+                }
+              },
+              "initial": 836,
+              "previous_initial": 2717,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 15863
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 11173,
+                  "planned_input_tokens": 11173,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 248,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 11173,
+                  "planned_input_tokens": 20593,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 437,
+                  "search_rejected": true
+                }
+              },
+              "initial": 831,
+              "previous_initial": 2688,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 15663
+            }
+          }
+        }
+      },
+      "candidate_rounds": 3,
+      "pages": [
+        {
+          "range_lines": [
+            25
+          ],
+          "search_has_more": [
+            false,
+            false
+          ],
+          "search_hits": [
+            7,
+            2
+          ]
+        },
+        {
+          "range_lines": [
+            3,
+            3
+          ],
+          "search_has_more": [
+            false
+          ],
+          "search_hits": [
+            39
+          ]
+        },
+        {
+          "range_lines": [],
+          "search_has_more": [
+            false
+          ],
+          "search_hits": [
+            32
+          ]
+        }
+      ],
+      "source_sha256": "e90e635629a85cf1942163db0f647a49edc6d24631ba72ec79a0381c9145a0de"
+    },
+    "WIN-UPD-DIR-A-002": {
+      "arms": {
+        "D_FULL": {
+          "developer_submission_bytes": 438,
+          "edit_footprint_required_lines": 1,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 366,
+                  "developer_final_tokens": 176,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 9295,
+                  "measured_output_tokens": 366,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 9295,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 190,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 564,
+                  "developer_final_tokens": 176,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 9295,
+                  "measured_output_tokens": 388,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 20073,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 388,
+                  "search_rejected": true
+                }
+              },
+              "initial": 766,
+              "previous_initial": 2387,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 10176
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 373,
+                  "developer_final_tokens": 178,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 9321,
+                  "measured_output_tokens": 373,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 9321,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 195,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 573,
+                  "developer_final_tokens": 178,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 9321,
+                  "measured_output_tokens": 395,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 20088,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 395,
+                  "search_rejected": true
+                }
+              },
+              "initial": 768,
+              "previous_initial": 2367,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 10128
+            }
+          }
+        },
+        "D_MANAGED": {
+          "developer_submission_bytes": 318,
+          "edit_footprint_required_lines": 1,
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 334,
+                  "developer_final_tokens": 144,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 9292,
+                  "measured_output_tokens": 334,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 9292,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 190,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 532,
+                  "developer_final_tokens": 144,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 9292,
+                  "measured_output_tokens": 388,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 20069,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 388,
+                  "search_rejected": true
+                }
+              },
+              "initial": 765,
+              "previous_initial": 2386,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 10173
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 342,
+                  "developer_final_tokens": 147,
+                  "developer_replay_accepted": true,
+                  "input_tokens": 9318,
+                  "measured_output_tokens": 342,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 9318,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 195,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "all_required_lines_observed": true,
+                  "combined_output_if_submitted": 542,
+                  "developer_final_tokens": 147,
+                  "developer_replay_accepted": false,
+                  "input_tokens": 9318,
+                  "measured_output_tokens": 395,
+                  "observed_required_lines": 1,
+                  "planned_input_tokens": 20084,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 395,
+                  "search_rejected": true
+                }
+              },
+              "initial": 767,
+              "previous_initial": 2366,
+              "previous_observed_required_lines": 1,
+              "previous_two_round_input": 10125
+            }
+          }
+        },
+        "I_NATIVE": {
+          "reference_tokens": {
+            "cl100k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 9301,
+                  "planned_input_tokens": 9301,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 190,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 9301,
+                  "planned_input_tokens": 20081,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 388,
+                  "search_rejected": true
+                }
+              },
+              "initial": 768,
+              "previous_initial": 2649,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 10962
+            },
+            "o200k_base": {
+              "alternatives": {
+                "2": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 9321,
+                  "planned_input_tokens": 9321,
+                  "planned_rounds": 2,
+                  "search_output_tokens": 195,
+                  "search_rejected": false
+                },
+                "3": {
+                  "admitted_rounds": 2,
+                  "input_tokens": 9321,
+                  "planned_input_tokens": 20088,
+                  "planned_rounds": 3,
+                  "search_output_tokens": 395,
+                  "search_rejected": true
+                }
+              },
+              "initial": 768,
+              "previous_initial": 2625,
+              "previous_observed_required_lines": null,
+              "previous_two_round_input": 10902
+            }
+          }
+        }
+      },
+      "candidate_rounds": 3,
+      "pages": [
+        {
+          "range_lines": [
+            39
+          ],
+          "search_has_more": [
+            false,
+            false
+          ],
+          "search_hits": [
+            2,
+            2
+          ]
+        },
+        {
+          "range_lines": [
+            3,
+            3
+          ],
+          "search_has_more": [
+            false
+          ],
+          "search_hits": [
+            14
+          ]
+        },
+        {
+          "range_lines": [],
+          "search_has_more": [
+            true
+          ],
+          "search_hits": [
+            64
+          ]
+        }
+      ],
+      "source_sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    }
+  },
+  "footprint_is_sufficiency_proof": false,
+  "ground_truth_opened": false,
+  "model_launch_allowed": false,
+  "native_final_submission_measured": false,
+  "official_tasks_scored": 0,
+  "protocol_registered": false,
+  "reference_input_cap": 20000,
+  "reference_notes_read_in_calibration": false,
+  "reference_output_cap": 6000,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "status": "OFFLINE_COMPACT_RETRIEVAL_CALIBRATION_NOT_MODEL_APPROVAL"
+}

@@ -1,0 +1,781 @@
+{
+  "actual_python_admission_implemented": false,
+  "analysis_unit": "task-paired, six tasks per arm, exploratory only",
+  "approved_spend_usd": "0",
+  "attempts_per_slot": 1,
+  "cache_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+  "cases": [
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.15,
+          "length": 3.75,
+          "origin": [
+            1.0,
+            6.0,
+            0.0
+          ],
+          "thickness": 0.24
+        },
+        "id": "OWN-GUIDE-PAIR-001",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (1, 6, 0) to (4.75, 6, 0) metres, 3.15 m high and 0.24 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Gallery",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Gallery Boundary",
+            [
+              -8.0,
+              -2.0,
+              0.0
+            ],
+            4.25,
+            2.75,
+            0.22
+          ],
+          [
+            "Gallery Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "66e3fb9e4e3e044355aa01ea0f0a6a22ffcb650cbda6795926550d9ff649d1bb",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "ed5b4896c3fd9ef828ba5925288de269045d130a3b2e848666fe6bc46866e441",
+          "count_request_sha256": "70c982b9391149558dc78b309313f592ebc52b562e214f96044d9dcd50f35898",
+          "local_reference_tokens": {
+            "cl100k_base": 6608,
+            "o200k_base": 6555
+          },
+          "local_render_sha256": "a4b381f5d5042d87f00b569d32c4eba83423a88bf6a4e240cfdd381d27e30279",
+          "provider_input_count": null,
+          "request_sha256": "8f23b95495d640582e5f6280bd7f1ec0591cf02fdbdbc3fe91354794a29a526f"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "9fffb8f212b44433d2ab7737ba9278d2052c44351362244bba2806ce13faf64e",
+          "count_request_sha256": "d13101d12a7eade15da6c7ac7ede547a0ea07eca0d0224b5ad8a8d61e9aed830",
+          "local_reference_tokens": {
+            "cl100k_base": 6609,
+            "o200k_base": 6556
+          },
+          "local_render_sha256": "4e1b8b073b844c2689c680e3bc3bb4449142369ca2b0f5402c88a26069252a7a",
+          "provider_input_count": null,
+          "request_sha256": "b1701a0cc4acc85463f4a5f9e2179e55eab7ce7df8f9c4da0db80ae42478e057"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "ac45fa6d0ae788f8e49f60d9440a121b0ae2dda7ece542b53746214d6f488554",
+          "local_reference_tokens": {
+            "cl100k_base": 6629,
+            "o200k_base": 6575
+          },
+          "local_render_sha256": "e53013ee203be3180d2ef1f5f63b8ddd8cdca16b543ff2c2a264d0ae871532d1",
+          "provider_input_count": null,
+          "request_sha256": "77b11baa9f14afd5b1610cb1b15c127725fa8747b98577156349f01533e338d9"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "ed5b4896c3fd9ef828ba5925288de269045d130a3b2e848666fe6bc46866e441",
+          "count_request_sha256": "083d4877ccb471493a008630807b957a585aa21b024dc5b5d38b531f0226f7e4",
+          "local_reference_tokens": {
+            "cl100k_base": 7274,
+            "o200k_base": 7215
+          },
+          "local_render_sha256": "53cbf34558d343d53a5da6a5093a9d74e7ed8e501061ff6aa4bde51f9c4bb115",
+          "provider_input_count": null,
+          "request_sha256": "b5873afcd901bb363e73d6f1e123183aa0327df0ca748a6ec4448217f8e3c6a0"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "9fffb8f212b44433d2ab7737ba9278d2052c44351362244bba2806ce13faf64e",
+          "count_request_sha256": "830b777d7b26ea26f9c2048d50d87d41c5d74a489b347fc8df12dcff78b7c708",
+          "local_reference_tokens": {
+            "cl100k_base": 7275,
+            "o200k_base": 7216
+          },
+          "local_render_sha256": "6f20998ffb5e821cd8efa8078f6cf28df0652c3e7023e994ac809088540e2de5",
+          "provider_input_count": null,
+          "request_sha256": "d1e683f898cc1c7a9a0c1c9450c0d5c3b912b813cad5b1639a88bbf02778d2a4"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "004fd10825057a39254686cea820274562f5830d0d4b3a8ae82b0c0a58304c30",
+          "local_reference_tokens": {
+            "cl100k_base": 7295,
+            "o200k_base": 7235
+          },
+          "local_render_sha256": "edaf4bceefaafb4706dc1500163336d9bf89ea0a3e1bc7259a6548de8cd7b33b",
+          "provider_input_count": null,
+          "request_sha256": "159b70343f2b12174677b2e950a6579d68a1e4eacdf82ee0907a70a137de8c8a"
+        }
+      },
+      "order": [
+        "baseline/D_FULL",
+        "clarified/D_FULL",
+        "clarified/I_NATIVE",
+        "baseline/D_MANAGED",
+        "baseline/I_NATIVE",
+        "clarified/D_MANAGED"
+      ],
+      "source_bytes": 2825,
+      "source_family": "Gallery",
+      "source_sha256": "e32e3386d233b91239ecfcc95c0e3b264c91208d8eff8f498d46bb98ba9d0378",
+      "task_id": "OWN-GUIDE-PAIR-001"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.65,
+          "length": 5.25,
+          "origin": [
+            -6.0,
+            4.0,
+            0.0
+          ],
+          "thickness": 0.16
+        },
+        "id": "OWN-GUIDE-PAIR-002",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-6, 4, 0) to (-0.75, 4, 0) metres, 2.65 m high and 0.16 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Pavilion",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Pavilion Boundary",
+            [
+              2.0,
+              -7.0,
+              0.0
+            ],
+            3.25,
+            3.05,
+            0.18
+          ],
+          [
+            "Pavilion Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "664a41c9b068bba8a71490f9221011437ae33382856e0f6d5e446af165d2eae1",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "4d7d764e92cf1b7c7defe27f191b440083f3b2bcdaf4e03f548d209051024c5d",
+          "count_request_sha256": "da9f5951a2b451b07772bd76026663428bc825524be8e92c5cd0c11f7603832c",
+          "local_reference_tokens": {
+            "cl100k_base": 6627,
+            "o200k_base": 6578
+          },
+          "local_render_sha256": "e1e66ba8d387b330f092c13dd064e58172ff83ebe956a12310a1a4e2ec65eaee",
+          "provider_input_count": null,
+          "request_sha256": "8cda01ca8733ac47996a90d9f700eae771c1ba3e2409853b70ff3ec82c377fd0"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "6d27140e73537a72f3f638c4d461dbab387da07c9396b7d86a2e72351875dc8f",
+          "count_request_sha256": "52ed9c44aabf34f10de492e866e2bbe51b5f1877e9dfa07bf9b71764340ff352",
+          "local_reference_tokens": {
+            "cl100k_base": 6627,
+            "o200k_base": 6577
+          },
+          "local_render_sha256": "bbe0f32ef38bc63a6426fe5033ec5faa9cd19704850aeeb74081129689a3539b",
+          "provider_input_count": null,
+          "request_sha256": "97492b7b5d05f68545958469da10e6acc0dfcf7d06ca4a6512d203221c8188f5"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "ff18df8d5dfb985073b558f13b8e0a7ed3d64e1f18e0ac154a3a8673e5221bac",
+          "local_reference_tokens": {
+            "cl100k_base": 6643,
+            "o200k_base": 6592
+          },
+          "local_render_sha256": "2d8bed1639fb1c20e30559ac47d28f72584fac8605236295a5f0983f0fc8a489",
+          "provider_input_count": null,
+          "request_sha256": "a385c7e15d60707cdf84fcdbc148052c616a7fb5380cfcd571883cfd93459f0b"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "4d7d764e92cf1b7c7defe27f191b440083f3b2bcdaf4e03f548d209051024c5d",
+          "count_request_sha256": "ad2d5934ad6e666d9214479ea2714f611a188a407aaacbc2fe0e37202dfa0a8f",
+          "local_reference_tokens": {
+            "cl100k_base": 7293,
+            "o200k_base": 7238
+          },
+          "local_render_sha256": "a79de044a6b5b5b04ea9767bc2369ac3d1caa2d3786c8b36020b7689027a3328",
+          "provider_input_count": null,
+          "request_sha256": "8ae10ab588a6f5fe83511d397f58279feb8a49d31b669e48a6d32fbf9bbdf828"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "6d27140e73537a72f3f638c4d461dbab387da07c9396b7d86a2e72351875dc8f",
+          "count_request_sha256": "b3e2e713bd7ed82a33805d3330b233ee6e56d9d627b6cc66022508f0f06598a6",
+          "local_reference_tokens": {
+            "cl100k_base": 7293,
+            "o200k_base": 7237
+          },
+          "local_render_sha256": "6ec982a1a522f6bff0539b8e9aaade6e3c69c5175f33c9071b22e2d8106c8b28",
+          "provider_input_count": null,
+          "request_sha256": "67dddced09a61800f46b531f611bc038e3ec561dc333c301b2c2468edbf6a325"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "48f37e61580a4bfa90f29412b284434c64524c803065c460b6422e4a0d9e0856",
+          "local_reference_tokens": {
+            "cl100k_base": 7309,
+            "o200k_base": 7252
+          },
+          "local_render_sha256": "fbc8e7e1f042b5911fd01141937d8f9bbf28ae57ad3e7e23d78ef30f7cf99e8e",
+          "provider_input_count": null,
+          "request_sha256": "349bf8330b4a024c9c66332b6b9d25b2df5977f0c073ab516d48a2a823ff3130"
+        }
+      },
+      "order": [
+        "clarified/D_FULL",
+        "baseline/D_MANAGED",
+        "baseline/D_FULL",
+        "clarified/D_MANAGED",
+        "clarified/I_NATIVE",
+        "baseline/I_NATIVE"
+      ],
+      "source_bytes": 2829,
+      "source_family": "Pavilion",
+      "source_sha256": "1379ccc2b74b1088c1719171df769dba4dbb5f39cf42d11a9e9cd80675b6a908",
+      "task_id": "OWN-GUIDE-PAIR-002"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.45,
+          "length": 2.75,
+          "origin": [
+            2.0,
+            7.0,
+            0.0
+          ],
+          "thickness": 0.28
+        },
+        "id": "OWN-GUIDE-PAIR-003",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (2, 7, 0) to (4.75, 7, 0) metres, 3.45 m high and 0.28 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Atrium",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Atrium Boundary",
+            [
+              -3.0,
+              -4.0,
+              0.0
+            ],
+            6.25,
+            3.55,
+            0.3
+          ],
+          [
+            "Atrium Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "2621a3587f1ec8396c926834770f1a9d7d0ea0644a943c0bf8b1eb81ffb61e28",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "70074407cb131507ccbe1a4ff1189a895c6b42c5a433c37cadc301572eb174ec",
+          "count_request_sha256": "38e5c12be08960281d645ebdd5aac34887d674918b6f76cde9f456801ad65e45",
+          "local_reference_tokens": {
+            "cl100k_base": 6598,
+            "o200k_base": 6536
+          },
+          "local_render_sha256": "9dfdf1185065b7d7b769072145d09edca45c26cb76b18c661481bd099c2b1724",
+          "provider_input_count": null,
+          "request_sha256": "dcdbce2242d7ea076163baba4336922d081f3dc176a7867537505712962b9337"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "d5e791f72a06a6de194fbb6ccbc96a2c2853b6ff240f3e79ae33c113590e17a9",
+          "count_request_sha256": "b265b092541259a852dd209a9b1498098a368f50a9267a040eaf9b41dc7f5c61",
+          "local_reference_tokens": {
+            "cl100k_base": 6606,
+            "o200k_base": 6544
+          },
+          "local_render_sha256": "689f3f2c4ec49a59687bee64b2b3fec873cc25c4beb31b9da2218ef45dcc6374",
+          "provider_input_count": null,
+          "request_sha256": "c64ed3b5b65fc3a3aa345172baf20f6aae0615c59745996e7bb1b8d16541908d"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "ea2dab81a3571321f2a14c80876805409ada5b739fd7fa511beb8f460ac56a2e",
+          "local_reference_tokens": {
+            "cl100k_base": 6620,
+            "o200k_base": 6557
+          },
+          "local_render_sha256": "24dd286f0e1ec0a8bf8e68b638d44623b14daca212391e0d1ecb3bdc7c38789d",
+          "provider_input_count": null,
+          "request_sha256": "452590f8b28f538d539b2c8f7a9be928a577949b4d6081f6237917cffe34a50f"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "70074407cb131507ccbe1a4ff1189a895c6b42c5a433c37cadc301572eb174ec",
+          "count_request_sha256": "65915fc59e65a6df390d535c343962e82256b48eb29ed4748993a72e50252afa",
+          "local_reference_tokens": {
+            "cl100k_base": 7264,
+            "o200k_base": 7196
+          },
+          "local_render_sha256": "03d5aaef670eef64d55909b5ecdaed4b707cd12f7f06b383ff21bde5e373218a",
+          "provider_input_count": null,
+          "request_sha256": "e1e32e05488c74ecb5ffc5207fb0370ae2cc39c31dd206555ba0bfb3293216a6"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "d5e791f72a06a6de194fbb6ccbc96a2c2853b6ff240f3e79ae33c113590e17a9",
+          "count_request_sha256": "32a1896abb923348e87ebeb3e3a679bdaa738258481bb8fd9b5fa94231a16612",
+          "local_reference_tokens": {
+            "cl100k_base": 7272,
+            "o200k_base": 7204
+          },
+          "local_render_sha256": "9150ac376902cdb98cfd873e950dd19e964046d24eee644459d67c8c24dccc9f",
+          "provider_input_count": null,
+          "request_sha256": "e38989551ed4191604955733d32b57b123075168e8a75403f93c5684d2bdf307"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "2f84b8b51be7912a8d0fd5610bf3dff082dddc90b20d26be3e0a6626ff074968",
+          "local_reference_tokens": {
+            "cl100k_base": 7286,
+            "o200k_base": 7217
+          },
+          "local_render_sha256": "4d42b4feab1bbe8cdaaeced9b2f090836b3714d32e358c53c4ba05583919390a",
+          "provider_input_count": null,
+          "request_sha256": "8fb5bc06991aa8fe80351ce7b0f343e7fde3b5bb07218adfc1012ad1b236f716"
+        }
+      },
+      "order": [
+        "baseline/D_MANAGED",
+        "clarified/D_MANAGED",
+        "clarified/D_FULL",
+        "baseline/I_NATIVE",
+        "baseline/D_FULL",
+        "clarified/I_NATIVE"
+      ],
+      "source_bytes": 2818,
+      "source_family": "Atrium",
+      "source_sha256": "ab2c64a80dac6089d846ab283557df95a2dd0c442398d5fed3d5dff6c99fe664",
+      "task_id": "OWN-GUIDE-PAIR-003"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.35,
+          "length": 4.5,
+          "origin": [
+            -7.0,
+            3.0,
+            0.0
+          ],
+          "thickness": 0.12
+        },
+        "id": "OWN-GUIDE-PAIR-004",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-7, 3, 0) to (-2.5, 3, 0) metres, 2.35 m high and 0.12 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Archive",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Archive Boundary",
+            [
+              4.0,
+              -6.0,
+              0.0
+            ],
+            2.5,
+            2.25,
+            0.14
+          ],
+          [
+            "Archive Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "3349348fbc8ca23e10053591b7c6cf885573a1d42b0e3dc24133a3653b1b646a",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "c0b701e9cc12ac9add841342b5fade307e2ac9cd65ad62dfa9d21d8cd130b122",
+          "count_request_sha256": "b6edd266be0a83a0ab604f81b2165b9dc73ea9abfa443d43c57882374e240db2",
+          "local_reference_tokens": {
+            "cl100k_base": 6608,
+            "o200k_base": 6546
+          },
+          "local_render_sha256": "279c50d6b9458428ef37c0122cfe7a2af5c25aec9a33afef67fa55b0d1423822",
+          "provider_input_count": null,
+          "request_sha256": "d135a175f984edba0bbc1728291894ffbf53c50604f058a90a3a815f1efcf5e4"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "aedf7967e222ae5af4f2c7b8cb01fcb0dbc505ba46c71e3f788623ff556cd965",
+          "count_request_sha256": "c695160ffa8c71556503f5f99b148ac082b7adfeaaac11a20aed5f22b8f308d2",
+          "local_reference_tokens": {
+            "cl100k_base": 6610,
+            "o200k_base": 6548
+          },
+          "local_render_sha256": "dd05f70ac0d497d6c30936e2deb23f892157d0ecacd88bb48ef7b4d7b88531c2",
+          "provider_input_count": null,
+          "request_sha256": "07be8679860bd498ccfcfa42c2d57c38fc0b098449d5587c8054378f5f7d280f"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "1dae2551c29e84d0199fbc20077396b751a27bb970d2153388c6aa2f99bd429e",
+          "local_reference_tokens": {
+            "cl100k_base": 6628,
+            "o200k_base": 6565
+          },
+          "local_render_sha256": "48db3a8d24883468214c4c280ef4112e57d7297dbd0efc29ee9a6dbe227645e5",
+          "provider_input_count": null,
+          "request_sha256": "25a4f348ae79953932dd2ad4c8198cb555a86ccfc9b51775b03ba3a9ed8e6281"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "c0b701e9cc12ac9add841342b5fade307e2ac9cd65ad62dfa9d21d8cd130b122",
+          "count_request_sha256": "fc51f1e9652254b1b0c9b9ef26393f9c674a097d328c9abfb7b2c177b8717282",
+          "local_reference_tokens": {
+            "cl100k_base": 7274,
+            "o200k_base": 7206
+          },
+          "local_render_sha256": "c9616a44a7ee118c7072c370606df5b5020985b2123b3ac4f92387c4b6b84300",
+          "provider_input_count": null,
+          "request_sha256": "337a9ce32c92cbac68de2e52d6bc0587f3ee62d66c5d5b31d1b514a51148e3c6"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "aedf7967e222ae5af4f2c7b8cb01fcb0dbc505ba46c71e3f788623ff556cd965",
+          "count_request_sha256": "db2844618968a5da55c4b58d5d670fc67bdb32a27c084c1c6f8d630a4763ad82",
+          "local_reference_tokens": {
+            "cl100k_base": 7276,
+            "o200k_base": 7208
+          },
+          "local_render_sha256": "69b0157ae8a4b27d818bf304a349e0ddcd6c904d4dbe0f6f69941c071c414a72",
+          "provider_input_count": null,
+          "request_sha256": "0baf4eeb647a7eac95c9647b43945e90b6a0f74048b9e3196c327ddf0a6a9e4c"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "c441de45691d67c390795b6fc2df388de8242a08a6c923665d4a47bc36c87a07",
+          "local_reference_tokens": {
+            "cl100k_base": 7294,
+            "o200k_base": 7225
+          },
+          "local_render_sha256": "4454a2cadd387cc1e146861a184eeee9a51207704d1592161b26d5426569aaf8",
+          "provider_input_count": null,
+          "request_sha256": "58f65f9566b7dc73936b076aaf0a48e61886f1e8b14a04819b9a4e31ac919628"
+        }
+      },
+      "order": [
+        "clarified/D_MANAGED",
+        "baseline/I_NATIVE",
+        "baseline/D_MANAGED",
+        "clarified/I_NATIVE",
+        "clarified/D_FULL",
+        "baseline/D_FULL"
+      ],
+      "source_bytes": 2822,
+      "source_family": "Archive",
+      "source_sha256": "2be2bd71a163acbc98d6afed8c189faeb13182ab07fe9c857cd23fcb696c2f20",
+      "task_id": "OWN-GUIDE-PAIR-004"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.65,
+          "length": 6.5,
+          "origin": [
+            0.0,
+            8.0,
+            0.0
+          ],
+          "thickness": 0.32
+        },
+        "id": "OWN-GUIDE-PAIR-005",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (0, 8, 0) to (6.5, 8, 0) metres, 3.65 m high and 0.32 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Concourse",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Concourse Boundary",
+            [
+              -9.0,
+              -5.0,
+              0.0
+            ],
+            5.5,
+            3.25,
+            0.26
+          ],
+          [
+            "Concourse Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "e5d19d1c4001b146ede7a6aa2dabbc3975af7f125a422d434210ac40456cf2eb",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "90a58d7253caef56bcf615163a87e13db1870fa26394042f99c64ff11f8f56a3",
+          "count_request_sha256": "fddfcb517a46fc1538d6d4d0befffd7cd0bfc830b2d2f305409e8b04b5617a88",
+          "local_reference_tokens": {
+            "cl100k_base": 6645,
+            "o200k_base": 6588
+          },
+          "local_render_sha256": "f1f0d2e8cb7217a4cfbef165ac541a551e5d03450e228f2224f4b1668fe8d576",
+          "provider_input_count": null,
+          "request_sha256": "1635583394145129421015a646aa8505fde5174b267cbd70cb1341995e77d84d"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "6112215f0d1f77023a0cf18f7f20751433917f34d60f9963b1d83f04e5607927",
+          "count_request_sha256": "4efe04a6893210fa9068cbf8b80ce34a67901573cba36d4607f4c26072db4bc7",
+          "local_reference_tokens": {
+            "cl100k_base": 6648,
+            "o200k_base": 6591
+          },
+          "local_render_sha256": "e818804d591a9f0a051c2c2b4a35ec3e169298c99dccb1c31dadf2aa5f51aa6d",
+          "provider_input_count": null,
+          "request_sha256": "1942cc9e0e0acd768c3ea21d799a29d77475c06239ef86659b424c30314702e6"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "c2908de7f2ac6f654befddc553151059b90b5bab2a8c47adb64726894777bf3b",
+          "local_reference_tokens": {
+            "cl100k_base": 6664,
+            "o200k_base": 6606
+          },
+          "local_render_sha256": "03977498df5326c292e8992972d6a94fa6ca28bb4077cee16d0fc9a30f249977",
+          "provider_input_count": null,
+          "request_sha256": "e863ddb67170cfc2b6f115a36344b03befc974429e93e203971de90e6c900b75"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "90a58d7253caef56bcf615163a87e13db1870fa26394042f99c64ff11f8f56a3",
+          "count_request_sha256": "44e030ceb3242d6a794a4346faf27a118b981023119d748bafc6b1e2b44e024d",
+          "local_reference_tokens": {
+            "cl100k_base": 7311,
+            "o200k_base": 7248
+          },
+          "local_render_sha256": "d25b54577ba1b985256ddfabce673a488952b767e168928fbd3ed907f0a790df",
+          "provider_input_count": null,
+          "request_sha256": "2ed289949378e5000042bc0bae745090e04d7f510653f25aa7496a260398785b"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "6112215f0d1f77023a0cf18f7f20751433917f34d60f9963b1d83f04e5607927",
+          "count_request_sha256": "73177b72e052445b3e20a9fe001bc55c2a2e538791dac4a5a8443849bdd4e58b",
+          "local_reference_tokens": {
+            "cl100k_base": 7314,
+            "o200k_base": 7251
+          },
+          "local_render_sha256": "53a7eb8fe76642b340895ff0b29f206435152ad83d6bc474d5cfea76546d9989",
+          "provider_input_count": null,
+          "request_sha256": "53c8110bd9b0502021e24cb0703f990321b11c3459ed39e4a79a68af83fbbe5d"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "eb3a9777005422fc7eff6f5516ff8eb9c8b7b41795be1dc85c0c5b13c58297b0",
+          "local_reference_tokens": {
+            "cl100k_base": 7330,
+            "o200k_base": 7266
+          },
+          "local_render_sha256": "f53f3f23ba0d4e0aec7f728d3f7185667a57a74929329fe862adabf97175f381",
+          "provider_input_count": null,
+          "request_sha256": "89717dacb178a9bea6ea08c13ca6ea6d9a0c75c1d28368f894a37da57c9a53ad"
+        }
+      },
+      "order": [
+        "baseline/I_NATIVE",
+        "clarified/I_NATIVE",
+        "clarified/D_MANAGED",
+        "baseline/D_FULL",
+        "baseline/D_MANAGED",
+        "clarified/D_FULL"
+      ],
+      "source_bytes": 2833,
+      "source_family": "Concourse",
+      "source_sha256": "5f552577a56b0a230b1cad4bebd208372f3f4b6e6c9d5351b808a2db2e1197c9",
+      "task_id": "OWN-GUIDE-PAIR-005"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.85,
+          "length": 3.25,
+          "origin": [
+            -4.0,
+            5.0,
+            0.0
+          ],
+          "thickness": 0.2
+        },
+        "id": "OWN-GUIDE-PAIR-006",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-4, 5, 0) to (-0.75, 5, 0) metres, 2.85 m high and 0.2 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Lounge",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Lounge Boundary",
+            [
+              1.0,
+              -8.0,
+              0.0
+            ],
+            3.75,
+            2.55,
+            0.2
+          ],
+          [
+            "Lounge Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "ffe63cf7cdfe31ebe22fe7a32eb06b77d0693e94709c138cc03510ebc3f5178b",
+      "cells": {
+        "baseline/D_FULL": {
+          "base_sha256": "646c34a2d8627ef7ffa393f241b882d81aa6db35b7a7add3b3104f312cbe1ec6",
+          "count_request_sha256": "11f590b4b5f09fb95bef9e97c9c5b8760f5a226478fd46fcccc66d2bb3553485",
+          "local_reference_tokens": {
+            "cl100k_base": 6628,
+            "o200k_base": 6563
+          },
+          "local_render_sha256": "726bc39a790ef662a6980dbf7e05fce4e860d89ad6dc2058dff1e1d7747f0987",
+          "provider_input_count": null,
+          "request_sha256": "c78e3e57bd6bd47e307b38180c50384e30d20119d65acb7babc8c32760667cbe"
+        },
+        "baseline/D_MANAGED": {
+          "base_sha256": "aeffbe4464c8a2806b1274721b8f920bddc7552ec348ed21a60763daedeb9ac9",
+          "count_request_sha256": "e7a044ae27e692d3719f97e5bdfc36cf37268d17ad72e8d2ddf3bf11900faa53",
+          "local_reference_tokens": {
+            "cl100k_base": 6626,
+            "o200k_base": 6561
+          },
+          "local_render_sha256": "43f171ef97692a246dfee2e6fa0d4fe095abdee876dd049cd5608bf280c786bc",
+          "provider_input_count": null,
+          "request_sha256": "6b51891cfaa1782bcd51be9f74731ecc504bec49f0c9ff8de0ef557342635846"
+        },
+        "baseline/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "dfe21f697dff68888d36093b0d014e84d422e5610e387f3cfd369dc6660b00d9",
+          "local_reference_tokens": {
+            "cl100k_base": 6645,
+            "o200k_base": 6579
+          },
+          "local_render_sha256": "55cf551efffcf6ffd57054b1887805ebfe23e8081da49ed66fd406e19769a696",
+          "provider_input_count": null,
+          "request_sha256": "811c1d00a3d30339ef1d13c958d2a6fed1f29a4c1128d23fe73efb57b6eec778"
+        },
+        "clarified/D_FULL": {
+          "base_sha256": "646c34a2d8627ef7ffa393f241b882d81aa6db35b7a7add3b3104f312cbe1ec6",
+          "count_request_sha256": "3bc88983b3be3252b6ed7e9f1d900b0f623620ed62e64f3f9600ed57f7853e3b",
+          "local_reference_tokens": {
+            "cl100k_base": 7294,
+            "o200k_base": 7223
+          },
+          "local_render_sha256": "a7da42e056feb9f545a1b77b6220c54032240c27a2df42f9af8162617be803a8",
+          "provider_input_count": null,
+          "request_sha256": "63a63f4d7355509f9582f1827ea83cd6bff4c8f976151de0fb3e14afe83cdd03"
+        },
+        "clarified/D_MANAGED": {
+          "base_sha256": "aeffbe4464c8a2806b1274721b8f920bddc7552ec348ed21a60763daedeb9ac9",
+          "count_request_sha256": "665e9142b06f3413ac03e08d980317e3221aa04e0fe0ed44f76025e0c3fb9bd1",
+          "local_reference_tokens": {
+            "cl100k_base": 7292,
+            "o200k_base": 7221
+          },
+          "local_render_sha256": "20f8d6400b5d5feacbb5355c482da92b9079649950e6fdf446963833961d95a9",
+          "provider_input_count": null,
+          "request_sha256": "8c61b9269c621b48dc26433f92e3b4fe9a77537230c1b861753f880577e3a1cf"
+        },
+        "clarified/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a12698ce69ab903b62dd15e3f3394b8ed7d22d2c55a2cf68c0ed651cccd903e2",
+          "local_reference_tokens": {
+            "cl100k_base": 7311,
+            "o200k_base": 7239
+          },
+          "local_render_sha256": "f40c4216583d408286987f04480c8f81a6600c19ab4df7c2c66d66db2ecc2dc0",
+          "provider_input_count": null,
+          "request_sha256": "fbaec7d8b2e8204b652bc8e7785fda8d50bf3866b0073874a8fe847c6acecff0"
+        }
+      },
+      "order": [
+        "clarified/I_NATIVE",
+        "baseline/D_FULL",
+        "baseline/I_NATIVE",
+        "clarified/D_FULL",
+        "clarified/D_MANAGED",
+        "baseline/D_MANAGED"
+      ],
+      "source_bytes": 2817,
+      "source_family": "Lounge",
+      "source_sha256": "d0b1b7691aeb2114d10d81c1fd1443df2ec2cced0920ecf1096359d61e51a6eb",
+      "task_id": "OWN-GUIDE-PAIR-006"
+    }
+  ],
+  "concurrency": 1,
+  "design": "six tasks crossed with three representations and two guidance variants",
+  "feedback_rounds": 0,
+  "guidance_sha256": "897651b58bc968b6be3e752d9e6a2e6a0235b2a6dfc984dd8726087e6b8efc9d",
+  "historical_plan_changed": false,
+  "input_cap": 20000,
+  "live_launch_allowed": false,
+  "model": "gpt-6-luna",
+  "official_tasks_scored": 0,
+  "oracle_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+  "order_design": "six-cell Williams balanced positions and directed adjacent pairs",
+  "output_cap": 6000,
+  "primary_outcome": "independent native PASS in all scheduled slots; failures retained, unresolved environment blocks reported separately",
+  "proposed_token_budget_usd": "0.30",
+  "protocol_id": "OWN-G3-GUIDANCE-ABLATION-V1",
+  "provider_calls": 0,
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "retries": 0,
+  "secondary_outcomes": [
+    "paired guidance differences within arm and task",
+    "input/output/total tokens across all attempts",
+    "known submission and compiler rejection categories",
+    "cost estimates including cache and count contingency"
+  ],
+  "slots": 36,
+  "status": "PROSPECTIVE_NOT_APPROVED_NOT_PREREGISTERED",
+  "task_count": 6,
+  "total_reserve_micro": 270000
+}

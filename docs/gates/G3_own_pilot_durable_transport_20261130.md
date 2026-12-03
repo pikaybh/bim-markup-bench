@@ -1,0 +1,29 @@
+# G3 — Durable OWN pilot dispatch rehearsal (2026-11-30)
+
+Issue #247 / Draft PR #250. Follow-up to proposed OWN protocol at 65fe24d. All HTTP intercepted in-process. No real provider request, approval, billing, source transfer, model output execution, or change to historical 36-task/108-slot candidate.
+
+## SDK contract and boundaries
+
+Installed OpenAI Python SDK 2.48.0 and HTTPX 0.28.1 verified; both expose the required Responses create and input_tokens.count signatures. Official API documentation for POST /v1/responses/input_tokens and POST /v1/responses reviewed on 2026-11-30 (https://developers.openai.com/api/reference/resources/responses/subresources/input_tokens/methods/count and https://developers.openai.com/api/reference/resources/responses/methods/create). No package upgrade.
+
+src/runner/own_pilot_durable_transport.py reconstructs requests only from the fixed OWN bundle and checks exact generation/count body hashes against the immutable proposal manifest SHA256 5e892a3abd3161cbcd769db564324c86d8d073a16f94a21a3a621669b360fdd7. The old proposal remains unapproved with approved spend USD 0. MockSDKTransport uses the real SDK and actual request serialization, fixed official base URL, HTTPX MockTransport exclusively, dummy non-secret key, 90s timeout, zero retry, redirects and proxy environment disabled. No live client factory. The fixture HTTP handler asserts exact path, POST, host and complete JSON body for every request. Raw HTTP response JSON is validated rather than relying on SDK numeric coercion. Standard service tier, correct receipt object and exact model identity required. Actual provider compatibility, model entitlement, count endpoint pricing and actual usage not established by these tests.
+
+## Durable rehearsal ledger
+
+One SQLite database per rehearsal. FULL synchronous, WAL, BEGIN IMMEDIATE, exact frozen policy and immutable slot roster/order checked on reopen. All three standard maximum token reservations ($0.042 each; total $0.126) created before first hypothetical dispatch, against proposed $0.15 cap. Accounted values use ceiling micro-USD arithmetic. No actual financial authority. Database stores hashes, counters, sanitized receipt summaries and status only, not model response text, prompts, IFC, raw response IDs, secrets or approval credentials.
+
+RESERVED_UNSENT -> COUNT_IN_FLIGHT -> COUNT_READY -> GENERATION_IN_FLIGHT -> terminal accounted response. Each claim committed BEFORE SDK call; process-local random claim token required to settle. Unknown count, network/HTTP failure, incorrect tier, absent or invalid usage, wrong identity, duplicate receipt or exceeded bounds retains reservation, halts the remaining slots. Known overrun retains the greater of reserve and known estimated charge, even above proposed cap; cannot retroactively prevent provider overrun. No retry/reconciliation/unlock interface for unknown or in-flight slots. COUNT_READY can safely resume generation without repeating count, since only count completed and generation not claimed. Known invalid/incomplete/refused output consumes usage and attempt; later slot may proceed. Native execution remains blocked. A crash after receipt but before settlement retains the in-flight reserve.
+
+This is a trusted local rehearsal file, not a tamper-proof financial ledger or account-global spending control. Multiple independent DB paths do not share a reservation; future real entrypoint must enforce a unique approved run identity and path and durable provider reconciliation, including count request billing, invoice discrepancies and owner authorization. No approval/live endpoint switch in this code. Raw valid output text is intentionally not retained here; an approved later adapter must persist the original response artifact before execution without exposing it to other arms. The existing common runner still only permits exact developer Python control; no arbitrary generated Python executed.
+
+## Evidence
+
+Actual SDK request rehearsal: three ordered slots, six intercepted POSTs (three count + three generation). Exact request bodies matched proposal; synthetic 12000 input / 400 output tokens per generation yield 10800 micro-USD each, 32400 total, no outstanding hypothetical reserves. Real API usage and charge are null. Seven focused tests PASS (5.724s), 38 existing protocol/common runner/frozen contract/offline ledger regression tests PASS (5.436s). Tests include malformed numeric strings/bools, missing usage, wrong tier, wrong count, over-cap count and known cost overrun, HTTP 503, read timeout, duplicate ID, stale request binding, simultaneous claim, nonmock rejection, and actual child process abrupt exit (os._exit(77)) after each committed count/generation claim. On reopen, no additional HTTP attempts and full 126000 micro-USD hypothetical reserve retained. COUNT_READY resume only sends generation. Initial Windows test cleanup error fixed by explicitly closing SQLite connection; final tests all pass.
+
+Reproduce:
+    .\.venv\Scripts\python.exe -m unittest -v tests.test_own_pilot_durable_transport
+    .\.venv\Scripts\python.exe -m unittest -q tests.test_own_pilot_protocol_candidate tests.test_own_common_runner tests.test_three_arm_candidate_contract tests.test_durable_budget_dryrun
+
+## Next
+
+Integrate the model-generated OWN artifact acceptance/isolated execution path, including common evaluator and failure attribution, without broadening original source access. Review and implement actual approved single-run transport and durable artifact/receipt binding; verify provider input count semantics, live model access, applicable pricing and reconciliation. Obtain explicit model, budget and OWN-only external transfer approval and secure API credential setup. No actual count or generation request sent; approved spend remains zero.

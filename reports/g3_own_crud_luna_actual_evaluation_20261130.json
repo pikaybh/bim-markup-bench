@@ -1,0 +1,425 @@
+{
+  "additional_api_cost_usd": "0",
+  "additional_provider_calls": 0,
+  "by_arm": {
+    "D_FULL": {
+      "input_tokens": 20669,
+      "output_tokens": 2088,
+      "passed": 2,
+      "slots": 3
+    },
+    "D_MANAGED": {
+      "input_tokens": 20662,
+      "output_tokens": 944,
+      "passed": 2,
+      "slots": 3
+    },
+    "I_NATIVE": {
+      "input_tokens": 20711,
+      "output_tokens": 1972,
+      "passed": 3,
+      "slots": 3
+    }
+  },
+  "candidate_repair": false,
+  "cohort_sha256": "22e77d8df7f9a83cbd2a9447fe04e0db1b664f28fcf207239b52a7625e5e1a7b",
+  "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+  "manifest_sha256": "df6a01a1ec78eb2292e60f76cd6bb719315ed42b1534ddca10fcdcbd45990954",
+  "model": "gpt-6-luna",
+  "native_admission": "EXACT_THREE_REVIEWED_SCRIPT_HASHES_ONLY",
+  "official_tasks_scored": 0,
+  "passed": 7,
+  "results": {
+    "OWN-CRUD-C-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": null,
+        "original_receipt_status": "RESPONSE_REJECTED_USAGE_ACCOUNTED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-C-001/D_FULL",
+        "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+        "submission_sha256": "4d2774fc4e196fa4b4d2cb3632ce83509aa3f5450fb8b9cf575d44861cccf9a9"
+      },
+      "result": {
+        "executed": false,
+        "itt_success": false,
+        "reason": "Previously rejected by frozen submission validator",
+        "status": "SUBMISSION_REJECTED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6581,
+        "output_tokens": 1363,
+        "reasoning_tokens": 629,
+        "total_tokens": 7944
+      }
+    },
+    "OWN-CRUD-C-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "967809f1971ec7cd8e431baeeb8dd8c732a5e6c81537565caf30a0ce03b8d5d0",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-C-001/D_MANAGED",
+        "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+        "submission_sha256": "ff347888daf00b44792dcae774e6028a504f9e265b9e95cc978912189cff4609"
+      },
+      "result": {
+        "elapsed_seconds": 0.078,
+        "error_type": "CompilerError",
+        "executed": false,
+        "itt_success": false,
+        "reason": "BindingError: New XML object cannot self-assign an existing or arbitrary IFC GlobalId",
+        "status": "EXECUTION_OR_ENVIRONMENT_FAILED"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6573,
+        "output_tokens": 476,
+        "reasoning_tokens": 313,
+        "total_tokens": 7049
+      }
+    },
+    "OWN-CRUD-C-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "5236ebf423dfa81a02b61ff6e8f3ac0b6730535b20d9f31676cdcca04eeb29b1",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-C-001/I_NATIVE",
+        "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+        "submission_sha256": "153d5faf6fcb7107b97f24b853aea9e494343d205638098a165bd83c28c61194"
+      },
+      "result": {
+        "elapsed_seconds": 12.094,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 69,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-C-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "31abb8f6a162de243e587b3d35a638d22147c2cb52f8f68eab6b14e077078a63",
+        "status": "PASS",
+        "worker": {
+          "candidate_prestart_inspected": true,
+          "candidate_removed_before_grader": true,
+          "candidate_script_mounted_in_grader": false,
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-CRUD-C-001",
+            "untouched_records_exact": true
+          },
+          "grader_core_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+          "grader_mounted_in_candidate": false,
+          "grader_prestart_inspected": true,
+          "host_candidate_execution": false,
+          "host_grade_equal": true,
+          "model_generated_code_authorized": true,
+          "pinned_image": "sha256:2ce0d57dff6ea443c7f5ffffd29cf8b1b50a141b77574aae5ca4646f45f3a1ee",
+          "provider_calls": 0,
+          "result_sha256": "31abb8f6a162de243e587b3d35a638d22147c2cb52f8f68eab6b14e077078a63",
+          "script_sha256": "5236ebf423dfa81a02b61ff6e8f3ac0b6730535b20d9f31676cdcca04eeb29b1",
+          "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+          "status": "ISOLATED_REVIEWED_ACTUAL_PASS",
+          "task_id": "OWN-CRUD-C-001"
+        }
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6591,
+        "output_tokens": 814,
+        "reasoning_tokens": 333,
+        "total_tokens": 7405
+      }
+    },
+    "OWN-CRUD-D-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "1139ac2ab29b651140b4030350560f53a4fdc623a542068dd344607dc4e2063b",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-D-001/D_FULL",
+        "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+        "submission_sha256": "dfd7978712c629ced841b1e503623dd065d35bfc39ba796b97cfb62cfa00c426"
+      },
+      "result": {
+        "elapsed_seconds": 1.204,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 11,
+          "source_native_records": 69,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-D-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "5777a5f3a475b0a1e0236708d4939a1684b4fe9c0563b83246aa9f8323529785",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7544,
+        "output_tokens": 517,
+        "reasoning_tokens": 347,
+        "total_tokens": 8061
+      }
+    },
+    "OWN-CRUD-D-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "54c04f29fb83d84b05de3b1f0da8097414e2036e116a5322f5c7d7cdd097735f",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-D-001/D_MANAGED",
+        "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+        "submission_sha256": "5d285cfa29073631429492a2317851e6ddb269aa7f1a6282bfdf3697c00ab32b"
+      },
+      "result": {
+        "elapsed_seconds": 1.234,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 11,
+          "source_native_records": 69,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-D-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "8f1842358d461221063ffb0b074f819b75faa49832b97a5e19fa8220cdd681ac",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7544,
+        "output_tokens": 204,
+        "reasoning_tokens": 131,
+        "total_tokens": 7748
+      }
+    },
+    "OWN-CRUD-D-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "7722f8cdc0d1b7011b686baddd7ea2cd374c8996715c1f6ae8fd4564d0c0f9c4",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-D-001/I_NATIVE",
+        "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+        "submission_sha256": "c77f39abba23b4333a630463ba5f1b165e0103dc4f5d74fa6156cefcd585db5f"
+      },
+      "result": {
+        "elapsed_seconds": 5.406,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 11,
+          "source_native_records": 69,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-D-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "3c7d5c5bdc961ce8d93e6aacb89ab7952b9de9f40a1a287d0e16df707114085a",
+        "status": "PASS",
+        "worker": {
+          "candidate_prestart_inspected": true,
+          "candidate_removed_before_grader": true,
+          "candidate_script_mounted_in_grader": false,
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 52,
+            "source_entities": 11,
+            "source_native_records": 69,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-CRUD-D-001",
+            "untouched_records_exact": true
+          },
+          "grader_core_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+          "grader_mounted_in_candidate": false,
+          "grader_prestart_inspected": true,
+          "host_candidate_execution": false,
+          "host_grade_equal": true,
+          "model_generated_code_authorized": true,
+          "pinned_image": "sha256:2ce0d57dff6ea443c7f5ffffd29cf8b1b50a141b77574aae5ca4646f45f3a1ee",
+          "provider_calls": 0,
+          "result_sha256": "3c7d5c5bdc961ce8d93e6aacb89ab7952b9de9f40a1a287d0e16df707114085a",
+          "script_sha256": "7722f8cdc0d1b7011b686baddd7ea2cd374c8996715c1f6ae8fd4564d0c0f9c4",
+          "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+          "status": "ISOLATED_REVIEWED_ACTUAL_PASS",
+          "task_id": "OWN-CRUD-D-001"
+        }
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 7558,
+        "output_tokens": 571,
+        "reasoning_tokens": 323,
+        "total_tokens": 8129
+      }
+    },
+    "OWN-CRUD-U-001/D_FULL": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "540a4c83a19e895f3b03c9dd0f08731cf607b0bab7397053d2e934c84b53404d",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-U-001/D_FULL",
+        "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+        "submission_sha256": "7f9c6dd89c0e7cbdb5bc56dac3e72c064dff7c7ce08e3140a4383aead3e8391a"
+      },
+      "result": {
+        "elapsed_seconds": 1.36,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-U-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "2a7affb706d9128c535e2cc3464c23f59d5f9d7c4c8ce2e8807ead51e553c42b",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6544,
+        "output_tokens": 208,
+        "reasoning_tokens": 68,
+        "total_tokens": 6752
+      }
+    },
+    "OWN-CRUD-U-001/D_MANAGED": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "898f4c87c1f6386abff26b3b41b5245d28b7fdeb68d789c72bd330edcfa78619",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-U-001/D_MANAGED",
+        "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+        "submission_sha256": "465f2782b94e8b183f3e5cd1472b123e41f6972286956314c15ee200fc694c76"
+      },
+      "result": {
+        "elapsed_seconds": 1.344,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-U-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "14919382a707f4547f9b5b16b17be7cb5ca895b84b158b82e767d20149908c03",
+        "status": "PASS"
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6545,
+        "output_tokens": 264,
+        "reasoning_tokens": 99,
+        "total_tokens": 6809
+      }
+    },
+    "OWN-CRUD-U-001/I_NATIVE": {
+      "claim": {
+        "candidate_repair": false,
+        "collection_report_sha256": "7d449c6e80999d02fe60bbeab330a6eef7d2a003d3857664735f3ea3ea1879bc",
+        "final_sha256": "5faf3bc9b60ecf38df628dab18596df8502e638c1c73e2b55fcb982f8514ede6",
+        "original_receipt_status": "TEXT_VALIDATED_NATIVE_EXECUTION_NOT_AUTHORIZED",
+        "provider_calls": 0,
+        "slot": "OWN-CRUD-U-001/I_NATIVE",
+        "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+        "submission_sha256": "f1273cbc175eed1e755f00e68c71bb36f3e82a06cb5338e79776470f2c524165"
+      },
+      "result": {
+        "elapsed_seconds": 5.734,
+        "executed": true,
+        "grade": {
+          "metric_origin": "surrogate",
+          "official_score": null,
+          "result_native_records": 52,
+          "source_entities": 10,
+          "source_native_records": 52,
+          "status": "OWN_CRUD_NATIVE_PASS",
+          "task_id": "OWN-CRUD-U-001",
+          "untouched_records_exact": true
+        },
+        "itt_success": true,
+        "result_sha256": "0420257139a009d46039ff072c74ae75c89104999a3fd37feec3b1fd6928ad87",
+        "status": "PASS",
+        "worker": {
+          "candidate_prestart_inspected": true,
+          "candidate_removed_before_grader": true,
+          "candidate_script_mounted_in_grader": false,
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 52,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-CRUD-U-001",
+            "untouched_records_exact": true
+          },
+          "grader_core_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+          "grader_mounted_in_candidate": false,
+          "grader_prestart_inspected": true,
+          "host_candidate_execution": false,
+          "host_grade_equal": true,
+          "model_generated_code_authorized": true,
+          "pinned_image": "sha256:2ce0d57dff6ea443c7f5ffffd29cf8b1b50a141b77574aae5ca4646f45f3a1ee",
+          "provider_calls": 0,
+          "result_sha256": "0420257139a009d46039ff072c74ae75c89104999a3fd37feec3b1fd6928ad87",
+          "script_sha256": "5faf3bc9b60ecf38df628dab18596df8502e638c1c73e2b55fcb982f8514ede6",
+          "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+          "status": "ISOLATED_REVIEWED_ACTUAL_PASS",
+          "task_id": "OWN-CRUD-U-001"
+        }
+      },
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 6562,
+        "output_tokens": 587,
+        "reasoning_tokens": 250,
+        "total_tokens": 7149
+      }
+    }
+  },
+  "runtime_environment_matched": false,
+  "slots": 9,
+  "status": "ACTUAL_NINE_SLOT_ITT_EVALUATED"
+}

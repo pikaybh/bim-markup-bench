@@ -1,0 +1,1094 @@
+{
+  "additional_provider_calls": 0,
+  "affected_slots_by_kind": {
+    "DUPLICATE_SECTION_CLOSE_AT_SPAN_BOUNDARY": 1,
+    "EXISTING_RECORD_WRONG_SPAN": 4,
+    "FILE_IDENTITY_COPY": 1,
+    "INSERT_AFTER_SECTION_CLOSE": 7,
+    "JSON_SYNTAX": 1,
+    "LEGACY_LEVELS_SECTION_AUTHORED": 2,
+    "NATIVE_LIFTED_LOCAL_ORIGIN_BOTH_DECLARED": 3,
+    "PYTHON_IMPORT_POLICY": 1
+  },
+  "candidate_execution": false,
+  "candidate_repair": false,
+  "causal_attribution": "observed violations, not counterfactual model performance",
+  "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+  "documentation_conflict": {
+    "all_36_requests": true,
+    "clarification_explicitly_corrects_root_sections": false,
+    "editable_managed_grammar": "ManagedState / Elements, Relations",
+    "legacy_reference": "Building / Levels, Elements, optional Relations"
+  },
+  "evaluation_sha256": "8821570bb99a858e32d15bf3f0b60c7a2d6a724477fabfe2e6e017ab2c4e6db9",
+  "findings_overlap": true,
+  "manifest_sha256": "a5c5cffc2bd4f60b47bff781f6ead373454fe84276e9a35687afa3a6db2f061e",
+  "observations_by_kind": {
+    "DUPLICATE_SECTION_CLOSE_AT_SPAN_BOUNDARY": 1,
+    "EXISTING_RECORD_WRONG_SPAN": 4,
+    "FILE_IDENTITY_COPY": 1,
+    "INSERT_AFTER_SECTION_CLOSE": 7,
+    "JSON_SYNTAX": 1,
+    "LEGACY_LEVELS_SECTION_AUTHORED": 2,
+    "NATIVE_LIFTED_LOCAL_ORIGIN_BOTH_DECLARED": 3,
+    "PYTHON_IMPORT_POLICY": 1
+  },
+  "original_failure": 16,
+  "original_success": 20,
+  "original_unresolved": 0,
+  "rejected_slots_examined": 16,
+  "results": {
+    "OWN-GUIDE-PAIR-001/baseline/D_FULL": {
+      "base_sha256": "ed5b4896c3fd9ef828ba5925288de269045d130a3b2e848666fe6bc46866e441",
+      "detail": {
+        "duplicate_id_count": 1,
+        "final_bytes": 6270,
+        "final_sha256": "896969da9fb6f9600a363dd8c684748b3e6b3ed98d1a53f459de17abb2859a0b",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcCartesianPoint",
+            "base_previous": "IfcRelContainedInSpatialStructure",
+            "end": 37,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 36
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "existing_record_index": 35,
+          "kind": "EXISTING_RECORD_WRONG_SPAN",
+          "original_overwritten_kind": "IfcCartesianPoint",
+          "record_kind": "IfcRelContainedInSpatialStructure",
+          "submitted_index": 36
+        },
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "c3daf66f7f314db375d900c18e3043eaedc7def9e0bc7aa0d95993c617207594"
+    },
+    "OWN-GUIDE-PAIR-001/baseline/D_MANAGED": {
+      "base_sha256": "9fffb8f212b44433d2ab7737ba9278d2052c44351362244bba2806ce13faf64e",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 955,
+        "final_sha256": "43c616a90afc11d565bba45aaad22889d9106cf378708a1e194687085e6d8af0",
+        "root_child_kinds": {
+          "Elements": 1,
+          "Levels": 1,
+          "Relations": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "Elements",
+            "base_previous": "ManagedState",
+            "end": 6,
+            "replacement_kinds": [
+              "Levels",
+              "Level",
+              "/Levels",
+              "Elements",
+              "Wall",
+              "Wall",
+              "Wall",
+              "/Elements"
+            ],
+            "replacement_lines": 8,
+            "start": 2
+          }
+        ]
+      },
+      "findings": [
+        {
+          "allowed_by_editable_grammar": false,
+          "allowed_by_legacy_reference": true,
+          "kind": "LEGACY_LEVELS_SECTION_AUTHORED",
+          "submitted_index": 2
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "e2535c7ef2560512e378dada2c0e56cd89a90d85cd37ddda8961bfe2e4f60264"
+    },
+    "OWN-GUIDE-PAIR-001/clarified/D_FULL": {
+      "base_sha256": "ed5b4896c3fd9ef828ba5925288de269045d130a3b2e848666fe6bc46866e441",
+      "detail": {
+        "duplicate_id_count": 1,
+        "final_bytes": 6197,
+        "final_sha256": "9ce903e1863e7d0c502a617cd0448d3fdb400f2bd334e2dc3dc877126493f772",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "Wall",
+            "base_previous": "Wall",
+            "end": 4,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 4
+          },
+          {
+            "base_at_start": "IfcProductDefinitionShape",
+            "base_previous": "IfcShapeRepresentation",
+            "end": 35,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 34
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement",
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "existing_record_index": 35,
+          "kind": "EXISTING_RECORD_WRONG_SPAN",
+          "original_overwritten_kind": "IfcProductDefinitionShape",
+          "record_kind": "IfcRelContainedInSpatialStructure",
+          "submitted_index": 34
+        },
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "a3a4c1de6e74dc404d355b1a0a147851f350aa53bfda307e0fbe2856e4f30d37"
+    },
+    "OWN-GUIDE-PAIR-002/baseline/D_FULL": {
+      "base_sha256": "4d7d764e92cf1b7c7defe27f191b440083f3b2bcdaf4e03f548d209051024c5d",
+      "detail": {
+        "final_bytes": 5454,
+        "final_sha256": "02ade194dddfffa9ec190f4989264a452738fc6fd06180a934f426ef9e1e37b7",
+        "spans": [
+          {
+            "base_at_start": "Wall",
+            "base_previous": "Objects",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall",
+              "Wall",
+              "Wall",
+              "/Objects"
+            ],
+            "replacement_lines": 4,
+            "start": 3
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/Resources",
+            "base_previous": "IfcLocalPlacement",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement",
+              "/Resources"
+            ],
+            "replacement_lines": 8,
+            "start": 57
+          }
+        ],
+        "xml_parse_error": {
+          "column": 25,
+          "line": 7,
+          "type": "ERR_DOCUMENT_END"
+        }
+      },
+      "findings": [
+        {
+          "following_index": 5,
+          "kind": "DUPLICATE_SECTION_CLOSE_AT_SPAN_BOUNDARY",
+          "section": "Objects"
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Invalid document XML",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "df228a48c52ef6364cf434a5808f615ebaa3e31332bbe4de97b969e93099d2c0"
+    },
+    "OWN-GUIDE-PAIR-002/clarified/D_FULL": {
+      "base_sha256": "4d7d764e92cf1b7c7defe27f191b440083f3b2bcdaf4e03f548d209051024c5d",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6090,
+        "final_sha256": "21bf823cdea31d930a67a2c8842a6609036bbf99f0efbd0b9a4b36fa11fcdb40",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "4994b503f8fc67568abcb338fa253beeb93779e744c86278c2001bf83968bd10"
+    },
+    "OWN-GUIDE-PAIR-002/clarified/D_MANAGED": {
+      "base_sha256": "6d27140e73537a72f3f638c4d461dbab387da07c9396b7d86a2e72351875dc8f",
+      "detail": {},
+      "findings": [
+        {
+          "error_index": 304,
+          "kind": "JSON_SYNTAX",
+          "parser_message": "Extra data",
+          "response_chars": 306
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Invalid bounded JSON submission",
+        "stage": "TEXT_EDIT_ENVELOPE"
+      },
+      "submission_sha256": "3ec251801130a8534b83c19a91bad8790cb98f2116aa930903ce6816abb45d80"
+    },
+    "OWN-GUIDE-PAIR-003/baseline/D_FULL": {
+      "base_sha256": "70074407cb131507ccbe1a4ff1189a895c6b42c5a433c37cadc301572eb174ec",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6134,
+        "final_sha256": "0b90e184726cf06721bb9fe0b68ed52155e00ce03abfcccc412f8cd465ba1b4f",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement",
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        },
+        {
+          "kind": "NATIVE_LIFTED_LOCAL_ORIGIN_BOTH_DECLARED",
+          "values_equal": true
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "7adbc8eb5040b9b3df84c983f2876c5ea165eabbc09698646194c0e0e16280aa"
+    },
+    "OWN-GUIDE-PAIR-003/clarified/I_NATIVE": {
+      "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "detail": {},
+      "findings": [
+        {
+          "expected_hash_length": 64,
+          "filename_matches": true,
+          "hash_matches": false,
+          "kind": "FILE_IDENTITY_COPY",
+          "supplied_hash_length": 63
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Invalid file identity",
+        "stage": "TEXT_EDIT_ENVELOPE"
+      },
+      "submission_sha256": "dac5c63e12f0d83eedbc962483ec90904cb663c6fdf66c8144a7be78840857b1"
+    },
+    "OWN-GUIDE-PAIR-004/baseline/D_FULL": {
+      "base_sha256": "c0b701e9cc12ac9add841342b5fade307e2ac9cd65ad62dfa9d21d8cd130b122",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6138,
+        "final_sha256": "ffd4d1a4c49cf9574536cb00ffdb44a72b04ced2129851cdf63547d74ea8dc7a",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "Wall",
+            "base_previous": "Objects",
+            "end": 3,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 3
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "85d2d2bc9bfa52ebb2dd2ea7bbd6a8f6739a82390e4208df218eb6144bc5b460"
+    },
+    "OWN-GUIDE-PAIR-004/clarified/D_FULL": {
+      "base_sha256": "c0b701e9cc12ac9add841342b5fade307e2ac9cd65ad62dfa9d21d8cd130b122",
+      "detail": {
+        "duplicate_id_count": 1,
+        "final_bytes": 6163,
+        "final_sha256": "f5d3db6770cf71c27300e6f6a0b8c394b238de5a997252c815137c2cabfcb91a",
+        "root_child_kinds": {
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "Wall",
+            "base_previous": "Wall",
+            "end": 4,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 4
+          },
+          {
+            "base_at_start": "IfcAxis2Placement3D",
+            "base_previous": "IfcDirection",
+            "end": 31,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcCartesianPoint",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 31
+          },
+          {
+            "base_at_start": "IfcProductDefinitionShape",
+            "base_previous": "IfcShapeRepresentation",
+            "end": 35,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 34
+          }
+        ]
+      },
+      "findings": [
+        {
+          "existing_record_index": 35,
+          "kind": "EXISTING_RECORD_WRONG_SPAN",
+          "original_overwritten_kind": "IfcProductDefinitionShape",
+          "record_kind": "IfcRelContainedInSpatialStructure",
+          "submitted_index": 34
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "StandaloneGraphError",
+        "reason": "Duplicate object/resource ID",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "384f363520a30b287c6f19f3b3933486daf723e34ea965c965e5688839285bcd"
+    },
+    "OWN-GUIDE-PAIR-005/baseline/D_FULL": {
+      "base_sha256": "90a58d7253caef56bcf615163a87e13db1870fa26394042f99c64ff11f8f56a3",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6155,
+        "final_sha256": "50d456941f081fb5fa904e4a7f7d3c89c63693495d453f5192be0504dcdd8ff0",
+        "root_child_kinds": {
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/Resources",
+            "base_previous": "IfcLocalPlacement",
+            "end": 57,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 57
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "NATIVE_LIFTED_LOCAL_ORIGIN_BOTH_DECLARED",
+          "values_equal": true
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "StandaloneGraphError",
+        "reason": "Duplicate native/lifted value",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "f5b0b343d2ddda0e1eeb47a67a1ab82464826d83d6bb643323e14f1c4c3e61a3"
+    },
+    "OWN-GUIDE-PAIR-005/baseline/D_MANAGED": {
+      "base_sha256": "6112215f0d1f77023a0cf18f7f20751433917f34d60f9963b1d83f04e5607927",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 979,
+        "final_sha256": "f76a22e94545c95ce99fe2ae903786ec4c6af7f8411556bd48370a5ba2ec0005",
+        "root_child_kinds": {
+          "Elements": 1,
+          "Relations": 1,
+          "Wall": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "Wall",
+            "base_previous": "Elements",
+            "end": 3,
+            "replacement_kinds": [
+              "Levels",
+              "Level",
+              "/Levels"
+            ],
+            "replacement_lines": 3,
+            "start": 3
+          },
+          {
+            "base_at_start": "Relations",
+            "base_previous": "/Elements",
+            "end": 6,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 6
+          }
+        ]
+      },
+      "findings": [
+        {
+          "allowed_by_editable_grammar": false,
+          "allowed_by_legacy_reference": true,
+          "kind": "LEGACY_LEVELS_SECTION_AUTHORED",
+          "submitted_index": 3
+        },
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Elements",
+          "section_close_index": 5,
+          "submitted_index": 6
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "e5b78b33075c4a98e792b34e324eb085cf1f3f32b542384712d26a946632d3cf"
+    },
+    "OWN-GUIDE-PAIR-005/clarified/D_FULL": {
+      "base_sha256": "90a58d7253caef56bcf615163a87e13db1870fa26394042f99c64ff11f8f56a3",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6119,
+        "final_sha256": "73e38ea164865072edf75aed1d982b32979c05a2f07b9dd141013d984a87618e",
+        "root_child_kinds": {
+          "IfcArbitraryClosedProfileDef": 1,
+          "IfcAxis2Placement3D": 2,
+          "IfcCartesianPoint": 2,
+          "IfcCartesianPointList2D": 1,
+          "IfcDirection": 5,
+          "IfcExtrudedAreaSolid": 1,
+          "IfcIndexedPolyCurve": 1,
+          "IfcLocalPlacement": 1,
+          "IfcProductDefinitionShape": 1,
+          "IfcShapeRepresentation": 1,
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/IfcGraph",
+            "base_previous": "/Resources",
+            "end": 58,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 58
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "INSERT_AFTER_SECTION_CLOSE",
+          "section": "Resources",
+          "section_close_index": 57,
+          "submitted_index": 58
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "TextSubmissionBlocked",
+        "reason": "Incomplete or foreign document",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "970396f20a57a204d714aa1175334da1c7ae6fb343c93f085719c2fe38455e64"
+    },
+    "OWN-GUIDE-PAIR-006/baseline/D_FULL": {
+      "base_sha256": "646c34a2d8627ef7ffa393f241b882d81aa6db35b7a7add3b3104f312cbe1ec6",
+      "detail": {
+        "duplicate_id_count": 0,
+        "final_bytes": 6132,
+        "final_sha256": "be5244132483906abc88c04251d64edd38a2734090583d05283dd2e07fec2613",
+        "root_child_kinds": {
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcRelContainedInSpatialStructure",
+            "base_previous": "IfcProductDefinitionShape",
+            "end": 36,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 35
+          },
+          {
+            "base_at_start": "/Resources",
+            "base_previous": "IfcLocalPlacement",
+            "end": 57,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 57
+          }
+        ]
+      },
+      "findings": [
+        {
+          "kind": "NATIVE_LIFTED_LOCAL_ORIGIN_BOTH_DECLARED",
+          "values_equal": false
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "StandaloneGraphError",
+        "reason": "Duplicate native/lifted value",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "28b2c1dc5192e52055bb89d122196d300140fbf1a4cba9a2d64906107e434658"
+    },
+    "OWN-GUIDE-PAIR-006/clarified/D_FULL": {
+      "base_sha256": "646c34a2d8627ef7ffa393f241b882d81aa6db35b7a7add3b3104f312cbe1ec6",
+      "detail": {
+        "duplicate_id_count": 1,
+        "final_bytes": 6185,
+        "final_sha256": "0019bc219514ca48613437aa71e81cf7111304db86c78d3d13993807f8c84bb7",
+        "root_child_kinds": {
+          "Objects": 1,
+          "Resources": 1
+        },
+        "spans": [
+          {
+            "base_at_start": "/Objects",
+            "base_previous": "Wall",
+            "end": 5,
+            "replacement_kinds": [
+              "Wall"
+            ],
+            "replacement_lines": 1,
+            "start": 5
+          },
+          {
+            "base_at_start": "IfcAxis2Placement3D",
+            "base_previous": "IfcDirection",
+            "end": 32,
+            "replacement_kinds": [
+              "IfcRelContainedInSpatialStructure"
+            ],
+            "replacement_lines": 1,
+            "start": 31
+          },
+          {
+            "base_at_start": "/Resources",
+            "base_previous": "IfcLocalPlacement",
+            "end": 57,
+            "replacement_kinds": [
+              "IfcCartesianPointList2D",
+              "IfcIndexedPolyCurve",
+              "IfcDirection",
+              "IfcArbitraryClosedProfileDef",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcExtrudedAreaSolid",
+              "IfcShapeRepresentation",
+              "IfcProductDefinitionShape",
+              "IfcCartesianPoint",
+              "IfcDirection",
+              "IfcDirection",
+              "IfcAxis2Placement3D",
+              "IfcLocalPlacement"
+            ],
+            "replacement_lines": 16,
+            "start": 57
+          }
+        ]
+      },
+      "findings": [
+        {
+          "existing_record_index": 35,
+          "kind": "EXISTING_RECORD_WRONG_SPAN",
+          "original_overwritten_kind": "IfcAxis2Placement3D",
+          "record_kind": "IfcRelContainedInSpatialStructure",
+          "submitted_index": 31
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "StandaloneGraphError",
+        "reason": "Duplicate object/resource ID",
+        "stage": "XML_SUBMISSION_VALIDATION"
+      },
+      "submission_sha256": "ee8e84c57208f26c3af98d8c64676b8b3a2438b303fef6c5e75cdcc74bdb50b9"
+    },
+    "OWN-GUIDE-PAIR-006/clarified/I_NATIVE": {
+      "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "detail": {
+        "candidate_sha256": "a94fe7b37c89191448212fb5bc6832169366d8baf1871ae69f90085a7d86dd9d",
+        "executed": false
+      },
+      "findings": [
+        {
+          "disallowed_roots": [
+            "os"
+          ],
+          "kind": "PYTHON_IMPORT_POLICY"
+        }
+      ],
+      "original_itt_success": false,
+      "original_rejection": {
+        "error_type": "ImperativePreflightError",
+        "reason": "Unapproved Python module import",
+        "stage": "PYTHON_PREFLIGHT"
+      },
+      "submission_sha256": "f51d52b65cfbc2751c22336b2ec7f9a8eb33eecc2e37a7e90fc2ea90e35a810a"
+    }
+  },
+  "slots_with_position_evidence": 10,
+  "status": "POST_HOC_FAILURE_AUDIT_NO_SCORE_CHANGE"
+}

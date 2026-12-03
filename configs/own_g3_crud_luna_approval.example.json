@@ -1,0 +1,19 @@
+{
+  "protocol_id": "OWN-G3-CRUD-LUNA-COLLECTION-V1",
+  "manifest_sha256": "df6a01a1ec78eb2292e60f76cd6bb719315ed42b1534ddca10fcdcbd45990954",
+  "cohort_sha256": "22e77d8df7f9a83cbd2a9447fe04e0db1b664f28fcf207239b52a7625e5e1a7b",
+  "model": "gpt-6-luna",
+  "max_token_cost_usd": "0.075",
+  "approved_scope": "OWN_CRUD_NINE_SLOT_COLLECTION_ONLY",
+  "cache_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+  "authorize_collection": false,
+  "authorize_own_source_transfer": false,
+  "count_endpoint_cost_reviewed": false,
+  "non_token_costs_reviewed": false,
+  "authorize_candidate_execution": false,
+  "operator": "",
+  "approved_at_utc": "",
+  "expires_at_utc": "",
+  "organization": null,
+  "project": null
+}

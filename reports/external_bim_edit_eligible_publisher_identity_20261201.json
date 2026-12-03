@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "bytes": 195305,
+      "path": "simple/04_input.ifc",
+      "published_bytes_match": true,
+      "sha256": "4edfd5c016bff2608708437cfd295ffd4da25822afe53dd4239346eaa1439348"
+    },
+    {
+      "bytes": 159559,
+      "path": "simple/14_input.ifc",
+      "published_bytes_match": true,
+      "sha256": "ea1a4dcb18c621fde9079c57145a77b07327441b6305aed0e6504d84952e7985"
+    },
+    {
+      "bytes": 136436,
+      "path": "simple/task002-delete-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "170d9ed9c10a31d86c3ff2207a450fd552166af21472486f11004f6e2b14defb"
+    },
+    {
+      "bytes": 118800,
+      "path": "simple/task003-create-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "02f704673f0ca96afa9bc548508811fd1a5da6a292100a2ed2ab1f2f92104a18"
+    },
+    {
+      "bytes": 133616,
+      "path": "simple/task004-create-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "2b717cd6c3d9b73c8f0cba12843280d425b277e3d8e1a4b0377c91e74e9144bf"
+    },
+    {
+      "bytes": 132873,
+      "path": "simple/task005-create-ground-truth.ifc",
+      "published_bytes_match": true,
+      "sha256": "88de67de1f28a64ce0f1ca7eb330a129178ae7a97f52cdeddf0bc1de033cc0a3"
+    },
+    {
+      "bytes": 144983,
+      "path": "simple/task007-create-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "bc30a74d2fa776a7dc9cd62589dc32582e8e4fce621fa62d69419ff7cc212083"
+    },
+    {
+      "bytes": 150487,
+      "path": "simple/task007-update-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "c533767f850a7ba01b73caf4467fae7cc886807a72a900d65cd480e7b877bcc9"
+    },
+    {
+      "bytes": 141666,
+      "path": "simple/task009-create-input.ifc",
+      "published_bytes_match": true,
+      "sha256": "03e4f92c6434e74d1166a3293b835fe9de790e8d80f05c4898bb4991eb8a685b"
+    }
+  ],
+  "model_revision": "0ae510bd21865def4e2c6145c1244f01a1e3bcb9",
+  "per_asset_third_party_rights_certified": false,
+  "provider_transfer_approved": false,
+  "publisher_license": "CC BY 4.0",
+  "publisher_readme_sha256": "8f0c7e5b67cd5f155f6570a713fd5f75ed8202614734e37df3566efa045460d2",
+  "screen_sha256": "25b082663a227ecb8db683065ddb989e9766a2407643bf0e5e4222b0386f8bfc",
+  "status": "PUBLISHER_FILE_IDENTITY_AND_DATASET_LICENSE_ONLY"
+}

@@ -1,0 +1,166 @@
+{
+  "approved": false,
+  "approved_spend_usd": "0",
+  "arms": {
+    "OWN-CRUD-C-001/D_FULL": {
+      "arm": "D_FULL",
+      "count_request_sha256": "59a0d0d40342443c7d3c391864fe670b417be29b2249292f1a0c72200b732abc",
+      "local_reference_tokens": {
+        "cl100k_base": 6632,
+        "o200k_base": 6571
+      },
+      "local_render_sha256": "95fa261be47645b95b7ce78534e2eb8143db92bd2aac80f7b36a964092d26313",
+      "provider_input_count": null,
+      "request_sha256": "77cb5c61d4418cb3223355915a6f96b91223619f4272484a2aa6502cb5855359",
+      "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+      "task_id": "OWN-CRUD-C-001"
+    },
+    "OWN-CRUD-C-001/D_MANAGED": {
+      "arm": "D_MANAGED",
+      "count_request_sha256": "842c2fac91db7c0e828c2b67644a32989d723b2858afe1c9b03506e49b7fac65",
+      "local_reference_tokens": {
+        "cl100k_base": 6624,
+        "o200k_base": 6563
+      },
+      "local_render_sha256": "1f9ef566660c91bc83049523904253dfd95d3801e372e10b1ee27bbfa7a4fc06",
+      "provider_input_count": null,
+      "request_sha256": "c2ee3f31967e06958afe52e4a8f7045aea7043f6d2a6b9965dc9009e26509659",
+      "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+      "task_id": "OWN-CRUD-C-001"
+    },
+    "OWN-CRUD-C-001/I_NATIVE": {
+      "arm": "I_NATIVE",
+      "count_request_sha256": "c5b6ef9a264c2d2ea40e0ab5990b2e396b22bfee207210709eaddb25999bab37",
+      "local_reference_tokens": {
+        "cl100k_base": 6643,
+        "o200k_base": 6581
+      },
+      "local_render_sha256": "f439ad45719ec8696e0608cec69bf61bebc472b5f12ef09442374d8d4c4ec4e7",
+      "provider_input_count": null,
+      "request_sha256": "6b58e45ed110a6ed00d45b5ea00ce85db30c7400d8afa30334faf544add4d899",
+      "source_sha256": "32d0770babdfa2033c8209ef73b2dc72b14046bd570167fb8bf6f52591e3a942",
+      "task_id": "OWN-CRUD-C-001"
+    },
+    "OWN-CRUD-D-001/D_FULL": {
+      "arm": "D_FULL",
+      "count_request_sha256": "b035d3f5fdec3769636b5f953ffddefbc3aead1b617fba43f12cab1fee874740",
+      "local_reference_tokens": {
+        "cl100k_base": 7596,
+        "o200k_base": 7534
+      },
+      "local_render_sha256": "e2b37a85a8283f6d930a62207666eb2ca5a9b55f65ac4f84700534001a2bcaa9",
+      "provider_input_count": null,
+      "request_sha256": "c1d374820dde8bca22fafb817a7fd908b3dce3b6fbe2460e3c18516ca3c27271",
+      "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+      "task_id": "OWN-CRUD-D-001"
+    },
+    "OWN-CRUD-D-001/D_MANAGED": {
+      "arm": "D_MANAGED",
+      "count_request_sha256": "1e97e4a303593d446112c7be938aefde2e45409c9667997a644b0ffe43327137",
+      "local_reference_tokens": {
+        "cl100k_base": 7596,
+        "o200k_base": 7534
+      },
+      "local_render_sha256": "ba29ca99decf0ab2710d8f9c31cfc2c43712d43e0e10f0bb272f5efdf6ff7884",
+      "provider_input_count": null,
+      "request_sha256": "2cb436a86377b7f4d88e57e6e202e0bcafd5c68a2e64c7b019b205bf58dbb75e",
+      "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+      "task_id": "OWN-CRUD-D-001"
+    },
+    "OWN-CRUD-D-001/I_NATIVE": {
+      "arm": "I_NATIVE",
+      "count_request_sha256": "6d50a0b33df52cb8770fbeed6a5e49482d2b58f54e746274f4f4d59a4262d7ca",
+      "local_reference_tokens": {
+        "cl100k_base": 7611,
+        "o200k_base": 7548
+      },
+      "local_render_sha256": "26f347e677440351f9ecdb0a20dd0012d0fc47ffcc3265176a5e99ad9e60b352",
+      "provider_input_count": null,
+      "request_sha256": "1fefd6122b7df4e11b5c016c46181ca023ca2077c43464b0ca3e59df7b215570",
+      "source_sha256": "dd8df7073554a523d2564598e508fd719907b389e6a880c38062cd01358a80fa",
+      "task_id": "OWN-CRUD-D-001"
+    },
+    "OWN-CRUD-U-001/D_FULL": {
+      "arm": "D_FULL",
+      "count_request_sha256": "97d51d836390d61704c06542d0d8c2d3c340ed479b3df177b86fab7c0b1bfddc",
+      "local_reference_tokens": {
+        "cl100k_base": 6595,
+        "o200k_base": 6534
+      },
+      "local_render_sha256": "58bc1d9a573c765e1da024b6cbcced6711b674386b71d2e549f2a82c4f3cad4b",
+      "provider_input_count": null,
+      "request_sha256": "3e3e7e37549efdd9e058ae08e559905a38fbf6920a0a62d308fcfe060de9ea77",
+      "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+      "task_id": "OWN-CRUD-U-001"
+    },
+    "OWN-CRUD-U-001/D_MANAGED": {
+      "arm": "D_MANAGED",
+      "count_request_sha256": "caaf29d23d67034cb0f18608c9293dd8c90e385fccb2fdef2fd946dd5f76656a",
+      "local_reference_tokens": {
+        "cl100k_base": 6594,
+        "o200k_base": 6535
+      },
+      "local_render_sha256": "9685d4e40cf20bb5113ac2ba2b82d3ecb2cf7902ed2f6c87f576b76cdf1f8b94",
+      "provider_input_count": null,
+      "request_sha256": "52e336263ffbcbc7d0975b12956867c7292f5fe74fb34c311adf3fe9c7b27e5c",
+      "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+      "task_id": "OWN-CRUD-U-001"
+    },
+    "OWN-CRUD-U-001/I_NATIVE": {
+      "arm": "I_NATIVE",
+      "count_request_sha256": "b950ccbed2007b3921131c6332b3eec725b24ca40e4f39a75154e44e3d527cea",
+      "local_reference_tokens": {
+        "cl100k_base": 6613,
+        "o200k_base": 6552
+      },
+      "local_render_sha256": "380972687ed823837a36925331eec45a3c4566fd2dd5869afec3f594730ef8bb",
+      "provider_input_count": null,
+      "request_sha256": "c47c1013a155685b4d364617b84edd274af9b0365b7bd4929eb6e9b12b7c91e8",
+      "source_sha256": "eeec5e06eccc919f61cc2f6095ab26147fa423c9cfd9cdd79b1d85cbacf2b298",
+      "task_id": "OWN-CRUD-U-001"
+    }
+  },
+  "attempts_per_slot": 1,
+  "cache_policy": "LUNA_DEFAULT_30M_CACHE_PLUS_COUNT_CONTINGENCY_V1",
+  "candidate_execution_authorized": false,
+  "cap_micro": 75000,
+  "cohort_sha256": "22e77d8df7f9a83cbd2a9447fe04e0db1b664f28fcf207239b52a7625e5e1a7b",
+  "concurrency": 1,
+  "feedback_rounds": 0,
+  "frozen_original_plan_changed": false,
+  "input_cap": 20000,
+  "model": "gpt-6-luna",
+  "official_tasks_scored": 0,
+  "order": [
+    "OWN-CRUD-C-001/D_FULL",
+    "OWN-CRUD-C-001/D_MANAGED",
+    "OWN-CRUD-C-001/I_NATIVE",
+    "OWN-CRUD-U-001/D_MANAGED",
+    "OWN-CRUD-U-001/I_NATIVE",
+    "OWN-CRUD-U-001/D_FULL",
+    "OWN-CRUD-D-001/I_NATIVE",
+    "OWN-CRUD-D-001/D_FULL",
+    "OWN-CRUD-D-001/D_MANAGED"
+  ],
+  "output_cap": 6000,
+  "protocol_id": "OWN-G3-CRUD-LUNA-COLLECTION-V1",
+  "provider_calls": 0,
+  "rates_per_million": {
+    "count_contingency": "0.10",
+    "input": "0.10",
+    "output": "0.50",
+    "read": "0.01",
+    "write_30m": "0.125"
+  },
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "reserve_micro_per_slot": 7500,
+  "retries": 0,
+  "status": "PROPOSED_NOT_APPROVED",
+  "total_reserve_micro": 67500
+}

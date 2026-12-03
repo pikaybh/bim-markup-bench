@@ -1,0 +1,2390 @@
+{
+  "actual_execution_authorized": false,
+  "analysis_unit": "12 paired tasks, not 144 independent observations",
+  "approved_spend_usd": "0",
+  "attempts_per_slot": 1,
+  "cases": [
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.8,
+          "length": 3.6,
+          "origin": [
+            1.0,
+            4.0,
+            0.0
+          ],
+          "thickness": 0.21
+        },
+        "id": "OWN-REF-TRANS-001",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (1, 4, 0) to (4.6, 4, 0) metres, 2.8 m high and 0.21 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Courtyard",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Courtyard Boundary",
+            [
+              -6.0,
+              -4.0,
+              0.0
+            ],
+            4.8,
+            2.65,
+            0.19
+          ],
+          [
+            "Courtyard Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "65ccb58fbd0ae8309101503510d68b78b312c55af7d20e2988cd8a3cb993abe8",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "f29aa656d4648303383e51d19e2f01405479b358c1dcf878c42c126191657923",
+          "count_request_sha256": "d08a4378ae81effddf519561bb44c17bfcb535ae1eff7979a37da7d98f414bd9",
+          "local_reference_tokens": {
+            "cl100k_base": 6018,
+            "o200k_base": 5983
+          },
+          "local_render_sha256": "f3801cfd74fbb236598c3256e2d4d9f88fa53021e880b987730265e33e82ef66",
+          "provider_input_count": null,
+          "request_sha256": "848bfc98d9aba3bafe41539055b178c1c6f918e56eabc35bd1a9adcf95afde21"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "aad2e193519ffaab5c4e547553582e60c454717aa835fb88453ec0b8e7123e90",
+          "count_request_sha256": "f8c41217f4ecee60b6e49b9a05042a92f8ad0eb79c47602150205030db20c7d1",
+          "local_reference_tokens": {
+            "cl100k_base": 6019,
+            "o200k_base": 5984
+          },
+          "local_render_sha256": "8921e9eff29b21451de9f8ed5b3f6284c237ea1f853a74caddd6cdc3ef059d60",
+          "provider_input_count": null,
+          "request_sha256": "6eb8adeeb5a07ea0fb5406f1b5f6641f1ad65ff24aadd9a68b0f2e16e4ce537e"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "b5a449ee866165120eb3b5d529a7389b76d6ab63b9e31b732798861661bf274f",
+          "local_reference_tokens": {
+            "cl100k_base": 6040,
+            "o200k_base": 6004
+          },
+          "local_render_sha256": "3b27099b61f90b536816fd20b0d7b81880f55956a646d6e9b00323f2d3cebbb4",
+          "provider_input_count": null,
+          "request_sha256": "c023a8b1b41937a3be64d802f4a818fff535b52f6696fef6be8d36cf413f0b71"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "f29aa656d4648303383e51d19e2f01405479b358c1dcf878c42c126191657923",
+          "count_request_sha256": "8eb1104d19fc4e59dc7ee05c3b13adc40cbf47d39ae2b11748c4564a727e6aa2",
+          "local_reference_tokens": {
+            "cl100k_base": 5977,
+            "o200k_base": 5943
+          },
+          "local_render_sha256": "010101a6405cf72391a1d83b8e6f83f56b32186b9fa0fbada0f5ac825dd4ecbe",
+          "provider_input_count": null,
+          "request_sha256": "3d99fd8b2dc48bceb1923bff0c3d338f1677176349deda4565acf5d39ad77c99"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "aad2e193519ffaab5c4e547553582e60c454717aa835fb88453ec0b8e7123e90",
+          "count_request_sha256": "bf562dd44a04b84303b8dbfcb9894217742417387e5d643401ce983953c4f5f9",
+          "local_reference_tokens": {
+            "cl100k_base": 5978,
+            "o200k_base": 5944
+          },
+          "local_render_sha256": "a3ad47d7e83cde631725970a8d171d29a3c9529779321dd6fbae72be9d5b467e",
+          "provider_input_count": null,
+          "request_sha256": "7c0f2bba7bef485f1d014b8b438f3e09848ee708d61c4f42634dee6b896ff663"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "4b6406b1cb0f372301ba38f0864264adb90501a7ed5cb1461f46af7cbc259c95",
+          "local_reference_tokens": {
+            "cl100k_base": 5999,
+            "o200k_base": 5964
+          },
+          "local_render_sha256": "a4626868c694858074681d5dd42de367ac7c5990c2ffe56669a097c0fa97276b",
+          "provider_input_count": null,
+          "request_sha256": "dce6171f52179d6cc32d51bf8139a383e4a357060a768f61d14620026bd09a5f"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "f29aa656d4648303383e51d19e2f01405479b358c1dcf878c42c126191657923",
+          "count_request_sha256": "1cb1fbc28d26cab57b451ff1d7c97f071da0c51b1bf3ee92ea790874d58067d8",
+          "local_reference_tokens": {
+            "cl100k_base": 6953,
+            "o200k_base": 6902
+          },
+          "local_render_sha256": "f84d56c8e700775ae977f0761ea75a3edacf70b6ddc956a3d56be162a46e5d71",
+          "provider_input_count": null,
+          "request_sha256": "235e850af82a8d0f17e41f5e19bc6bb6552b8fc787604aa96831a6d8c8397755"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "aad2e193519ffaab5c4e547553582e60c454717aa835fb88453ec0b8e7123e90",
+          "count_request_sha256": "c52a08c1a48201a069eb6982cbceb6a8cf800bba85eff30aeee547fc8ea756ba",
+          "local_reference_tokens": {
+            "cl100k_base": 6954,
+            "o200k_base": 6903
+          },
+          "local_render_sha256": "0ada725314d0cac2eee237dc720c7c75fd7a66fd08b36e2b75b7a90f13be3e21",
+          "provider_input_count": null,
+          "request_sha256": "d799aeb4cd8f83811809dc18b84a34285ad79d05de192dd749634f873ce112e5"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "31c061e74461ab9b246a48a1295f3238437893088c453d218cecbdb4c0055794",
+          "local_reference_tokens": {
+            "cl100k_base": 6975,
+            "o200k_base": 6923
+          },
+          "local_render_sha256": "2d629dbb6cbaf582d6c7b349bd3def5a8b8cb6f334a950c86723527bef6ae37a",
+          "provider_input_count": null,
+          "request_sha256": "3cccdf4fe27dad1888f6a0a5bc61d9cbfc7656306def27b5ab34023e217afe5b"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "f29aa656d4648303383e51d19e2f01405479b358c1dcf878c42c126191657923",
+          "count_request_sha256": "61e3e177ee0014d4e4374245292137e30fe172737f994e9d15da7137874792e5",
+          "local_reference_tokens": {
+            "cl100k_base": 6912,
+            "o200k_base": 6862
+          },
+          "local_render_sha256": "9de84adcdfa31df86510faae44dad7451baae148ee59d0fdc5cce033020ea885",
+          "provider_input_count": null,
+          "request_sha256": "9d06a2b3b71d4dbe00ca4295e634bcfa1d0ac57c0f531641a28ec91485f7940a"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "aad2e193519ffaab5c4e547553582e60c454717aa835fb88453ec0b8e7123e90",
+          "count_request_sha256": "a157ab536f37a8650ff4a6ecd34a9784f7ba5868ca4687b4624036963b0817bb",
+          "local_reference_tokens": {
+            "cl100k_base": 6913,
+            "o200k_base": 6863
+          },
+          "local_render_sha256": "5d331c366a0a3b0e03e2863f30f12875e90f6502ebd001548a82da34e8b58d5a",
+          "provider_input_count": null,
+          "request_sha256": "df1a94b988a086c251b11e7206fb4c4105b1837b759034538a9ddb0bddf8efa0"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "fd6ec4f9a5befe458b39cdae91ffaa1f45e5258867aa6a9c6fe4c225b7503c8c",
+          "local_reference_tokens": {
+            "cl100k_base": 6934,
+            "o200k_base": 6883
+          },
+          "local_render_sha256": "7dbf98fe377f40da23d15b8f3f66ec0829b30bf1126eef7ddec7983a0a16a9ae",
+          "provider_input_count": null,
+          "request_sha256": "d7f4e7521f853fac56113168dca1e68c4c35967c1cafe0000326e74733b0b5d7"
+        }
+      },
+      "order": [
+        "legacy/line/D_FULL",
+        "current/exact/I_NATIVE",
+        "legacy/line/D_MANAGED",
+        "current/exact/D_MANAGED",
+        "legacy/line/I_NATIVE",
+        "current/exact/D_FULL",
+        "legacy/exact/D_FULL",
+        "current/line/I_NATIVE",
+        "legacy/exact/D_MANAGED",
+        "current/line/D_MANAGED",
+        "legacy/exact/I_NATIVE",
+        "current/line/D_FULL"
+      ],
+      "source_bytes": 2833,
+      "source_sha256": "551d50b81f117cbd442021e1e8a7bbaa8fa242d899948b17863c7ebb68af72b5",
+      "task_id": "OWN-REF-TRANS-001"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.05,
+          "length": 4.2,
+          "origin": [
+            -5.0,
+            6.0,
+            0.0
+          ],
+          "thickness": 0.23
+        },
+        "id": "OWN-REF-TRANS-002",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-5, 6, 0) to (-0.8, 6, 0) metres, 3.05 m high and 0.23 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Terrace",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Terrace Boundary",
+            [
+              3.0,
+              -5.0,
+              0.0
+            ],
+            3.9,
+            2.85,
+            0.16
+          ],
+          [
+            "Terrace Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "8e10572200a4127a5ecb7d39994035e2c335988e43b790568dab593cedc19915",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "b9ab548ffcfebe599a777460359684f025f978e4e0260fc1b647502cb954a0bd",
+          "count_request_sha256": "3e02c39b78f13a511c3593595d0a47a916709b6f351483528764016ab09fb5a6",
+          "local_reference_tokens": {
+            "cl100k_base": 6002,
+            "o200k_base": 5969
+          },
+          "local_render_sha256": "8c77de5414f1bf9d72fe92be707b63760a6560f93d7b7dbbd3708ddcd7db3ecf",
+          "provider_input_count": null,
+          "request_sha256": "266f5c8da192c3cca14069a3d396b5fffa269f20b0cf34a5bb3fc43ebc082a8e"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "9499c5e86f2811dc0060e72b72c9821f95afcbedb61e8ecc89589f610ed8bc2c",
+          "count_request_sha256": "0b8e4ef9f1794544aac7397da1ef8531699c3b3815abe61dbd632ff17329f6de",
+          "local_reference_tokens": {
+            "cl100k_base": 6008,
+            "o200k_base": 5976
+          },
+          "local_render_sha256": "6fa4d1bd09ddd89f1126975a71f4db9b6099d430ef627cf2c685c7b362d474ef",
+          "provider_input_count": null,
+          "request_sha256": "83b272a0a93b4cb41535e6a2e2b350aef18b2524020ce6410d9e9794306b0c86"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "21437095ce2922b51702187f57e4ad242bffcca21839b7e9be79b00fb3a41bc4",
+          "local_reference_tokens": {
+            "cl100k_base": 6025,
+            "o200k_base": 5991
+          },
+          "local_render_sha256": "0e7dd6348c819d55d7ddc29e4b178847d73ce3417f84cea39e0465e267452d3c",
+          "provider_input_count": null,
+          "request_sha256": "cdebefdc6137ac59ce9d88ac80de00a5ff8d29b7bab03cdffb87b7343c357b17"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "b9ab548ffcfebe599a777460359684f025f978e4e0260fc1b647502cb954a0bd",
+          "count_request_sha256": "0c53af810bfce55d734dc218589bdd76254cec2228e5b0a3c8d13f4957d44ea6",
+          "local_reference_tokens": {
+            "cl100k_base": 5961,
+            "o200k_base": 5929
+          },
+          "local_render_sha256": "4aacea6523e67f5feac5e40f3a6b56ba844a3a4d1eebeffaadbe9e7cc00f347a",
+          "provider_input_count": null,
+          "request_sha256": "f6b4d0a74e6ed9baca7765a72f2143532ebe192fa802238ded3beb90310796df"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "9499c5e86f2811dc0060e72b72c9821f95afcbedb61e8ecc89589f610ed8bc2c",
+          "count_request_sha256": "8a8163ba4005c6358019fe77c71aa2e7455c6b81f8906a0084b6d14beccbb4c6",
+          "local_reference_tokens": {
+            "cl100k_base": 5967,
+            "o200k_base": 5936
+          },
+          "local_render_sha256": "ffc6cc1a6b4e67028e2f36e3542c3ab7e4599b495121a84833131ea683ea88c4",
+          "provider_input_count": null,
+          "request_sha256": "a1c8966a018d376876726d91c19820ba375bb060b37e01ef7a267773772d20c6"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "0d295968bed32242112693425681c1ab92de714598dbf0da29a120473f6d4300",
+          "local_reference_tokens": {
+            "cl100k_base": 5984,
+            "o200k_base": 5951
+          },
+          "local_render_sha256": "a9fdd0d3c0dd8cb04a547840960044e973ec9f482dc2316f042a528de07ea07c",
+          "provider_input_count": null,
+          "request_sha256": "bdead7eb405733dde5a5191d2e0717db7f6f9fc3269ae60a34b805fef74a11a6"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "b9ab548ffcfebe599a777460359684f025f978e4e0260fc1b647502cb954a0bd",
+          "count_request_sha256": "4894cba85b2fa1681bfe19e17d6933c02dbfbe9e7bf0886c1833d82e3acbfc03",
+          "local_reference_tokens": {
+            "cl100k_base": 6937,
+            "o200k_base": 6888
+          },
+          "local_render_sha256": "08a750b34a4a97d3b617481bdc7512b07ccd8159947700ee92b73e78976acf42",
+          "provider_input_count": null,
+          "request_sha256": "f99143d48d21c4237c4cdb8d5966e39580282cee370308a3b04d634903c6b06f"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "9499c5e86f2811dc0060e72b72c9821f95afcbedb61e8ecc89589f610ed8bc2c",
+          "count_request_sha256": "ebf8bc93f8cb5afa7ce5801dd0666f100f8b81b475eed6d4d2ac3c49f879394e",
+          "local_reference_tokens": {
+            "cl100k_base": 6943,
+            "o200k_base": 6895
+          },
+          "local_render_sha256": "fa71fdc0e8a2a23e31cabf17308b172a52189745d09547d94bf2aa604d22b7eb",
+          "provider_input_count": null,
+          "request_sha256": "ae71eeb93d39b6fb6b7c0b4c2933092b23aabc35ca1239f4afc0a71c5591af7f"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a4d196e8a7ea5f76e55c637b0c167b954023776074fc89bf0426064df8d0553a",
+          "local_reference_tokens": {
+            "cl100k_base": 6960,
+            "o200k_base": 6910
+          },
+          "local_render_sha256": "e4ec2514a561f378be1cbe39b34b15686669550e01ae0bd5dbe33e1f03a44866",
+          "provider_input_count": null,
+          "request_sha256": "cb2e798097164ed914d7f5dc8befeaa34a1921e23b156f3e07547337256a5c54"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "b9ab548ffcfebe599a777460359684f025f978e4e0260fc1b647502cb954a0bd",
+          "count_request_sha256": "5e2d07a7ea825901aca26ec9dd30fb25f8b7fa0e93e3a805eecebe3278aa0f29",
+          "local_reference_tokens": {
+            "cl100k_base": 6896,
+            "o200k_base": 6848
+          },
+          "local_render_sha256": "90a88713cb23e6077e3e76b208baf2c4bb29323f17ad2204ec9d7680be66cab1",
+          "provider_input_count": null,
+          "request_sha256": "fd846024b9e672137cf9c0bba7c37c16c9e4c3e4ad00645a080f4d223b712d23"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "9499c5e86f2811dc0060e72b72c9821f95afcbedb61e8ecc89589f610ed8bc2c",
+          "count_request_sha256": "9a1034354e56eac1565dac8215b286b0f7f1ada4e71e22174c6d6fe8366e1b94",
+          "local_reference_tokens": {
+            "cl100k_base": 6902,
+            "o200k_base": 6855
+          },
+          "local_render_sha256": "31839f6593b42429846a6b22b6010c093f5ceeb5a6b191a11380fe10e3311f92",
+          "provider_input_count": null,
+          "request_sha256": "78065c7e833be9665a50f50c35d13ebfdcbe0a8f4d17fcaaeb58d360fc401edf"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "55c9c6b302d6dfcf5e1f7197250f843f107ae857312da03dfcfb5117adac232c",
+          "local_reference_tokens": {
+            "cl100k_base": 6919,
+            "o200k_base": 6870
+          },
+          "local_render_sha256": "d8c5431e30dadbfa22684fc84071a9970aff952d98238bcee46f0db44873bed7",
+          "provider_input_count": null,
+          "request_sha256": "d48684c92e8da30e2d1d87746dbe4c64c1c47d223b3a8a8a41554584e81379b1"
+        }
+      },
+      "order": [
+        "legacy/line/D_MANAGED",
+        "legacy/line/D_FULL",
+        "legacy/line/I_NATIVE",
+        "current/exact/I_NATIVE",
+        "legacy/exact/D_FULL",
+        "current/exact/D_MANAGED",
+        "legacy/exact/D_MANAGED",
+        "current/exact/D_FULL",
+        "legacy/exact/I_NATIVE",
+        "current/line/I_NATIVE",
+        "current/line/D_FULL",
+        "current/line/D_MANAGED"
+      ],
+      "source_bytes": 2822,
+      "source_sha256": "2d43711a65dc31772eb8c69b735beb7b76e76a181c058e9bd38dc65281e4cdb5",
+      "task_id": "OWN-REF-TRANS-002"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.55,
+          "length": 2.9,
+          "origin": [
+            2.0,
+            5.0,
+            0.0
+          ],
+          "thickness": 0.17
+        },
+        "id": "OWN-REF-TRANS-003",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (2, 5, 0) to (4.9, 5, 0) metres, 2.55 m high and 0.17 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Vestibule",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Vestibule Boundary",
+            [
+              -4.0,
+              -6.0,
+              0.0
+            ],
+            5.1,
+            3.2,
+            0.24
+          ],
+          [
+            "Vestibule Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "4d8a8fab4fab7c979bb71d08bfb7986b3581b5ad68f8b24f1fd04b337301b980",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "471ec3b0aa3b89d32bfaf91827961b2a97f5d021aaa19d3cdc10b9db163c76bc",
+          "count_request_sha256": "0b1ebb0d9aa9c28cafad475895dda9b18b6ca19aa07b6c01597eb9d23145760f",
+          "local_reference_tokens": {
+            "cl100k_base": 6044,
+            "o200k_base": 5993
+          },
+          "local_render_sha256": "4a423b1a2933021219703f5163af03630ef56861851d30f8ec69b30216011a0e",
+          "provider_input_count": null,
+          "request_sha256": "42ac98dbcaafe94776369bf401522f2c17287bec29e398d9cc8b0fd209fac9a4"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "a4eacf547e6d2d8f868b335627d85b5b363a81c50da6e8e26521bcaf7d6db0a7",
+          "count_request_sha256": "83c4768ebed735b2a6a5b67abc7e1390050abfb03d699dc3240c012c2c2a3809",
+          "local_reference_tokens": {
+            "cl100k_base": 6050,
+            "o200k_base": 5999
+          },
+          "local_render_sha256": "8afd2b6abd1ae465ba58a023e666c66a021e04c2751f2355ef792b350f879342",
+          "provider_input_count": null,
+          "request_sha256": "f872d88b54002a794db860746ddbf1e668f2bdecdbbe87ecce5d197a13fdc6fa"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "4592f80aaec733b72d6bfb44d20d39ef839028668e5279300d1209e45e1b4db5",
+          "local_reference_tokens": {
+            "cl100k_base": 6062,
+            "o200k_base": 6010
+          },
+          "local_render_sha256": "12ad3b25e9ef19d97fa75d752bd9ecb210da7b4fb628aa1091347df313f599ee",
+          "provider_input_count": null,
+          "request_sha256": "c306fd7b33db6ce087e7347cc12f1e55e7df2dd3bf5eb6a2a07e126fd3f6c589"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "471ec3b0aa3b89d32bfaf91827961b2a97f5d021aaa19d3cdc10b9db163c76bc",
+          "count_request_sha256": "22c8e185b90136fd0ec782866800662bf2d4d92a18abc6347602988529431a60",
+          "local_reference_tokens": {
+            "cl100k_base": 6003,
+            "o200k_base": 5953
+          },
+          "local_render_sha256": "25c1f9e424339873b2317c2c8dec3edd67f10dca9750c34eaffe6af63651c24b",
+          "provider_input_count": null,
+          "request_sha256": "086e19c40dc17ce726c9a771a0a0cb57a2c7ff6f014f29d412daefc8046d4abe"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "a4eacf547e6d2d8f868b335627d85b5b363a81c50da6e8e26521bcaf7d6db0a7",
+          "count_request_sha256": "e433dbefab8f3e73a157eb36b85c746ea1f51c99073788f3b9999ab3a47cdb09",
+          "local_reference_tokens": {
+            "cl100k_base": 6009,
+            "o200k_base": 5959
+          },
+          "local_render_sha256": "e1a488c8c4199f589affc4c10e60abff1ef86cfcdc67280925779c2f782aec47",
+          "provider_input_count": null,
+          "request_sha256": "71ae765e0638deffcefa5cd78116105ef0f0734423db47f7bcbc49d465e5f520"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "9e5b3c1c6a1234840265e2b2e5fa6ed5cee40fd1391f0f312e28c8d9e8160f97",
+          "local_reference_tokens": {
+            "cl100k_base": 6021,
+            "o200k_base": 5970
+          },
+          "local_render_sha256": "bc3cb6a26d81f6dd35458b18078a31e598732ecedf41411addd5f7cd739d4ee6",
+          "provider_input_count": null,
+          "request_sha256": "525453d355b1dda39906abe9be2d86cfe01228f713a6314a0391fe27aa78b88e"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "471ec3b0aa3b89d32bfaf91827961b2a97f5d021aaa19d3cdc10b9db163c76bc",
+          "count_request_sha256": "636ae606c5fd98e84b756a6908bd90f16484202e0b64274fc610dcec60701a8a",
+          "local_reference_tokens": {
+            "cl100k_base": 6979,
+            "o200k_base": 6912
+          },
+          "local_render_sha256": "e66a06ef87e8fe3bc70fddd07321f0862da967a1b9bb74b314351bc5fcf3dfe7",
+          "provider_input_count": null,
+          "request_sha256": "05fbb139b9d44c088b052c8f7470ab3cfed3e5832d5b1ef4156a3e2540f120d6"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "a4eacf547e6d2d8f868b335627d85b5b363a81c50da6e8e26521bcaf7d6db0a7",
+          "count_request_sha256": "9b3dff91d5448107a5a39026bf105fe9ce930ac47a29bb8c17fc95c5c5f04bf4",
+          "local_reference_tokens": {
+            "cl100k_base": 6985,
+            "o200k_base": 6918
+          },
+          "local_render_sha256": "0ce39bafb748012869cb3929b3d2b7e9e8a19abc2df840e19ab2a9d1f7361618",
+          "provider_input_count": null,
+          "request_sha256": "1fc8b6e7167d102bbd2bcc9699249c1db2e69a0bc362dc77624b228be658bb5c"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "de8692b81c829dd8ffc62388b764e04f22136ec63d0e09460eb9e186a9ab57b6",
+          "local_reference_tokens": {
+            "cl100k_base": 6997,
+            "o200k_base": 6929
+          },
+          "local_render_sha256": "6b63d149c5588782ee3d8edadb23f0ba10c54dfe967d6cdfb61d0825a2f3d6bc",
+          "provider_input_count": null,
+          "request_sha256": "272d7abe1e9677cf1cfc8c80c9d38f859cb1bdc8480d5fe8c3162d32a73e5d5f"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "471ec3b0aa3b89d32bfaf91827961b2a97f5d021aaa19d3cdc10b9db163c76bc",
+          "count_request_sha256": "ca6892d1cf07c4d31d8a5405070ac09ca9059b8338771b4e24fda5ce8fd8ac7c",
+          "local_reference_tokens": {
+            "cl100k_base": 6938,
+            "o200k_base": 6872
+          },
+          "local_render_sha256": "93343d33c9999487761e1b972605f38c036d318fa5e64c603910c18e85ead487",
+          "provider_input_count": null,
+          "request_sha256": "8c3bdf9969a39a13ace323b1740e58e639dc846de218f402bc5193d5f58fa952"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "a4eacf547e6d2d8f868b335627d85b5b363a81c50da6e8e26521bcaf7d6db0a7",
+          "count_request_sha256": "b0ad33f8eca44a10f00f39ee2dda2daf5c18fb8bbc48425b2e8b67319c1fda9a",
+          "local_reference_tokens": {
+            "cl100k_base": 6944,
+            "o200k_base": 6878
+          },
+          "local_render_sha256": "5c113ec7bea74c508b3ed5299a08ecd49eb701277eae0abb290a591a1f6b53c7",
+          "provider_input_count": null,
+          "request_sha256": "74938f182fd2589dfe242a8d35c7099142830e2ec0aad3ef32ed7a5c49ce9ee2"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "40fc688679ccdc94f140c9b59dc309e87a4939153a67dfaf62d4ead4913df844",
+          "local_reference_tokens": {
+            "cl100k_base": 6956,
+            "o200k_base": 6889
+          },
+          "local_render_sha256": "8b505ae8aed72d7e8d26a9af23835d1d30c26383517294cf1b3256d81496783e",
+          "provider_input_count": null,
+          "request_sha256": "4ff3edfedfa1f005573e81471eab8e91eb519f4a97a6f89305546070fcd27591"
+        }
+      },
+      "order": [
+        "legacy/line/I_NATIVE",
+        "legacy/line/D_MANAGED",
+        "legacy/exact/D_FULL",
+        "legacy/line/D_FULL",
+        "legacy/exact/D_MANAGED",
+        "current/exact/I_NATIVE",
+        "legacy/exact/I_NATIVE",
+        "current/exact/D_MANAGED",
+        "current/line/D_FULL",
+        "current/exact/D_FULL",
+        "current/line/D_MANAGED",
+        "current/line/I_NATIVE"
+      ],
+      "source_bytes": 2832,
+      "source_sha256": "6a29150a27e3097e6ef64601eca6d8d2a75f51e0de0a0206745a3def7a578b04",
+      "task_id": "OWN-REF-TRANS-003"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.2,
+          "length": 5.4,
+          "origin": [
+            -6.0,
+            4.0,
+            0.0
+          ],
+          "thickness": 0.26
+        },
+        "id": "OWN-REF-TRANS-004",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-6, 4, 0) to (-0.6, 4, 0) metres, 3.2 m high and 0.26 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Passage",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Passage Boundary",
+            [
+              5.0,
+              -3.0,
+              0.0
+            ],
+            3.2,
+            2.45,
+            0.13
+          ],
+          [
+            "Passage Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "7a25c47ca88205dc284cf6ec2aaa0ee9ee60a159a94985357d6542949710ad65",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "138f61ed9e7be2da9c96ea1a9db60bd02e2152663f9385fbad00b02badab4ceb",
+          "count_request_sha256": "772f80d296f40c99f2fa5b83a2c16ac9d6f93cf7b99490a0943fa12e8383fae4",
+          "local_reference_tokens": {
+            "cl100k_base": 6034,
+            "o200k_base": 5988
+          },
+          "local_render_sha256": "047d6db8471868a284bf3953f880cdda64b87b41c9533eaefc4f5842e2c4db68",
+          "provider_input_count": null,
+          "request_sha256": "b07b39996bdb7338404eaa8b87187751b670f76465f8624345ee9dc74e2ecab4"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "f5fe8af91ca322d8739f3925a3e6d5ce444a82f74953d564a229636beb830cb1",
+          "count_request_sha256": "0092aed322fd42e5e80c457085d8576b0c002ca9c35bb62d6973f9ac58e1efc2",
+          "local_reference_tokens": {
+            "cl100k_base": 6034,
+            "o200k_base": 5988
+          },
+          "local_render_sha256": "58ba24679bef63699ca2ee4721028dca0f7df34b0898dbca9658eef65b555896",
+          "provider_input_count": null,
+          "request_sha256": "bec0f6053a4579f0cbaefea6d91108a25f75cfa7586f862894d55d3be74cc64c"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "5844e775e113d6f532563717ca90fdb0dd6f7c0ef906c687e5a06192f923e46d",
+          "local_reference_tokens": {
+            "cl100k_base": 6052,
+            "o200k_base": 6005
+          },
+          "local_render_sha256": "85b8cb9700e1bfe580ccdb954caa5c1336bb72784a078f223331be492de0b46f",
+          "provider_input_count": null,
+          "request_sha256": "f436727837c52295c417b1f06feab95b5b2e7243cc22a17b47ce6c2cc216f6bd"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "138f61ed9e7be2da9c96ea1a9db60bd02e2152663f9385fbad00b02badab4ceb",
+          "count_request_sha256": "10d3baab7fa74caca5e8ca9202466c718fe92794f7a54b25b444ce0c266c6496",
+          "local_reference_tokens": {
+            "cl100k_base": 5993,
+            "o200k_base": 5948
+          },
+          "local_render_sha256": "04489eb0c5a1cb6dd2103c2d139b04e86487928ff7dca287882096837db6b89f",
+          "provider_input_count": null,
+          "request_sha256": "379401b58fc7a0df7a574cff9b84122479041dad31b5903fba0ce4927e3ed8f7"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "f5fe8af91ca322d8739f3925a3e6d5ce444a82f74953d564a229636beb830cb1",
+          "count_request_sha256": "28c1c89d7b05160a683c1dc67b3d7246ce111d36b5ac697d1704615759dafc9d",
+          "local_reference_tokens": {
+            "cl100k_base": 5993,
+            "o200k_base": 5948
+          },
+          "local_render_sha256": "f51f970bbb2da60c379801874ed860b087f49550160753589a437a2e725e5609",
+          "provider_input_count": null,
+          "request_sha256": "5a6a4d2a16cb93c2bea0062f62c286c092aafcac823041702d4f780d7f9d5ba8"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "df11f5f1f56ca625dd50b60ec49bdaf47711ff57850152738c9d65956c8178fe",
+          "local_reference_tokens": {
+            "cl100k_base": 6011,
+            "o200k_base": 5965
+          },
+          "local_render_sha256": "bead992fb2235bfc07fc3664b5060ed38c5d292aa62cebcb8f26d2f0bddc7390",
+          "provider_input_count": null,
+          "request_sha256": "c24172b6ba2065cf7a19f4c468595cc1b65f8624e004c4f876dda0838b2255f3"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "138f61ed9e7be2da9c96ea1a9db60bd02e2152663f9385fbad00b02badab4ceb",
+          "count_request_sha256": "322a987119bb01a17614d7178894b61d9993b7e716100f68fac10d428212f951",
+          "local_reference_tokens": {
+            "cl100k_base": 6969,
+            "o200k_base": 6907
+          },
+          "local_render_sha256": "709877757baf6fc004d5b875e201546b98d1761cac59d06b43a744e7f6a44729",
+          "provider_input_count": null,
+          "request_sha256": "6fd9e5815df9acc1108c57737e9787f2c716868b2b766df48dd740103d49bac6"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "f5fe8af91ca322d8739f3925a3e6d5ce444a82f74953d564a229636beb830cb1",
+          "count_request_sha256": "eea7a3603b820a14a08ec3c431caed6fc1a1454474ad2834f6af483395d6ead2",
+          "local_reference_tokens": {
+            "cl100k_base": 6969,
+            "o200k_base": 6907
+          },
+          "local_render_sha256": "9484cf25621327045520bfb5e6e538e47ff4098e6071262308d9d3ea5fb53524",
+          "provider_input_count": null,
+          "request_sha256": "0e5d456105535b849e01b19d02937d01a1fe3fbccf2c7ce314e6ce41db15e8ab"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "2f29c381ff4ca29d54a20f0737a44358afff34d6ddf0933f6e80753fba6e9547",
+          "local_reference_tokens": {
+            "cl100k_base": 6987,
+            "o200k_base": 6924
+          },
+          "local_render_sha256": "49abce88ba7ed1b538ca9b9e5e96e32b466fd37732e59cc3ec84238fb15d41e4",
+          "provider_input_count": null,
+          "request_sha256": "4026e736ec6c55cdf2e28c0c2fc0bf918130898f395e84cd2fb5b85d4c03c4a1"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "138f61ed9e7be2da9c96ea1a9db60bd02e2152663f9385fbad00b02badab4ceb",
+          "count_request_sha256": "aac1c3236f5c338682ff1d55e63a6f65163e2d3c927b9d121f5ce3219877f4e5",
+          "local_reference_tokens": {
+            "cl100k_base": 6928,
+            "o200k_base": 6867
+          },
+          "local_render_sha256": "2ea408426d03936df91a6b5a7c36ef90552ff04b2eb11fa33dfc54da7a955445",
+          "provider_input_count": null,
+          "request_sha256": "03efd3f9e888dd5fc993534a7aea9aa7d869f933885ca68961ebbeab2b783741"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "f5fe8af91ca322d8739f3925a3e6d5ce444a82f74953d564a229636beb830cb1",
+          "count_request_sha256": "0bfc10ed55143d577683f9b281656221a8bf41746e9cdbf5393147262d772c15",
+          "local_reference_tokens": {
+            "cl100k_base": 6928,
+            "o200k_base": 6867
+          },
+          "local_render_sha256": "46184a56dda6d960a191214c6d9775b06bfa168b9cbde5121ec2a351e9a3fca6",
+          "provider_input_count": null,
+          "request_sha256": "6e07c6aac3666554beed34bd178e5931ab493ad19be6e3b981036732c9933631"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "fcd7ef39a96d4e38877ed3d32a82f62ccdda5cdaf12b28eada703e4ee3b048d2",
+          "local_reference_tokens": {
+            "cl100k_base": 6946,
+            "o200k_base": 6884
+          },
+          "local_render_sha256": "372f7c3b7ae59f7882058c77777e745fa7f1d7ea1a8b074c82ea8c8f3aecf0dc",
+          "provider_input_count": null,
+          "request_sha256": "a9fecd42fb8febeb3a67e62a7accf08abd867059535a1409ad01ad92b63b2ed1"
+        }
+      },
+      "order": [
+        "legacy/exact/D_FULL",
+        "legacy/line/I_NATIVE",
+        "legacy/exact/D_MANAGED",
+        "legacy/line/D_MANAGED",
+        "legacy/exact/I_NATIVE",
+        "legacy/line/D_FULL",
+        "current/line/D_FULL",
+        "current/exact/I_NATIVE",
+        "current/line/D_MANAGED",
+        "current/exact/D_MANAGED",
+        "current/line/I_NATIVE",
+        "current/exact/D_FULL"
+      ],
+      "source_bytes": 2822,
+      "source_sha256": "a1b072bb7f5783e3eb05eb44919b0abe1aa7c9cf84aaacb67698fe49062b1763",
+      "task_id": "OWN-REF-TRANS-004"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.4,
+          "length": 4.6,
+          "origin": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "thickness": 0.28
+        },
+        "id": "OWN-REF-TRANS-005",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (0, 6, 0) to (4.6, 6, 0) metres, 3.4 m high and 0.28 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Library",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Library Boundary",
+            [
+              -8.0,
+              -7.0,
+              0.0
+            ],
+            6.2,
+            3.5,
+            0.29
+          ],
+          [
+            "Library Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "98d8c1d86ca53e3937c3c3df604493f139b547ec58860ec08556a7e2a4130eed",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "35f9eff7e1dce8c92c6adb18b217484e0265ab1b037e7031a16db8cb6bbbd880",
+          "count_request_sha256": "1ce60fd67ed0d8b6528bb179ef82df7878e8c779ab4b2a8c521b55de0753e295",
+          "local_reference_tokens": {
+            "cl100k_base": 6057,
+            "o200k_base": 6002
+          },
+          "local_render_sha256": "aaf98ab42db8222ef5ec0e614015a0948fe9341a664df4b7c53fedd383aed882",
+          "provider_input_count": null,
+          "request_sha256": "d2ee4146e47dcb8e5ca0f38dc496842d3d76e756e47b7bca7d7104c129894dfc"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "535bcd220ec1fe9d1d93293c2b0d01f1a33a5626d799a0f6e4f5a4b0c8ab2c3f",
+          "count_request_sha256": "47766ee4e20a853caaa0570bcdc240a3bc9e245ad2a50a93195cf79cdf139306",
+          "local_reference_tokens": {
+            "cl100k_base": 6066,
+            "o200k_base": 6012
+          },
+          "local_render_sha256": "953ba1ff770a7d2abbaefb938af49fdde760ab0cfd3a28f504f27bf98bec24cd",
+          "provider_input_count": null,
+          "request_sha256": "edbe99128d59647c5a5d5c250d717acc7cfa7156743339b47a1f0efd9f6bbff7"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "86319882cbc9ddd16da9b86d1874e9e775685b68b865b294f88fc42e14542103",
+          "local_reference_tokens": {
+            "cl100k_base": 6074,
+            "o200k_base": 6018
+          },
+          "local_render_sha256": "41705bb042c05be5fc7801c6a9814efabad9a17722630a661474217dd024a447",
+          "provider_input_count": null,
+          "request_sha256": "c2c1a964cb0b1682246c01934c4ea95ca97dfa1f646ef48b2858ed525ecdca57"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "35f9eff7e1dce8c92c6adb18b217484e0265ab1b037e7031a16db8cb6bbbd880",
+          "count_request_sha256": "1b9e01d2972326c9dc857a7b7d7e2bb2c04826e4bb990262e1af6dc3635c6cd5",
+          "local_reference_tokens": {
+            "cl100k_base": 6016,
+            "o200k_base": 5962
+          },
+          "local_render_sha256": "e303022e14470ddb566790824344ac66a555715de01066660a42739c49e41102",
+          "provider_input_count": null,
+          "request_sha256": "b0c117af4f90ecf0bade57a6803cdb9d776e16250bab690b4d937c58328feb6b"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "535bcd220ec1fe9d1d93293c2b0d01f1a33a5626d799a0f6e4f5a4b0c8ab2c3f",
+          "count_request_sha256": "ef424a3a79dce06241f884b20e26503de14a1447618792467594c67393f68887",
+          "local_reference_tokens": {
+            "cl100k_base": 6025,
+            "o200k_base": 5972
+          },
+          "local_render_sha256": "449b4e33ba566690e86fcac13b0a4fddb827b721672c6720a1be76b7962bd752",
+          "provider_input_count": null,
+          "request_sha256": "667768ea2200b7b83c0e5d5a85d64793672ebeb1fc4f15d881123dd14235750a"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a903b35270bac83ac17d516f03ec4d617b1c3b9c7377d135970a6849a7e71a75",
+          "local_reference_tokens": {
+            "cl100k_base": 6033,
+            "o200k_base": 5978
+          },
+          "local_render_sha256": "784db8cd01d4737af0946e7d6ebc577f5f42cf06aedbcb029398692e63bacbaa",
+          "provider_input_count": null,
+          "request_sha256": "027a95a1c6fe7dcbb8693de85b6fdfd6575a0b6f5dd44c0cca54b84be2a90ab7"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "35f9eff7e1dce8c92c6adb18b217484e0265ab1b037e7031a16db8cb6bbbd880",
+          "count_request_sha256": "9a4cfec1ee45361afb9176ac1cc5a139a5b73183dfa9f1a07f2f9c54813ff204",
+          "local_reference_tokens": {
+            "cl100k_base": 6992,
+            "o200k_base": 6921
+          },
+          "local_render_sha256": "89adfb2c50fa97dbc9540b2c01742e75143e1030bd2b7fe7a91e4303c7ebcd90",
+          "provider_input_count": null,
+          "request_sha256": "52fe10626c8579440ac763cc1daa6b7cdbc5124537c938347b6d9b39e156f172"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "535bcd220ec1fe9d1d93293c2b0d01f1a33a5626d799a0f6e4f5a4b0c8ab2c3f",
+          "count_request_sha256": "6f674bb822cd03e13c0a8334ba27c2281ca904ec77b45f42b773f84022e0c8a5",
+          "local_reference_tokens": {
+            "cl100k_base": 7001,
+            "o200k_base": 6931
+          },
+          "local_render_sha256": "aa3bd99b91fb8276e7c9e96e35fc60205b5a764c1de8f54119db067847e80d6e",
+          "provider_input_count": null,
+          "request_sha256": "bc670ddaf4b8bbabe49e2e29b0584e149a3a38deb15f71ee6a0a23a54ab9d771"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "34408afa2f7b6cdcea8f65f904c559ce8ddddb9becde5849ac19784c857642e1",
+          "local_reference_tokens": {
+            "cl100k_base": 7009,
+            "o200k_base": 6937
+          },
+          "local_render_sha256": "2d9aa76c6debc680fb52ff4bfd84000be9b8c313dc99d02294a3baea83fad838",
+          "provider_input_count": null,
+          "request_sha256": "a304964aaa72a74d969eb070a88a9b0671df0b295b1e6654e29565bd1907e25f"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "35f9eff7e1dce8c92c6adb18b217484e0265ab1b037e7031a16db8cb6bbbd880",
+          "count_request_sha256": "05d6c5c87ea542146013045f258f69cd7a0dce10e48df1d857183150c5608282",
+          "local_reference_tokens": {
+            "cl100k_base": 6951,
+            "o200k_base": 6881
+          },
+          "local_render_sha256": "7f1bd811666c42e70c9487886c79d8b85827785da3085098e8b8c0a91f019655",
+          "provider_input_count": null,
+          "request_sha256": "9a0bbcae1acac4b1a04c97a29ee615312f36d0ae8dc1d1a7aa5b3d2c7b1ae168"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "535bcd220ec1fe9d1d93293c2b0d01f1a33a5626d799a0f6e4f5a4b0c8ab2c3f",
+          "count_request_sha256": "945850ac623d67a6f51eb79b8c6b1d690cf0588df39e3ef8b99d0343bac35856",
+          "local_reference_tokens": {
+            "cl100k_base": 6960,
+            "o200k_base": 6891
+          },
+          "local_render_sha256": "59303b9acb5b0e03f656bf06eed451b8cd685e71dc4408f26e8f5967a8a0a147",
+          "provider_input_count": null,
+          "request_sha256": "70cf7cc2b4f416796892f33669b5f5e8a303e7e21de697ed09271c2aec477bc7"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "e4c293258f5db62fa6685863a69283426dc5ece9942fa9061b8de680a52745f4",
+          "local_reference_tokens": {
+            "cl100k_base": 6968,
+            "o200k_base": 6897
+          },
+          "local_render_sha256": "513f8cd17916eac2765e50e7aa7cd76ef272836f809bae04debddd6fa6243d15",
+          "provider_input_count": null,
+          "request_sha256": "26a81b6b4ed4db5c242b318274a6fabfe81f7a512b952cbc8637f818c3b4290c"
+        }
+      },
+      "order": [
+        "legacy/exact/D_MANAGED",
+        "legacy/exact/D_FULL",
+        "legacy/exact/I_NATIVE",
+        "legacy/line/I_NATIVE",
+        "current/line/D_FULL",
+        "legacy/line/D_MANAGED",
+        "current/line/D_MANAGED",
+        "legacy/line/D_FULL",
+        "current/line/I_NATIVE",
+        "current/exact/I_NATIVE",
+        "current/exact/D_FULL",
+        "current/exact/D_MANAGED"
+      ],
+      "source_bytes": 2822,
+      "source_sha256": "3c070087f384578c1ccf5d99d7a1061880b3fb63ab124b952ac3a0b4cec24c55",
+      "task_id": "OWN-REF-TRANS-005"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.7,
+          "length": 3.3,
+          "origin": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "thickness": 0.18
+        },
+        "id": "OWN-REF-TRANS-006",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (3, 4, 0) to (6.3, 4, 0) metres, 2.7 m high and 0.18 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Meeting",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Meeting Boundary",
+            [
+              -3.0,
+              -8.0,
+              0.0
+            ],
+            2.8,
+            2.6,
+            0.15
+          ],
+          [
+            "Meeting Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "8e76c7e604621116cbf048e30fdb190860c58d10e075c1476158e5fe45820adf",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "056e5dcdf996a7e4925aa6ab404892c455704ec122a50583c5d21689cdd48869",
+          "count_request_sha256": "4002670a8fe1b1790d0185b06ed698f88a47e832b9cbc67fd3cad39040704853",
+          "local_reference_tokens": {
+            "cl100k_base": 6024,
+            "o200k_base": 5983
+          },
+          "local_render_sha256": "9de6888d598f6169772888bc1c4cd634f9bea9528572d21335621e1ea2f43f5c",
+          "provider_input_count": null,
+          "request_sha256": "191d67e465d9dcc36d18ba00487f1ff2315ea545c27ddd34c61c61431d61823e"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "44e9aaf37ffb1b56d1022cc4e58f977ea911baafa237171abe223db9b850ce6e",
+          "count_request_sha256": "c0bc73d5d486bef9bc99af01c36c67a25b007f76b337a650578bf8abb048cfff",
+          "local_reference_tokens": {
+            "cl100k_base": 6026,
+            "o200k_base": 5986
+          },
+          "local_render_sha256": "809b8b404377d819e0f74ef3b0dd9e791a5bc67d1f6aed2ac78da4a563eb5544",
+          "provider_input_count": null,
+          "request_sha256": "8bf9856c01f7ebe2ef092e8775c333456565aa86dbe69d6929f4758bbaf9d4f6"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "3ad2efc88b4e949533364b8cd1da405f60a8a19766ab035597747126df533ca1",
+          "local_reference_tokens": {
+            "cl100k_base": 6046,
+            "o200k_base": 6004
+          },
+          "local_render_sha256": "61d05a8256a3ffbe67573b2004ece4983b736048c1b3be4312309dee88de500a",
+          "provider_input_count": null,
+          "request_sha256": "1f3e76d8bf85725dc97a428b86fc96e0eb31332934ccb6fac074e4962d531766"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "056e5dcdf996a7e4925aa6ab404892c455704ec122a50583c5d21689cdd48869",
+          "count_request_sha256": "a8e9f1f88151a3afac9fc359e99eeb21943a016d2c9c02e52b412e3dabbbedd0",
+          "local_reference_tokens": {
+            "cl100k_base": 5983,
+            "o200k_base": 5943
+          },
+          "local_render_sha256": "ab50448f06933f95a2cb49d0689712cae7841b4f55bf2f1b383d47511cc685c9",
+          "provider_input_count": null,
+          "request_sha256": "c525083e05a7951549da17fed4f9b78fff00682c4000a28bbc21cac2e1ebe50e"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "44e9aaf37ffb1b56d1022cc4e58f977ea911baafa237171abe223db9b850ce6e",
+          "count_request_sha256": "dbbf7c5c72cdb254697dedd8c1fcec6150fdc2307f5735a861986744d59abfcb",
+          "local_reference_tokens": {
+            "cl100k_base": 5985,
+            "o200k_base": 5946
+          },
+          "local_render_sha256": "b348edea8c9ee1c024d929b66b7e1fbed100fb3c613f5d29c3abfccee0e43953",
+          "provider_input_count": null,
+          "request_sha256": "07af33b40effef70c5129c77152ffe37358bf0d908c29562347648db37aa2357"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "f7192a675eab82201faf2afa57d803a3489ebf42e1cac4daf778424ade3480c6",
+          "local_reference_tokens": {
+            "cl100k_base": 6005,
+            "o200k_base": 5964
+          },
+          "local_render_sha256": "195f8197ba5c81f2bbefc34fb3a234fe20dd4f6791424e0db67cd7de27c906a7",
+          "provider_input_count": null,
+          "request_sha256": "f3532fedc61b84047a922b2e81bc8bc9027cec1766d5ce8aee70ec550457d3eb"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "056e5dcdf996a7e4925aa6ab404892c455704ec122a50583c5d21689cdd48869",
+          "count_request_sha256": "f222caa356d7807374a8b875fabac9367e2f738d04a1318c299168b387fbc13b",
+          "local_reference_tokens": {
+            "cl100k_base": 6959,
+            "o200k_base": 6902
+          },
+          "local_render_sha256": "f44a34d0be510f4b6ec8773f7df264424d1219e4d9ff394a75c2092aa5d81355",
+          "provider_input_count": null,
+          "request_sha256": "cb0152d447c7e2ac29b59bb913cd9a05d8385c60ea9c0e7e8f86bd635ff2e47c"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "44e9aaf37ffb1b56d1022cc4e58f977ea911baafa237171abe223db9b850ce6e",
+          "count_request_sha256": "5bc5457d4107e03cb20bcc87442337b2a5ec275635081cd6e7f1bbe504f28434",
+          "local_reference_tokens": {
+            "cl100k_base": 6961,
+            "o200k_base": 6905
+          },
+          "local_render_sha256": "6f7a807b32d2db21261439050a24630126152d44aaab295d212d28c5f5f23785",
+          "provider_input_count": null,
+          "request_sha256": "cf27eadcba49a1b374292c352f632a5ae8646eeb8ffba08242e025abc144a456"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "bdc7f6a5e1488b2342f371d04319473067154eda53367f1938e572bcb46289f2",
+          "local_reference_tokens": {
+            "cl100k_base": 6981,
+            "o200k_base": 6923
+          },
+          "local_render_sha256": "2a8a05137ee05972411c9a3a0aed8ac0b399fc9345610361a6d406d47d3c77e7",
+          "provider_input_count": null,
+          "request_sha256": "461249ba9fb73d6872f0ece4864c387471458a6a22636fb83e799120f48b52dd"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "056e5dcdf996a7e4925aa6ab404892c455704ec122a50583c5d21689cdd48869",
+          "count_request_sha256": "86a5d18aa01d8848b0b5ac805a87ab4688c10cc1b26ab3f48493117bb391b71b",
+          "local_reference_tokens": {
+            "cl100k_base": 6918,
+            "o200k_base": 6862
+          },
+          "local_render_sha256": "f836031f6d78d94cc9c64d7f4274686c9448c4300dad99e25d6fc0d8ab0c84d0",
+          "provider_input_count": null,
+          "request_sha256": "b037a1f93a1bf4ea63d1d7b223f3fed057461d862759569eb76980743f137c0d"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "44e9aaf37ffb1b56d1022cc4e58f977ea911baafa237171abe223db9b850ce6e",
+          "count_request_sha256": "bf0092ff1c6fe04a81e1a7828d7162c4e01bde91182d73e3f197ee5cfa0ffce0",
+          "local_reference_tokens": {
+            "cl100k_base": 6920,
+            "o200k_base": 6865
+          },
+          "local_render_sha256": "a4db42f968a58b6fc28ca4b613f42b1f299a61fc420e7ab6f1deb70e642bd4bd",
+          "provider_input_count": null,
+          "request_sha256": "04fa9331eab2437d07670730696f7aa796e309a02c0d4f1d12f23dde5dd53ab7"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a64e79d6b3b5db6abdf8dfad47ede6f644537a84a1067ce0e8fd2d037ed73ecf",
+          "local_reference_tokens": {
+            "cl100k_base": 6940,
+            "o200k_base": 6883
+          },
+          "local_render_sha256": "b37d46cb5b2bb58f2765fd40555026a9f018cb72f0a670f71c8b6177919a2fd4",
+          "provider_input_count": null,
+          "request_sha256": "49975180479cff197a0c79d32a9c0baa8bccb957783c4809198d90a8b47a8a86"
+        }
+      },
+      "order": [
+        "legacy/exact/I_NATIVE",
+        "legacy/exact/D_MANAGED",
+        "current/line/D_FULL",
+        "legacy/exact/D_FULL",
+        "current/line/D_MANAGED",
+        "legacy/line/I_NATIVE",
+        "current/line/I_NATIVE",
+        "legacy/line/D_MANAGED",
+        "current/exact/D_FULL",
+        "legacy/line/D_FULL",
+        "current/exact/D_MANAGED",
+        "current/exact/I_NATIVE"
+      ],
+      "source_bytes": 2822,
+      "source_sha256": "1dc7b3c1aacf5c8632b5185898dcc24d763dc1f94bfdad0a2bf5ae5b295b1c92",
+      "task_id": "OWN-REF-TRANS-006"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.15,
+          "length": 5.2,
+          "origin": [
+            -4.0,
+            7.0,
+            0.0
+          ],
+          "thickness": 0.22
+        },
+        "id": "OWN-REF-TRANS-007",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-4, 7, 0) to (1.2, 7, 0) metres, 3.15 m high and 0.22 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Reception",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Reception Boundary",
+            [
+              2.0,
+              -6.0,
+              0.0
+            ],
+            4.4,
+            3.1,
+            0.21
+          ],
+          [
+            "Reception Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "6bdce8e03ba9e534001a73795444dfaac686ba9bd7e34288cd3222e57b6dba93",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "2bb3cebff9cf8a348cb84248a6807f3920832ed343efe4c87267fe69545ae886",
+          "count_request_sha256": "2d66b3fc084846cb5571e35d77232870a5f767d830a3f489d6364c79e69b9d30",
+          "local_reference_tokens": {
+            "cl100k_base": 6045,
+            "o200k_base": 5997
+          },
+          "local_render_sha256": "22220a5b74fe50a05963bdf16d4bb776f505b95382495554134849b91e989e4b",
+          "provider_input_count": null,
+          "request_sha256": "c9482a197249447f098ac3ff91a3f65c14b4bda24d6328a50761f146efefe08b"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "02d5c419d85d9bef485db16c351281783e899735b6efb67c67a01871f0e4b01b",
+          "count_request_sha256": "1b950331161b87f62dca5a3c0f30efd6ca2609aa92cf0f7093478af56808ae30",
+          "local_reference_tokens": {
+            "cl100k_base": 6051,
+            "o200k_base": 6003
+          },
+          "local_render_sha256": "4e6dec1c220c8abfd8c2c66f1b30e1e16a09759c47de0b0b5a6e17652dc7209b",
+          "provider_input_count": null,
+          "request_sha256": "05ac5b041d2d0d3a9bc28bdbb79df46aa0134814a2894f0f65d9b6318f16ca79"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a39fb873f6516baf310dd8bdd79e478594e1ed7e78229edbf545249146a4bb21",
+          "local_reference_tokens": {
+            "cl100k_base": 6068,
+            "o200k_base": 6019
+          },
+          "local_render_sha256": "b48ac567a86f78982a437d98a8bef22974498956e2a60d413a4e26e41828f608",
+          "provider_input_count": null,
+          "request_sha256": "a5bd52a8a76dbc67980832a14cf695ca6ee989845c6674d206921cdc52190dd6"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "2bb3cebff9cf8a348cb84248a6807f3920832ed343efe4c87267fe69545ae886",
+          "count_request_sha256": "7e7d6e2d84fe1942dfe10e80a06d4a2e93c78ae1ffc652a380f2191c06b83692",
+          "local_reference_tokens": {
+            "cl100k_base": 6004,
+            "o200k_base": 5957
+          },
+          "local_render_sha256": "b1ee1a4b8cd06694741dc086672e4cce092fcf61cedda9b78bfefb1b074cbd0c",
+          "provider_input_count": null,
+          "request_sha256": "0ccd783a92731a3dad27a848abd5a5aeda99e32447ff92e122461c9b9a3aaf86"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "02d5c419d85d9bef485db16c351281783e899735b6efb67c67a01871f0e4b01b",
+          "count_request_sha256": "4e5a8265b6e45af54716acdf7c73ce6193f7b9571619226d7a9afa80ba5ac605",
+          "local_reference_tokens": {
+            "cl100k_base": 6010,
+            "o200k_base": 5963
+          },
+          "local_render_sha256": "5a206a915144d92454e1c5c3204ba5bbad462f5ae71a42cf4c3a85db9364d2bc",
+          "provider_input_count": null,
+          "request_sha256": "36ba7b88ef2b3637bee32c46d06bbea7d45f3900a619ab262765793940e4e0ea"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "d8cf4fba8e51c2b4ce6350fc32393a53a89c59a4c6568dbb90330b1262ba171d",
+          "local_reference_tokens": {
+            "cl100k_base": 6027,
+            "o200k_base": 5979
+          },
+          "local_render_sha256": "f9e67ba49b7108d657135b913c2d276c3881e76b9002128cbebf6a5c56e7c887",
+          "provider_input_count": null,
+          "request_sha256": "2c381026c239eb9d1c149b94985fce1dbec265c566bb2f71d0a12a7161a5b10d"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "2bb3cebff9cf8a348cb84248a6807f3920832ed343efe4c87267fe69545ae886",
+          "count_request_sha256": "98e4e4d96bd9c318d6e99469a18f52a0fa3109bc85bb602a06b2514350c0701c",
+          "local_reference_tokens": {
+            "cl100k_base": 6980,
+            "o200k_base": 6916
+          },
+          "local_render_sha256": "554a2cac1b59a576a4bf7d0fb4177567c9dd8881397a1ae962ed65fc0073ad95",
+          "provider_input_count": null,
+          "request_sha256": "4d7f728655e299e7eccc10e4b5bda5e801c54227da295ac3f50b35eb4fa391f5"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "02d5c419d85d9bef485db16c351281783e899735b6efb67c67a01871f0e4b01b",
+          "count_request_sha256": "583bf04f0b99a210e6bb5db7027377a2a47b67130f5fcf012e96ff3437981ee4",
+          "local_reference_tokens": {
+            "cl100k_base": 6986,
+            "o200k_base": 6922
+          },
+          "local_render_sha256": "a04626eae5d682729bffa898d9ebc33af455bc402b91042226e7770ca2270a57",
+          "provider_input_count": null,
+          "request_sha256": "e8c93e07f27b3b36be8d2c84e79b2cb4f970633be15bf258059cfd75f146f260"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "59aaa971174a0b11a9a66f63b90d91171e544ea74eb8dc3b2af4617a79eea56d",
+          "local_reference_tokens": {
+            "cl100k_base": 7003,
+            "o200k_base": 6938
+          },
+          "local_render_sha256": "0d916522c03d98a149eb5904d9070c57d5803f98e9eb0aeb962454baf17ea835",
+          "provider_input_count": null,
+          "request_sha256": "4314db944b0d49b870f70f72cfdd9c7ed33b1f8bab81474fbb0ff3590978c516"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "2bb3cebff9cf8a348cb84248a6807f3920832ed343efe4c87267fe69545ae886",
+          "count_request_sha256": "208fbfcffe24901fc5ad3794ab824a108a7e21394ef2c5106440dbb09e8ba7b8",
+          "local_reference_tokens": {
+            "cl100k_base": 6939,
+            "o200k_base": 6876
+          },
+          "local_render_sha256": "886d2282e523f2944a87eda9ec031b762dcfea7fa7041f3bc65e266e6cb3538e",
+          "provider_input_count": null,
+          "request_sha256": "5fe6da3ddf7f88b6f88ca2eb770da99aaf6f444cc9d789117f7ed1a86ff864cf"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "02d5c419d85d9bef485db16c351281783e899735b6efb67c67a01871f0e4b01b",
+          "count_request_sha256": "2ffa3a32feb90baa94e607c181793df195ae2c2991b9972269111a9d896427c6",
+          "local_reference_tokens": {
+            "cl100k_base": 6945,
+            "o200k_base": 6882
+          },
+          "local_render_sha256": "cee33fc9cb4fbbb33c086495814744e8b3c53f2f055e805794fbc2c142bfaa9c",
+          "provider_input_count": null,
+          "request_sha256": "177a8c1a57726147fd575c50595dcff7e23ade68e51e77e14da898def6bbfaee"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "d89039a38770bad37c6c5497fcd43b44c0c86a0a0063d68595497605b29a304b",
+          "local_reference_tokens": {
+            "cl100k_base": 6962,
+            "o200k_base": 6898
+          },
+          "local_render_sha256": "a4fbfa83c029950cbe634d7477d1bb6ec7a15187737572dda94acab8b1b05c1d",
+          "provider_input_count": null,
+          "request_sha256": "7854cb48f9c638c880b22983c86ea21ebed41513a257cf4d47b707ac85083182"
+        }
+      },
+      "order": [
+        "current/line/D_FULL",
+        "legacy/exact/I_NATIVE",
+        "current/line/D_MANAGED",
+        "legacy/exact/D_MANAGED",
+        "current/line/I_NATIVE",
+        "legacy/exact/D_FULL",
+        "current/exact/D_FULL",
+        "legacy/line/I_NATIVE",
+        "current/exact/D_MANAGED",
+        "legacy/line/D_MANAGED",
+        "current/exact/I_NATIVE",
+        "legacy/line/D_FULL"
+      ],
+      "source_bytes": 2831,
+      "source_sha256": "df6d1c21eb9c8d077cfaeda2fc0b6f5839259e1505ab4066b26482ff24e6c445",
+      "task_id": "OWN-REF-TRANS-007"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.55,
+          "length": 6.1,
+          "origin": [
+            1.0,
+            8.0,
+            0.0
+          ],
+          "thickness": 0.31
+        },
+        "id": "OWN-REF-TRANS-008",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (1, 8, 0) to (7.1, 8, 0) metres, 3.55 m high and 0.31 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "Auditorium",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "Auditorium Boundary",
+            [
+              -7.0,
+              -2.0,
+              0.0
+            ],
+            5.7,
+            3.6,
+            0.3
+          ],
+          [
+            "Auditorium Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "9fb4bd48152ea3e857478821ea21b4af0c368dc978dac722eee263285b1d5dea",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "85f7577cc5eaabe5715af5fab0adc5d032a0ac6df093451359d9b205a4e88da7",
+          "count_request_sha256": "0530cb703e7ee43bcdcacb7f335ebd522470616be55c61c79ff198e3ed307f09",
+          "local_reference_tokens": {
+            "cl100k_base": 6056,
+            "o200k_base": 6014
+          },
+          "local_render_sha256": "c1924ffec45ce2b26a22f0a659cc31223bd2fc014a5d03c87bc9275ee9e61a37",
+          "provider_input_count": null,
+          "request_sha256": "abfc683e3328ff626b2ad4bca7efb315e6011c07e1742ebfb917de24a4092173"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "9963d7b235dd50ab4f01fd9b0c8a0fb47cae8c1459a0d0116c6f6c4b5c7ecf90",
+          "count_request_sha256": "74cb1cc115de29a46387e7c20f324f0a00846c9d8b07a1c5567a5b704281bdd7",
+          "local_reference_tokens": {
+            "cl100k_base": 6066,
+            "o200k_base": 6025
+          },
+          "local_render_sha256": "ad6eff9c17f40e23a773e0c3f629f247e84be75f74b12a7260f60f3fabb45ac8",
+          "provider_input_count": null,
+          "request_sha256": "daac1aedb62d4dccde5618ebb8f65b515ccefd1c3b0b7b4c85e04e119290e76e"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "9532fb4f0c5a228dde4ad1b9cc5f680c5816752bf3b1bf65bc681848777ab4cf",
+          "local_reference_tokens": {
+            "cl100k_base": 6075,
+            "o200k_base": 6032
+          },
+          "local_render_sha256": "ca298b251d9f219030e7a0f33484246eb81ebf687084c698f5335a2ae2353043",
+          "provider_input_count": null,
+          "request_sha256": "4a558b8793c4cf49b407d9076c5484cbf0b69162421a7046a7ad5e672f0c1f8d"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "85f7577cc5eaabe5715af5fab0adc5d032a0ac6df093451359d9b205a4e88da7",
+          "count_request_sha256": "d7b1e8f37ed3bf19d7ca2833f2edb76459414e3ff0feaf307c5bf652404d8594",
+          "local_reference_tokens": {
+            "cl100k_base": 6015,
+            "o200k_base": 5974
+          },
+          "local_render_sha256": "4b2c06f32acee78ee3053db0b423b017ba7728fa5ad36594c2fe3c92de99146a",
+          "provider_input_count": null,
+          "request_sha256": "efa885f7a875bf39d874ac29f68b8986047645448b3a2582402a2d7c2cdf07ab"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "9963d7b235dd50ab4f01fd9b0c8a0fb47cae8c1459a0d0116c6f6c4b5c7ecf90",
+          "count_request_sha256": "a6ecb91dc1f51507f4704f278c295ed76ef4e13da3e737cad04ea2b2e6263ca5",
+          "local_reference_tokens": {
+            "cl100k_base": 6025,
+            "o200k_base": 5985
+          },
+          "local_render_sha256": "b228fbb82a2eb695e90c5699baaaf2ee9f53b703e004649504cb78341007beea",
+          "provider_input_count": null,
+          "request_sha256": "51d208f7f581befbb6fe9487dd76bd0ac140e4619014367d075d838b614fa1cc"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "74cf29d9c9e96e1f4ad70c76977f19da3ca3751d5fd6317fff04ac60664808f0",
+          "local_reference_tokens": {
+            "cl100k_base": 6034,
+            "o200k_base": 5992
+          },
+          "local_render_sha256": "afb07cc96b68459f06074d882ffac63e2f25881e4a4cac912ea66fd065878d58",
+          "provider_input_count": null,
+          "request_sha256": "55c14dac5790b204189d54bc6455c07a60b515ac251eac3119c50584bde4416d"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "85f7577cc5eaabe5715af5fab0adc5d032a0ac6df093451359d9b205a4e88da7",
+          "count_request_sha256": "48886a581479d7334ef5b8bcd7cdb3cd49c7aa9763e4528afc2b8028b1f000e3",
+          "local_reference_tokens": {
+            "cl100k_base": 6991,
+            "o200k_base": 6933
+          },
+          "local_render_sha256": "6bfecc10e1e5b514a54fef632b5bda2b045247777faa5a38aed03cae34cc5436",
+          "provider_input_count": null,
+          "request_sha256": "d2c36a2ba433e3d8eca00f0861c75e614312065ff0c8afd4b6b6b71946094786"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "9963d7b235dd50ab4f01fd9b0c8a0fb47cae8c1459a0d0116c6f6c4b5c7ecf90",
+          "count_request_sha256": "5312a8db69125aa2ad6a36557a63c356452af7b8861b7f0059c33ac9401ecc25",
+          "local_reference_tokens": {
+            "cl100k_base": 7001,
+            "o200k_base": 6944
+          },
+          "local_render_sha256": "dc14ad82d281ebf33f1e59ecde267d7ec9483ba65cb051e5853192161e451237",
+          "provider_input_count": null,
+          "request_sha256": "4ddfc65d0d934aec7bb8613f571d55d665effbef910ba1fa8cfc8a77c5adcc18"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "779f40b455b3f949c3387771a10f83910b01e5f6d154e5e4d0e8a4c67ff9186b",
+          "local_reference_tokens": {
+            "cl100k_base": 7010,
+            "o200k_base": 6951
+          },
+          "local_render_sha256": "067158c847b251bd1225bdec1ab29d59c693a0e7bc1bdc59cb6271cfece043d4",
+          "provider_input_count": null,
+          "request_sha256": "d34e52201f902ad4b1aa1a92e6e60ff8fb1d347f51902ca3f67118f24cbffef6"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "85f7577cc5eaabe5715af5fab0adc5d032a0ac6df093451359d9b205a4e88da7",
+          "count_request_sha256": "5e0731169e84e8508e4213fffb5b351bf75db17254a4dfac03442838afe07b41",
+          "local_reference_tokens": {
+            "cl100k_base": 6950,
+            "o200k_base": 6893
+          },
+          "local_render_sha256": "adb2684bc0dfddf76395521b60a45c0255d0bfeb5dc9c59c04b68898722e50bf",
+          "provider_input_count": null,
+          "request_sha256": "1a8ca94d2855e903a6eb13ff912ba1e0459e6fbf9d2e98aefe7370df42108277"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "9963d7b235dd50ab4f01fd9b0c8a0fb47cae8c1459a0d0116c6f6c4b5c7ecf90",
+          "count_request_sha256": "df8b1dcc6c6dadff2e8389418bd9165f62145664fc04adacb410e4f9efbeff88",
+          "local_reference_tokens": {
+            "cl100k_base": 6960,
+            "o200k_base": 6904
+          },
+          "local_render_sha256": "60566fa30bfb757dee30af1d0c97bd1c3da7e1b60223899107a1d1e10e7f4062",
+          "provider_input_count": null,
+          "request_sha256": "ef646fb92a8fa17d43a2d198559c4c35822d33bce207b4052665901ead10631a"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "47f8d3dc55e3f4cd9dac8bc6362ec579684b7bab5287283206d09f1c96496e35",
+          "local_reference_tokens": {
+            "cl100k_base": 6969,
+            "o200k_base": 6911
+          },
+          "local_render_sha256": "32ada9646eb3e2d380356507d0cc092ebba2ed1d9723412f3b65a4dec1d503e4",
+          "provider_input_count": null,
+          "request_sha256": "c35382b2af863f2ec5d6a5ca633b6c4d9aa668860794e838a1d7aa44b14e104d"
+        }
+      },
+      "order": [
+        "current/line/D_MANAGED",
+        "current/line/D_FULL",
+        "current/line/I_NATIVE",
+        "legacy/exact/I_NATIVE",
+        "current/exact/D_FULL",
+        "legacy/exact/D_MANAGED",
+        "current/exact/D_MANAGED",
+        "legacy/exact/D_FULL",
+        "current/exact/I_NATIVE",
+        "legacy/line/I_NATIVE",
+        "legacy/line/D_FULL",
+        "legacy/line/D_MANAGED"
+      ],
+      "source_bytes": 2835,
+      "source_sha256": "cc23ab57f8521028d81c730a417ba2ed1fc7037e48961ccfc27115f80a2f2dc4",
+      "task_id": "OWN-REF-TRANS-008"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.95,
+          "length": 4.1,
+          "origin": [
+            -3.0,
+            5.0,
+            0.0
+          ],
+          "thickness": 0.2
+        },
+        "id": "OWN-REF-TRANS-009",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-3, 5, 0) to (1.1, 5, 0) metres, 2.95 m high and 0.2 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "WorkshopEast",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "WorkshopEast Boundary",
+            [
+              4.0,
+              -9.0,
+              0.0
+            ],
+            3.4,
+            2.7,
+            0.2
+          ],
+          [
+            "WorkshopEast Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "fb055c3da83031646564b3ccc6f357e628707545cc250676247dc109480a8c1d",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "5a7bb64dec52a859e04bb7ae54a018c8ca34d3160b7216c1867c2e6473753779",
+          "count_request_sha256": "5a215b77ee95428a672d4373ae71e3a590898416deeff5d689b94a5a52812998",
+          "local_reference_tokens": {
+            "cl100k_base": 6039,
+            "o200k_base": 5981
+          },
+          "local_render_sha256": "e31a19a60d5f63ae3482aaea0690dfb872333d19f4cd8ea3a6a1a16e8f032f7c",
+          "provider_input_count": null,
+          "request_sha256": "db1cdb39ca6df151622a986cd07f06afdf33b6ae5605f76fd35d8a547581b8c2"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "49de40af70e6400d2ef90fc2142b59d215525e19cdba361451d7f47767605c2d",
+          "count_request_sha256": "d35116206d634b363be1dc4ed3fb6a46111bc8ffea48d0ceaf27524ae9c9c892",
+          "local_reference_tokens": {
+            "cl100k_base": 6038,
+            "o200k_base": 5980
+          },
+          "local_render_sha256": "2f9ce937171a4c986f28080c7d545858438226bd8f3c45738b4f8478a16c6cad",
+          "provider_input_count": null,
+          "request_sha256": "5d1176958f2b91d7dc4ed188121ccd3327ec6bb7b0f97148db0b7a65f0c311e5"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "096ecee9419b85ae30a7810a1bc7aa152406ada7db78bdcff9364ad33b1201ec",
+          "local_reference_tokens": {
+            "cl100k_base": 6057,
+            "o200k_base": 5998
+          },
+          "local_render_sha256": "046b3f1a6d016f2d8fb245b9a528319947f267dd6d0467eae57af33587c0f0ea",
+          "provider_input_count": null,
+          "request_sha256": "1ded1ba809ecd4dd550b2592a6f132e4ac4d60c626310fdbde5c7aea4eb9ef84"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "5a7bb64dec52a859e04bb7ae54a018c8ca34d3160b7216c1867c2e6473753779",
+          "count_request_sha256": "f8c7341f120303fbf2a1aa9dac0c162bb2cf7df482e53ae16b4cc89c989484a0",
+          "local_reference_tokens": {
+            "cl100k_base": 5998,
+            "o200k_base": 5941
+          },
+          "local_render_sha256": "15988b0dcd419b487bccf031486722e1acda07590dfb73bce961921ed9158b0f",
+          "provider_input_count": null,
+          "request_sha256": "fe495a288d4e964a7390cab728b702592edad3c6f6791e7e11c484cf7371abab"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "49de40af70e6400d2ef90fc2142b59d215525e19cdba361451d7f47767605c2d",
+          "count_request_sha256": "bef5e1d2ef086e691307925f5f6dddb4b576b1bdb6128e1ebf56ce5180f4851a",
+          "local_reference_tokens": {
+            "cl100k_base": 5997,
+            "o200k_base": 5940
+          },
+          "local_render_sha256": "aed02ced58924436b49f27d541ce9a5489ff095d735435ee3aa0f0f9c8f9f34d",
+          "provider_input_count": null,
+          "request_sha256": "51d23a478dcafef87c67b93468294d6527f024feb8a222770b32b4cc5ec27571"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "751ce0dc5a462906d5ae6b277ffb79ba9a793610e80821ea3c16478542a99604",
+          "local_reference_tokens": {
+            "cl100k_base": 6016,
+            "o200k_base": 5958
+          },
+          "local_render_sha256": "322b85297d24b9b7e59d1ea135b9142764398bec7a0a89fc3393fee46da4ecc1",
+          "provider_input_count": null,
+          "request_sha256": "b3b4a8a8b428fa0715adf3c9457a9e652529df4d80407d9e53cb76e77ec29999"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "5a7bb64dec52a859e04bb7ae54a018c8ca34d3160b7216c1867c2e6473753779",
+          "count_request_sha256": "8885bcdaa3f5d38c084070bc253d4c28ce7bfb8c08630bac3fd2e001c828d0ae",
+          "local_reference_tokens": {
+            "cl100k_base": 6974,
+            "o200k_base": 6900
+          },
+          "local_render_sha256": "7e861c709194487b64f1edc775cbd859cbd30f8d2d6802d7140c2d831093b8ae",
+          "provider_input_count": null,
+          "request_sha256": "8816944e7b40d581c21d1dce8dced3395620acc5c36129dc90ce9ba00befd4d3"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "49de40af70e6400d2ef90fc2142b59d215525e19cdba361451d7f47767605c2d",
+          "count_request_sha256": "255780cbc864c9b75f8af222d60f9145ee2084b6047cb5c85a5c905bc2a1137d",
+          "local_reference_tokens": {
+            "cl100k_base": 6973,
+            "o200k_base": 6899
+          },
+          "local_render_sha256": "ca6605fb1d3cf098467e64f700a6e86ebbf36ebaa4d2426d6a956a772aa13fdd",
+          "provider_input_count": null,
+          "request_sha256": "4cf8770c7294ab419d54f1aedf01bf03afee3834f3cdfdf46044d92d35edeb43"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "e37698dbf48f86cca912b01f8ddd5a2b612fa060f30385065598a0fc5bc34b4e",
+          "local_reference_tokens": {
+            "cl100k_base": 6992,
+            "o200k_base": 6917
+          },
+          "local_render_sha256": "73c7d8f4f685b1e19250e342feca1810a3c94a3408a37665eec12d5646c76f96",
+          "provider_input_count": null,
+          "request_sha256": "bcb55b454f8b68937b5b074bff5a2f825fddd785365c44ced5d26aea841d7284"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "5a7bb64dec52a859e04bb7ae54a018c8ca34d3160b7216c1867c2e6473753779",
+          "count_request_sha256": "1a6b545dbf60c0a4d2708b536d2b43815af38b81b6b285014aec41fc59ee3fda",
+          "local_reference_tokens": {
+            "cl100k_base": 6933,
+            "o200k_base": 6860
+          },
+          "local_render_sha256": "a852306e5df72b089f75a9150c17bf636e53cf0d2b6ed854c204186b8dfd46ae",
+          "provider_input_count": null,
+          "request_sha256": "9608c692d569a05833e5e8a3184a6ee7c30fc6e6dfd2ef8c5d59053ee590b494"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "49de40af70e6400d2ef90fc2142b59d215525e19cdba361451d7f47767605c2d",
+          "count_request_sha256": "45270a08a53608a3ab95ac7ecee771ffc44dcae6db6314af4c647a8596409024",
+          "local_reference_tokens": {
+            "cl100k_base": 6932,
+            "o200k_base": 6859
+          },
+          "local_render_sha256": "46e455dd2707551de05bca3b462546f6885ffd87556c81521884ee08ddb3dbfb",
+          "provider_input_count": null,
+          "request_sha256": "cfe2f8e5e6f7cc344d04700cbb3eb9a4f34d2998dec503e7f800c76a17debea8"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "230d4ac52baf4d83bccae96c4dd0810dddd5b01344d5f8b614e1176099fb0b46",
+          "local_reference_tokens": {
+            "cl100k_base": 6951,
+            "o200k_base": 6877
+          },
+          "local_render_sha256": "bef11a0a9e547a5ba7380800cfdaaa14087e5eacf8551ac929b989d9e3f9e47e",
+          "provider_input_count": null,
+          "request_sha256": "6b94fb38b5620094dfac3dbe5f73d7ae37543b8a14de104e4631794d8fca7901"
+        }
+      },
+      "order": [
+        "current/line/I_NATIVE",
+        "current/line/D_MANAGED",
+        "current/exact/D_FULL",
+        "current/line/D_FULL",
+        "current/exact/D_MANAGED",
+        "legacy/exact/I_NATIVE",
+        "current/exact/I_NATIVE",
+        "legacy/exact/D_MANAGED",
+        "legacy/line/D_FULL",
+        "legacy/exact/D_FULL",
+        "legacy/line/D_MANAGED",
+        "legacy/line/I_NATIVE"
+      ],
+      "source_bytes": 2844,
+      "source_sha256": "fa65fd73de1718592e0ddb655e6e1732e3765a13233ac62c42f0ac15baa18994",
+      "task_id": "OWN-REF-TRANS-009"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.25,
+          "length": 3.8,
+          "origin": [
+            2.0,
+            7.0,
+            0.0
+          ],
+          "thickness": 0.25
+        },
+        "id": "OWN-REF-TRANS-010",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (2, 7, 0) to (5.8, 7, 0) metres, 3.25 m high and 0.25 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "ReadingRoom",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "ReadingRoom Boundary",
+            [
+              -5.0,
+              -3.0,
+              0.0
+            ],
+            4.6,
+            2.9,
+            0.23
+          ],
+          [
+            "ReadingRoom Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "08968672ee137aedfaad222d8c131a8cb4741821c483e3caf39a48f4053cfd66",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "28fd4adcbd3ac023739f30f9024776a522e25626b9c119b1844908b4a01a3a42",
+          "count_request_sha256": "ffd94bd1e960bc1c58ffca4e0c7c13954093b5e6cc9dd29a5a2cc7213cc3ccfa",
+          "local_reference_tokens": {
+            "cl100k_base": 6057,
+            "o200k_base": 5997
+          },
+          "local_render_sha256": "cbd63d5befd93d828d42df8646e3935680235c55813bd2463c241677d5bb053d",
+          "provider_input_count": null,
+          "request_sha256": "41c4a2406c17e1101e0b70bdb71db166153095e0e57bbdff1c672373ad26209e"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "748b86618e437a368cc77b4620903f0e778b54a1f4dda73004bdc0d51d759b33",
+          "count_request_sha256": "a0dec3ce72804c9bfd3e89b3c86dd834d6c3290bdfe74537e0f6501322c96b6f",
+          "local_reference_tokens": {
+            "cl100k_base": 6058,
+            "o200k_base": 5998
+          },
+          "local_render_sha256": "1bce5b6e925912d78843ba4e2ebd1a2787505d1c93d4cb34f5ac3ffacd559e8d",
+          "provider_input_count": null,
+          "request_sha256": "698708ba19106913407473b767dfcecdfd770b31ef05fd85a0bdffd13832788f"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "88190eaae60d37fdb073a0f866c34c012488e3b545284d20c74fce7b5d8538e9",
+          "local_reference_tokens": {
+            "cl100k_base": 6076,
+            "o200k_base": 6015
+          },
+          "local_render_sha256": "d3df9cb215c9bf7df8bf3213d8289c4b32938f7a60ca89bb619e9dbd29d15297",
+          "provider_input_count": null,
+          "request_sha256": "37ea4fe6d11514964dcc984a2a6521797717c0c8774f2fb838b6b47fb712d3b9"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "28fd4adcbd3ac023739f30f9024776a522e25626b9c119b1844908b4a01a3a42",
+          "count_request_sha256": "8bd8fb530e6daf1657713c8fb508720a252febd04f149d8ae408bc85c0b444c2",
+          "local_reference_tokens": {
+            "cl100k_base": 6016,
+            "o200k_base": 5957
+          },
+          "local_render_sha256": "45e841dd16a0422b8e7934566f0d6cb9fe64ac6d4a30d8ee36a8da897ee09eb3",
+          "provider_input_count": null,
+          "request_sha256": "6f11fd92e288bddedb927f25a6d6397593c89bdef4858b911c070a25340c8085"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "748b86618e437a368cc77b4620903f0e778b54a1f4dda73004bdc0d51d759b33",
+          "count_request_sha256": "8d3fa922323a1dbb4ce35a0370b7a9bfc4b5344a3511427bb42d625e51fef4d8",
+          "local_reference_tokens": {
+            "cl100k_base": 6017,
+            "o200k_base": 5958
+          },
+          "local_render_sha256": "5f2f0cfed826bb90e1d51e9352a16172118c5dbe8ceb53665025ef054c5a06dc",
+          "provider_input_count": null,
+          "request_sha256": "21b618e77dbe8ea8a0c366bf6df3e697e5aac752d48ba9aa1defbab2e859fde4"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "6d54cc1d17e627c6cd206e923c92c924c8fc1cc20c7e3f3044c1e663f4349fd8",
+          "local_reference_tokens": {
+            "cl100k_base": 6035,
+            "o200k_base": 5975
+          },
+          "local_render_sha256": "75b3ec5bbe7be988a59593e03984b1fccda11c47d705e9f14c534302725a360f",
+          "provider_input_count": null,
+          "request_sha256": "68f3c5527833504c5e766c5928589d2880967f967730105db7153025f3e1d47b"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "28fd4adcbd3ac023739f30f9024776a522e25626b9c119b1844908b4a01a3a42",
+          "count_request_sha256": "92fdf2dd76b995ca3083dfd3aca68ce860f4d5dab11159989b34cb716bb55c8d",
+          "local_reference_tokens": {
+            "cl100k_base": 6992,
+            "o200k_base": 6916
+          },
+          "local_render_sha256": "30beb29513bba0cdc97d5486d8d6aee135f1a060dd1a0c8787b3da5a0f9af69d",
+          "provider_input_count": null,
+          "request_sha256": "ee005c1638205b9b7361e084e1ad239fdb1e6ca09bac2416a7d672f9232015f2"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "748b86618e437a368cc77b4620903f0e778b54a1f4dda73004bdc0d51d759b33",
+          "count_request_sha256": "0601242c1e73196f92c614225edeaa763c1b52459735ebd94454b84d06a42472",
+          "local_reference_tokens": {
+            "cl100k_base": 6993,
+            "o200k_base": 6917
+          },
+          "local_render_sha256": "8856164edf00706134bd73b3049c6e2f73ddcf6ef5f1a8f19d49403b33e015ea",
+          "provider_input_count": null,
+          "request_sha256": "cb1a70bec7a8cc46b5c79db37316bfec71b3ec2d2343e234628d3c1262c3f042"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "8a42af38648332fdbc53cc1c5c193edbeed2a824d2370a90020b72a81d8cc0fd",
+          "local_reference_tokens": {
+            "cl100k_base": 7011,
+            "o200k_base": 6934
+          },
+          "local_render_sha256": "0fb0119a63c5b7664c12e9b2b1c688eaa65a63aa4a292b3b0d3a608a3c444692",
+          "provider_input_count": null,
+          "request_sha256": "06eb2b9a500ea004c0ff7d1959f2ab74ce711118c4fa34f505303678586b81aa"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "28fd4adcbd3ac023739f30f9024776a522e25626b9c119b1844908b4a01a3a42",
+          "count_request_sha256": "652b806d745050c99d588f6734ae4c2fa4c27b3ce4b188f73a44494617ee08d6",
+          "local_reference_tokens": {
+            "cl100k_base": 6951,
+            "o200k_base": 6876
+          },
+          "local_render_sha256": "69dc85df07d93ca6043c8057d4e70066c6699edffcd5dfaf2a6074fef2d5e79d",
+          "provider_input_count": null,
+          "request_sha256": "1182615609bd417f13a484c649bccc61c0c0ba505ebe32c1c84205b6f11625b3"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "748b86618e437a368cc77b4620903f0e778b54a1f4dda73004bdc0d51d759b33",
+          "count_request_sha256": "7221d420e651dac88d5bb2065622218244c677b00f0cbdc658ac14926ef65ce8",
+          "local_reference_tokens": {
+            "cl100k_base": 6952,
+            "o200k_base": 6877
+          },
+          "local_render_sha256": "27e9c96d1961ed4526d68f94f50c84714e882ec1d35e6a63cc328f996fa44b1d",
+          "provider_input_count": null,
+          "request_sha256": "68cfcb54ac8f80674330f7c72e641833869778fe237c2ba656cbc45a6731be0c"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "387ec9cece8d51d9639757e25e693448474f1f03223f1dcdff7fea469889a719",
+          "local_reference_tokens": {
+            "cl100k_base": 6970,
+            "o200k_base": 6894
+          },
+          "local_render_sha256": "de1762f93f7a9ac8ceedfe4671f3be03d27aee08615ad784eda5d1436fc643a9",
+          "provider_input_count": null,
+          "request_sha256": "2ae9dc8ea267fccd4abf6a980cf50f107fd50b48c2f4132f595666e58b43582a"
+        }
+      },
+      "order": [
+        "current/exact/D_FULL",
+        "current/line/I_NATIVE",
+        "current/exact/D_MANAGED",
+        "current/line/D_MANAGED",
+        "current/exact/I_NATIVE",
+        "current/line/D_FULL",
+        "legacy/line/D_FULL",
+        "legacy/exact/I_NATIVE",
+        "legacy/line/D_MANAGED",
+        "legacy/exact/D_MANAGED",
+        "legacy/line/I_NATIVE",
+        "legacy/exact/D_FULL"
+      ],
+      "source_bytes": 2842,
+      "source_sha256": "c1530edcd03b4a442e56597c893938a5105f775dd3a5c51e4f4782da713587d6",
+      "task_id": "OWN-REF-TRANS-010"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 3.45,
+          "length": 5.6,
+          "origin": [
+            -7.0,
+            5.0,
+            0.0
+          ],
+          "thickness": 0.24
+        },
+        "id": "OWN-REF-TRANS-011",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (-7, 5, 0) to (-1.4, 5, 0) metres, 3.45 m high and 0.24 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "WestHall",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "WestHall Boundary",
+            [
+              1.0,
+              -7.0,
+              0.0
+            ],
+            6.4,
+            3.3,
+            0.27
+          ],
+          [
+            "WestHall Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "36ac1d173f837da6246797ac0eacd008b1a2b2a83d49bb668be1d06daab2e3fa",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "45130939c8edb679071032e0aae82d80e72418b649bc01e1676c581ea7a707f3",
+          "count_request_sha256": "b980f89a137843131e803062a8b4d13682094a1eefd79221fd8e87a8a1f46d12",
+          "local_reference_tokens": {
+            "cl100k_base": 5989,
+            "o200k_base": 5958
+          },
+          "local_render_sha256": "e8321ae82e46b129fb3c891ba055b06b22768b2ec83d9b621c8f08fec734596e",
+          "provider_input_count": null,
+          "request_sha256": "b23b9151d4dc723923eacebcbe701d7d8589a47757d1845c6af64e02665fa76b"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "41f2daf474ab859c666d29cf2de30fa34da2c68250909bed9ee302c9d5a754aa",
+          "count_request_sha256": "0e19a139375ee586fed867221bcf14e1eb5bc6f3f764733adc8a33573eca6d06",
+          "local_reference_tokens": {
+            "cl100k_base": 5990,
+            "o200k_base": 5959
+          },
+          "local_render_sha256": "889aa81c8884c74b6c95b7829a85e1f2546ab55de8b1e6911d3afa907f12203d",
+          "provider_input_count": null,
+          "request_sha256": "8abed89972df5a2e30980030ac03cf14e3ea59098a75541ad91f03efa4b0f59f"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "8d640c8a90e851a777fccd4c0582dbcca996506884eba4578106b57d5b3a1fe4",
+          "local_reference_tokens": {
+            "cl100k_base": 6010,
+            "o200k_base": 5978
+          },
+          "local_render_sha256": "c47c810f464b4a2491bffc1a90cb629a3c3b73c007b4e8ede2bea6f9468c04df",
+          "provider_input_count": null,
+          "request_sha256": "c8b096abe5ad333ab57ec2d57e6d755d5b8115dd8c69dfb6382389909c82df8f"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "45130939c8edb679071032e0aae82d80e72418b649bc01e1676c581ea7a707f3",
+          "count_request_sha256": "c90f1deb46cceb81fad87cfaf298372005ce9cf5164ae5a49d1a40bc331b39a1",
+          "local_reference_tokens": {
+            "cl100k_base": 5948,
+            "o200k_base": 5918
+          },
+          "local_render_sha256": "6f3a5fbc5e045ad4897cfcc438a795ce238458a7d6e4e6bb34f4180c50bc6071",
+          "provider_input_count": null,
+          "request_sha256": "6075ad4bdcc60301e53a90aaf3599901f7ff56fa5e6892bd7a3aaffdf9310635"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "41f2daf474ab859c666d29cf2de30fa34da2c68250909bed9ee302c9d5a754aa",
+          "count_request_sha256": "d2a188857aab5d2da0ff26915a118d25ec0b8b955b56a441bb02b62fc1c31465",
+          "local_reference_tokens": {
+            "cl100k_base": 5949,
+            "o200k_base": 5919
+          },
+          "local_render_sha256": "ccea406decaf78a278b7f5718730607f312d78f3cf5a802abd46145aef3b2c9a",
+          "provider_input_count": null,
+          "request_sha256": "a4d5aa2502338822549f24fc745b0e18cb9fdf532974828bdc0efb089ce009ff"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "1722db9ab3ab2ec32f7ff8d151b2fe5e0064497958777164044ceefafd87a45f",
+          "local_reference_tokens": {
+            "cl100k_base": 5969,
+            "o200k_base": 5938
+          },
+          "local_render_sha256": "cc68adfe047df8937bf1d46d8e88e63c7db7e7ad7ddb0fbdb49616842d3919dd",
+          "provider_input_count": null,
+          "request_sha256": "2fd8dc9e0f8175ae16d8be7858b3e5b4581a2668dec6a44827c29ba8da2042d1"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "45130939c8edb679071032e0aae82d80e72418b649bc01e1676c581ea7a707f3",
+          "count_request_sha256": "eb1d70a855577c313ca9338fd6f0388a3d3cb310c2a305441b5d51d714e98ff5",
+          "local_reference_tokens": {
+            "cl100k_base": 6924,
+            "o200k_base": 6877
+          },
+          "local_render_sha256": "4296b184a1d8e2074229acdbaf30b9b59359945a03693ad1bbb30d421f89b0ff",
+          "provider_input_count": null,
+          "request_sha256": "b06f296ea46788d05898510fc733c868d5dc31d3ed8dffd9ce8c3d960cb8e821"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "41f2daf474ab859c666d29cf2de30fa34da2c68250909bed9ee302c9d5a754aa",
+          "count_request_sha256": "6024978df22466cb3965d1ca136755af17c364a39821187f1f185fa7491f991e",
+          "local_reference_tokens": {
+            "cl100k_base": 6925,
+            "o200k_base": 6878
+          },
+          "local_render_sha256": "3243d13c5d76912fe083386f88aca6dac40047741915f57356f6ddb8aa6a7a00",
+          "provider_input_count": null,
+          "request_sha256": "dbc1eb99a9974d03509bb3b18bcaaec319a97aba31c41961ed9dbbbf1b1c05d6"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "62257a02e1c53cf884bead17c00ed783a99d6c558344acd83fac237319fd54b7",
+          "local_reference_tokens": {
+            "cl100k_base": 6945,
+            "o200k_base": 6897
+          },
+          "local_render_sha256": "b621f63d92bc355418e93b9b85d3ec2b1474124b3c63f676572af65fcb4c16dc",
+          "provider_input_count": null,
+          "request_sha256": "a976a90ba0651f386896eb5ffbefb3ad645d72a0b4eba8f2e9672dc529449aa1"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "45130939c8edb679071032e0aae82d80e72418b649bc01e1676c581ea7a707f3",
+          "count_request_sha256": "3fd82f512f6f2852eef26363086439445543d7674419a4b552f3126025f8ec12",
+          "local_reference_tokens": {
+            "cl100k_base": 6883,
+            "o200k_base": 6837
+          },
+          "local_render_sha256": "63bfb424fcbca3a768694aa37c4ae5d1c23e60cc3f7e4b8db6066e75d1de6097",
+          "provider_input_count": null,
+          "request_sha256": "d7f5e697445b3562a6f77313c9d3c6a99a8d72831e98236f95f2608c7a92d0a1"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "41f2daf474ab859c666d29cf2de30fa34da2c68250909bed9ee302c9d5a754aa",
+          "count_request_sha256": "95ae66fdea173808e0491b729f96de909378a250205d18346f1555980b61db03",
+          "local_reference_tokens": {
+            "cl100k_base": 6884,
+            "o200k_base": 6838
+          },
+          "local_render_sha256": "a8ac40bf89b092e90943edca524ff40434afc0b9a6df68abeb51bb5c664d9714",
+          "provider_input_count": null,
+          "request_sha256": "6104ea244e665ae4330eb72c7dae11e077a2d24ad8173908e9ec7fcafca954a4"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "62071645ae32d9de35310e3cbae003d34f9dbc573817f5d8a2db8a22537fe5e7",
+          "local_reference_tokens": {
+            "cl100k_base": 6904,
+            "o200k_base": 6857
+          },
+          "local_render_sha256": "6369301e2117d5e3485550a44cae175d748c822b6dc2d7aca85c928b6279c60c",
+          "provider_input_count": null,
+          "request_sha256": "6ece2dfb91aede9a9492fb2890777563c29f47ae84e6010990313ee3c303ef28"
+        }
+      },
+      "order": [
+        "current/exact/D_MANAGED",
+        "current/exact/D_FULL",
+        "current/exact/I_NATIVE",
+        "current/line/I_NATIVE",
+        "legacy/line/D_FULL",
+        "current/line/D_MANAGED",
+        "legacy/line/D_MANAGED",
+        "current/line/D_FULL",
+        "legacy/line/I_NATIVE",
+        "legacy/exact/I_NATIVE",
+        "legacy/exact/D_FULL",
+        "legacy/exact/D_MANAGED"
+      ],
+      "source_bytes": 2826,
+      "source_sha256": "270e59978ece59441045c546e0aeb87c5bbdf483068ce7f646cff3f2252a9370",
+      "task_id": "OWN-REF-TRANS-011"
+    },
+    {
+      "case_spec": {
+        "create": {
+          "height": 2.65,
+          "length": 2.7,
+          "origin": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "thickness": 0.16
+        },
+        "id": "OWN-REF-TRANS-012",
+        "instruction": "On Level 1 create exactly one freestanding straight wall from (0, 4, 0) to (2.7, 4, 0) metres, 2.65 m high and 0.16 m thick, with thickness extending in positive Y. Preserve all existing objects, identities, geometry and relationships except the necessary containment membership.",
+        "label": "SouthCourt",
+        "operation": "CREATE_WALL",
+        "walls": [
+          [
+            "SouthCourt Boundary",
+            [
+              -9.0,
+              -4.0,
+              0.0
+            ],
+            3.6,
+            2.55,
+            0.14
+          ],
+          [
+            "SouthCourt Screen",
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            2.0,
+            2.4,
+            0.15
+          ]
+        ]
+      },
+      "case_spec_sha256": "1017d40986a163ce44337c4922035c1ef97ba12be63f16ff44a6c93f1b07398a",
+      "cells": {
+        "current/exact/D_FULL": {
+          "base_sha256": "55a30e4b1afe7592093e1b78292c5cc23483e7d552fe953ab084cde4ffb1731b",
+          "count_request_sha256": "4dbb957cfe9303d3c7a8bdfb9a5ca69015107af1b7520c3786875912fa198b70",
+          "local_reference_tokens": {
+            "cl100k_base": 6039,
+            "o200k_base": 5995
+          },
+          "local_render_sha256": "7f1634bf0ee6d1f9b46ea3e3535ef11919e4fdd582ce35e9facd2970262290d4",
+          "provider_input_count": null,
+          "request_sha256": "618499cd2d4edea8ba5f7dc554e080a12e9d9bcac7ad0d0a9a80db425c7f85d3"
+        },
+        "current/exact/D_MANAGED": {
+          "base_sha256": "52804d7b7f7435de4456a34b07ae054743b4a61e8b69ef9f6b890961e39f2f5e",
+          "count_request_sha256": "224f0d103f709eafb0b84e3f6165dd21d223e2db3e26d35411cbdff85e5c3d8a",
+          "local_reference_tokens": {
+            "cl100k_base": 6045,
+            "o200k_base": 6000
+          },
+          "local_render_sha256": "57382fcbaf8673cd61e1b999dae55298009c51266b9e7274d49d4b457ab0db8b",
+          "provider_input_count": null,
+          "request_sha256": "4a579fc4a0fab0c0fd646d4e87639831da976c4a9c683d12aee60c47c42e73c0"
+        },
+        "current/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "f3c98bb043b9dd5ef3c1e7c740dcc93b8a96252181fadc44f4bf7b837ef1a06e",
+          "local_reference_tokens": {
+            "cl100k_base": 6058,
+            "o200k_base": 6012
+          },
+          "local_render_sha256": "f8fda42351987f17150be8c0e10ace7c04cdc27ed216ebad6fe8f2ae12e11b42",
+          "provider_input_count": null,
+          "request_sha256": "a0559b67e8aa77ae3fd5795d403a7bbc4a41a6856c648f8771b91fa6e61ee6c1"
+        },
+        "current/line/D_FULL": {
+          "base_sha256": "55a30e4b1afe7592093e1b78292c5cc23483e7d552fe953ab084cde4ffb1731b",
+          "count_request_sha256": "fd568bb3d504c1d5b9e9e4d53c18843a5006d42e76fce1fc685f8d5871c03fe6",
+          "local_reference_tokens": {
+            "cl100k_base": 5998,
+            "o200k_base": 5955
+          },
+          "local_render_sha256": "6e0283bb1cc439e891411c964733ef5e23063b842fbe0314dcd9a8d81825654c",
+          "provider_input_count": null,
+          "request_sha256": "98a04a4d656804f9edd978f25f354819a131219f566f8155392b1acbaff2fb32"
+        },
+        "current/line/D_MANAGED": {
+          "base_sha256": "52804d7b7f7435de4456a34b07ae054743b4a61e8b69ef9f6b890961e39f2f5e",
+          "count_request_sha256": "64711c00e61a7e41a01fcebba351a2b5e29dd9a494c18240128421423c64d868",
+          "local_reference_tokens": {
+            "cl100k_base": 6004,
+            "o200k_base": 5960
+          },
+          "local_render_sha256": "a8fa23f4cdc4e3d9308202219b391d679a5271f2dc1485e4f8bb0d6af504cb40",
+          "provider_input_count": null,
+          "request_sha256": "11c30947dc14db33c7753ce8c31ed1761f1efee8557a832338b05b02f12d7f40"
+        },
+        "current/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "e4a3b8a9b6b8cb416b6ec16dd9a501f1e9956addb4e14cd01d9a63c33c6e09fa",
+          "local_reference_tokens": {
+            "cl100k_base": 6017,
+            "o200k_base": 5972
+          },
+          "local_render_sha256": "d16f18ddf13723f484ecc70542ff254468906bc199ee08e2abba5aa739ee77dd",
+          "provider_input_count": null,
+          "request_sha256": "bb2d1193ee1de6b9031652cdcfc7ece0fb1a1174efa941243a35a867919ded49"
+        },
+        "legacy/exact/D_FULL": {
+          "base_sha256": "55a30e4b1afe7592093e1b78292c5cc23483e7d552fe953ab084cde4ffb1731b",
+          "count_request_sha256": "81519b7529fbebd37cc3cc58bcb995557fdac13d52be01329dd94f6b27c344b9",
+          "local_reference_tokens": {
+            "cl100k_base": 6974,
+            "o200k_base": 6914
+          },
+          "local_render_sha256": "8acd032485ebb96f41aa2847692eb398397b72f3927a718eb0c937617ac3973c",
+          "provider_input_count": null,
+          "request_sha256": "ba598f4020ca5fb1b67eca4ecda78c183d8a288eacf8ab8ecde6f43f122f75b9"
+        },
+        "legacy/exact/D_MANAGED": {
+          "base_sha256": "52804d7b7f7435de4456a34b07ae054743b4a61e8b69ef9f6b890961e39f2f5e",
+          "count_request_sha256": "b6f15c77c9d7999cf7ea7f91d212afd62df550551d5298087af51b778b83f982",
+          "local_reference_tokens": {
+            "cl100k_base": 6980,
+            "o200k_base": 6919
+          },
+          "local_render_sha256": "5ada2bafb0a0e8e4c14add7532711374762520c7dfa443c8b81c306ae44522b4",
+          "provider_input_count": null,
+          "request_sha256": "da5c033ac7a4d6889d460e3bd735fd4d138d91e1e1d03d130ddbbdb30b6fc4da"
+        },
+        "legacy/exact/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "60b31e3c7d7bf56e965ea88160eac7469ec5b7af978f2ab65fcb47d91caf72b1",
+          "local_reference_tokens": {
+            "cl100k_base": 6993,
+            "o200k_base": 6931
+          },
+          "local_render_sha256": "2b3ac35956474128b25654bc53d1f50dc20f17bb3d1896a12e809a689781ac3a",
+          "provider_input_count": null,
+          "request_sha256": "93418082e876234076aea0a81978b26b4e4915c094f87e71f96c8f8170dd12a0"
+        },
+        "legacy/line/D_FULL": {
+          "base_sha256": "55a30e4b1afe7592093e1b78292c5cc23483e7d552fe953ab084cde4ffb1731b",
+          "count_request_sha256": "b98d444e36335cae707abfa920f34c42e1002837287aefc6ba57c0f6425295e9",
+          "local_reference_tokens": {
+            "cl100k_base": 6933,
+            "o200k_base": 6874
+          },
+          "local_render_sha256": "67ce1e36f1bc6b3fd505a3d5eab288d966aaf9451741a4b7586b960eb2126296",
+          "provider_input_count": null,
+          "request_sha256": "3cdfbafc41eb6d89130d1aa472ac889d5884a949761ae82decf514b96e80d921"
+        },
+        "legacy/line/D_MANAGED": {
+          "base_sha256": "52804d7b7f7435de4456a34b07ae054743b4a61e8b69ef9f6b890961e39f2f5e",
+          "count_request_sha256": "733f1805c23560cb5208ae082b7933a0ad068b47be0d7119602af96723ca2675",
+          "local_reference_tokens": {
+            "cl100k_base": 6939,
+            "o200k_base": 6879
+          },
+          "local_render_sha256": "610e441e2baab531ca844be86d9f7b5c271b9dc5ebb71cd6b84964361d6bd08a",
+          "provider_input_count": null,
+          "request_sha256": "c05e26249a7ec57125348526673185f2c3a1156307ebd8269affeae663984b99"
+        },
+        "legacy/line/I_NATIVE": {
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "count_request_sha256": "a18d875c0e3720fdafe12acb4f7b52e106aa6ff0e8ce56bff080a9b3b2432478",
+          "local_reference_tokens": {
+            "cl100k_base": 6952,
+            "o200k_base": 6891
+          },
+          "local_render_sha256": "927d38416b451c9837f8ab54df15219efa498520fc28cdf305e9c2afda00e261",
+          "provider_input_count": null,
+          "request_sha256": "315f16202e375ba35c7db1402ec8334f4a67779d54c1524095e5480cc7ddfd2f"
+        }
+      },
+      "order": [
+        "current/exact/I_NATIVE",
+        "current/exact/D_MANAGED",
+        "legacy/line/D_FULL",
+        "current/exact/D_FULL",
+        "legacy/line/D_MANAGED",
+        "current/line/I_NATIVE",
+        "legacy/line/I_NATIVE",
+        "current/line/D_MANAGED",
+        "legacy/exact/D_FULL",
+        "current/line/D_FULL",
+        "legacy/exact/D_MANAGED",
+        "legacy/exact/I_NATIVE"
+      ],
+      "source_bytes": 2838,
+      "source_sha256": "e97a3321e31b254f00bda0b531ff06d4b6aecc57294f8622f3c4d92530f3550a",
+      "task_id": "OWN-REF-TRANS-012"
+    }
+  ],
+  "concurrency": 1,
+  "design": "12-cell Williams position and directed adjacency balance; 12 task-paired synthetic wall creations",
+  "factors": {
+    "references": [
+      "legacy",
+      "current"
+    ],
+    "representation": [
+      "D_FULL",
+      "D_MANAGED",
+      "I_NATIVE"
+    ],
+    "transport": [
+      "line",
+      "exact"
+    ]
+  },
+  "feedback_rounds": 0,
+  "historical_collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+  "historical_evaluation_sha256": "8821570bb99a858e32d15bf3f0b60c7a2d6a724477fabfe2e6e017ab2c4e6db9",
+  "input_cap": 20000,
+  "live_launch_allowed": false,
+  "model": "gpt-6-luna",
+  "official_tasks_scored": 0,
+  "oracle_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+  "output_cap": 6000,
+  "proposed_budget_usd": "1.20",
+  "protocol_id": "OWN-G3-REFERENCE-TRANSPORT-FACTORIAL-V1",
+  "provider_calls": 0,
+  "reasoning_effort": "low",
+  "reference_sha256": {
+    "current": {
+      "creation_identity_clarification.md": "897651b58bc968b6be3e752d9e6a2e6a0235b2a6dfc984dd8726087e6b8efc9d",
+      "language.md": "dc1381e179d14734604b3e9b30ced98be91e09ee4d5c47fe99cc98c50e1e539c",
+      "python.md": "3c6de73c6c2d2c2d2cebd244c282b606ccf33b397a522defe5c82acd481d968d"
+    },
+    "legacy": {
+      "creation_identity_clarification.md": "897651b58bc968b6be3e752d9e6a2e6a0235b2a6dfc984dd8726087e6b8efc9d",
+      "language.md": "05703e0ba035ccddfe942593dbe6e4c2355d989fd86ec97b6ad70985c53a284e",
+      "python.md": "cb6f952ee2b3e6e1f69836e99c3681dbdaf4071bcfb045843778c35f53a26901"
+    }
+  },
+  "reference_tokenizer": {
+    "encoding_sha256": {
+      "cl100k_base": "9fa30dfd4b3d3952e4c8d6d1894516f807406290fe80a21012cf97e564a11ba7",
+      "o200k_base": "2a72408f092510e0837724888fc3314d241fb94460e8d7d83aeb5bcfffc9ef2a"
+    },
+    "package_version": "0.8.0"
+  },
+  "reserve_micro": 1080000,
+  "retries": 0,
+  "slots": 144,
+  "status": "PROSPECTIVE_OFFLINE_NOT_APPROVED",
+  "task_count": 12
+}

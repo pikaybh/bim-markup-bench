@@ -1,0 +1,20 @@
+{
+  "protocol_id": "OWN-G3-PILOT-PROPOSED-V1",
+  "manifest_sha256": "5e892a3abd3161cbcd769db564324c86d8d073a16f94a21a3a621669b360fdd7",
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "max_token_cost_usd": "0.15",
+  "input_usd_per_million": "0.75",
+  "output_usd_per_million": "4.50",
+  "approved_scope": "OWN_SYNTHETIC_THREE_ARM_COLLECTION_ONLY",
+  "operator": "",
+  "approved_at_utc": "",
+  "expires_at_utc": "",
+  "organization": "",
+  "project": "",
+  "count_endpoint_cost_reviewed": false,
+  "non_token_costs_reviewed": false,
+  "authorize_own_source_transfer": false,
+  "authorize_collection": false,
+  "authorize_candidate_execution": false
+}

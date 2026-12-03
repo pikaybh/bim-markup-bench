@@ -1,0 +1,1080 @@
+{
+  "additional_provider_calls": 0,
+  "analysis_unit": "six paired synthetic wall creation tasks per condition",
+  "by_arm": {
+    "D_FULL": {
+      "failed": 11,
+      "input_tokens": 82812,
+      "output_tokens": 15991,
+      "passed": 1,
+      "reasoning_tokens": 7641,
+      "slots": 12,
+      "total_tokens": 98803,
+      "unresolved": 0
+    },
+    "D_MANAGED": {
+      "failed": 3,
+      "input_tokens": 82834,
+      "output_tokens": 4521,
+      "passed": 9,
+      "reasoning_tokens": 2499,
+      "slots": 12,
+      "total_tokens": 87355,
+      "unresolved": 0
+    },
+    "I_NATIVE": {
+      "failed": 2,
+      "input_tokens": 83028,
+      "output_tokens": 11198,
+      "passed": 10,
+      "reasoning_tokens": 5349,
+      "slots": 12,
+      "total_tokens": 94226,
+      "unresolved": 0
+    }
+  },
+  "by_condition": {
+    "baseline/D_FULL": {
+      "failed": 6,
+      "input_tokens": 39426,
+      "output_tokens": 8119,
+      "passed": 0,
+      "reasoning_tokens": 3954,
+      "slots": 6,
+      "total_tokens": 47545,
+      "unresolved": 0
+    },
+    "baseline/D_MANAGED": {
+      "failed": 2,
+      "input_tokens": 39437,
+      "output_tokens": 2928,
+      "passed": 4,
+      "reasoning_tokens": 1743,
+      "slots": 6,
+      "total_tokens": 42365,
+      "unresolved": 0
+    },
+    "baseline/I_NATIVE": {
+      "failed": 0,
+      "input_tokens": 39534,
+      "output_tokens": 5614,
+      "passed": 6,
+      "reasoning_tokens": 2598,
+      "slots": 6,
+      "total_tokens": 45148,
+      "unresolved": 0
+    },
+    "clarified/D_FULL": {
+      "failed": 5,
+      "input_tokens": 43386,
+      "output_tokens": 7872,
+      "passed": 1,
+      "reasoning_tokens": 3687,
+      "slots": 6,
+      "total_tokens": 51258,
+      "unresolved": 0
+    },
+    "clarified/D_MANAGED": {
+      "failed": 1,
+      "input_tokens": 43397,
+      "output_tokens": 1593,
+      "passed": 5,
+      "reasoning_tokens": 756,
+      "slots": 6,
+      "total_tokens": 44990,
+      "unresolved": 0
+    },
+    "clarified/I_NATIVE": {
+      "failed": 2,
+      "input_tokens": 43494,
+      "output_tokens": 5584,
+      "passed": 4,
+      "reasoning_tokens": 2751,
+      "slots": 6,
+      "total_tokens": 49078,
+      "unresolved": 0
+    }
+  },
+  "collection_sha256": "d36efc2a0d3781d61177ba4334d131191ded3b3f33ff87aff7bb9aa367405edf",
+  "cost": {
+    "count_contingency_usd": "0.0248674",
+    "generation_estimate_usd": "0.046936550",
+    "invoice_reconciled": false,
+    "rounded_accounted_micro_usd": 71821
+  },
+  "evaluation_sha256": "8821570bb99a858e32d15bf3f0b60c7a2d6a724477fabfe2e6e017ab2c4e6db9",
+  "guidance_comparison": {
+    "D_FULL": {
+      "all_attempt_token_difference": {
+        "input_tokens": 3960,
+        "output_tokens": -247,
+        "reasoning_tokens": -267,
+        "total_tokens": 3713
+      },
+      "categories": {
+        "both_pass": 0,
+        "left_only": 0,
+        "neither_pass": 5,
+        "right_only": 1,
+        "unresolved": 0
+      },
+      "left": "baseline/D_FULL",
+      "net_success_difference_right_minus_left": 1,
+      "paired_success_only": {
+        "excluded": 6,
+        "n": 0,
+        "token_difference": null
+      },
+      "pairs": 6,
+      "right": "clarified/D_FULL",
+      "task_rows": [
+        {
+          "left_success": false,
+          "pair": "neither_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 119,
+            "reasoning_tokens": 138,
+            "total_tokens": 779
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-001"
+        },
+        {
+          "left_success": false,
+          "pair": "neither_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 197,
+            "reasoning_tokens": 88,
+            "total_tokens": 857
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-002"
+        },
+        {
+          "left_success": false,
+          "pair": "right_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 21,
+            "reasoning_tokens": 37,
+            "total_tokens": 681
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-003"
+        },
+        {
+          "left_success": false,
+          "pair": "neither_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -741,
+            "reasoning_tokens": -717,
+            "total_tokens": -81
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-004"
+        },
+        {
+          "left_success": false,
+          "pair": "neither_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 73,
+            "reasoning_tokens": 88,
+            "total_tokens": 733
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-005"
+        },
+        {
+          "left_success": false,
+          "pair": "neither_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 84,
+            "reasoning_tokens": 99,
+            "total_tokens": 744
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-006"
+        }
+      ]
+    },
+    "D_MANAGED": {
+      "all_attempt_token_difference": {
+        "input_tokens": 3960,
+        "output_tokens": -1335,
+        "reasoning_tokens": -987,
+        "total_tokens": 2625
+      },
+      "categories": {
+        "both_pass": 3,
+        "left_only": 1,
+        "neither_pass": 0,
+        "right_only": 2,
+        "unresolved": 0
+      },
+      "left": "baseline/D_MANAGED",
+      "net_success_difference_right_minus_left": 1,
+      "paired_success_only": {
+        "excluded": 3,
+        "n": 3,
+        "token_difference": {
+          "input_tokens": 1980,
+          "output_tokens": -404,
+          "reasoning_tokens": -393,
+          "total_tokens": 1576
+        }
+      },
+      "pairs": 6,
+      "right": "clarified/D_MANAGED",
+      "task_rows": [
+        {
+          "left_success": false,
+          "pair": "right_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -352,
+            "reasoning_tokens": -94,
+            "total_tokens": 308
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-001"
+        },
+        {
+          "left_success": true,
+          "pair": "left_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -198,
+            "reasoning_tokens": -192,
+            "total_tokens": 462
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-002"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -261,
+            "reasoning_tokens": -256,
+            "total_tokens": 399
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-003"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -102,
+            "reasoning_tokens": -101,
+            "total_tokens": 558
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-004"
+        },
+        {
+          "left_success": false,
+          "pair": "right_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -381,
+            "reasoning_tokens": -308,
+            "total_tokens": 279
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-005"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -41,
+            "reasoning_tokens": -36,
+            "total_tokens": 619
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-006"
+        }
+      ]
+    },
+    "I_NATIVE": {
+      "all_attempt_token_difference": {
+        "input_tokens": 3960,
+        "output_tokens": -30,
+        "reasoning_tokens": 153,
+        "total_tokens": 3930
+      },
+      "categories": {
+        "both_pass": 4,
+        "left_only": 2,
+        "neither_pass": 0,
+        "right_only": 0,
+        "unresolved": 0
+      },
+      "left": "baseline/I_NATIVE",
+      "net_success_difference_right_minus_left": -2,
+      "paired_success_only": {
+        "excluded": 2,
+        "n": 4,
+        "token_difference": {
+          "input_tokens": 2640,
+          "output_tokens": 437,
+          "reasoning_tokens": 123,
+          "total_tokens": 3077
+        }
+      },
+      "pairs": 6,
+      "right": "clarified/I_NATIVE",
+      "task_rows": [
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 48,
+            "reasoning_tokens": 41,
+            "total_tokens": 708
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-001"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 153,
+            "reasoning_tokens": 106,
+            "total_tokens": 813
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-002"
+        },
+        {
+          "left_success": true,
+          "pair": "left_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -456,
+            "reasoning_tokens": -90,
+            "total_tokens": 204
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-003"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -121,
+            "reasoning_tokens": -155,
+            "total_tokens": 539
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-004"
+        },
+        {
+          "left_success": true,
+          "pair": "both_pass",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": 357,
+            "reasoning_tokens": 131,
+            "total_tokens": 1017
+          },
+          "right_success": true,
+          "task_id": "OWN-GUIDE-PAIR-005"
+        },
+        {
+          "left_success": true,
+          "pair": "left_only",
+          "right_minus_left_tokens": {
+            "input_tokens": 660,
+            "output_tokens": -11,
+            "reasoning_tokens": 120,
+            "total_tokens": 649
+          },
+          "right_success": false,
+          "task_id": "OWN-GUIDE-PAIR-006"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "developmental synthetic wall creation only",
+    "six paired tasks, not 36 independent tasks",
+    "guidance changes content and length",
+    "provider drift not fully controlled",
+    "XML host compilation versus Docker Python execution",
+    "source-relative surrogate grader, not official benchmark",
+    "one attempt, no repair or feedback"
+  ],
+  "manifest_sha256": "a5c5cffc2bd4f60b47bff781f6ead373454fe84276e9a35687afa3a6db2f061e",
+  "official_tasks_scored": 0,
+  "representation_comparison": {
+    "baseline": {
+      "D_FULL__vs__D_MANAGED": {
+        "all_attempt_token_difference": {
+          "input_tokens": 11,
+          "output_tokens": -5191,
+          "reasoning_tokens": -2211,
+          "total_tokens": -5180
+        },
+        "categories": {
+          "both_pass": 0,
+          "left_only": 0,
+          "neither_pass": 2,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "baseline/D_FULL",
+        "net_success_difference_right_minus_left": 4,
+        "paired_success_only": {
+          "excluded": 6,
+          "n": 0,
+          "token_difference": null
+        },
+        "pairs": 6,
+        "right": "baseline/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "neither_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -472,
+              "reasoning_tokens": -161,
+              "total_tokens": -471
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -938,
+              "reasoning_tokens": -495,
+              "total_tokens": -939
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 8,
+              "output_tokens": -867,
+              "reasoning_tokens": -296,
+              "total_tokens": -859
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 2,
+              "output_tokens": -1052,
+              "reasoning_tokens": -488,
+              "total_tokens": -1050
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": false,
+            "pair": "neither_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -634,
+              "reasoning_tokens": -126,
+              "total_tokens": -631
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -2,
+              "output_tokens": -1228,
+              "reasoning_tokens": -645,
+              "total_tokens": -1230
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      },
+      "D_FULL__vs__I_NATIVE": {
+        "all_attempt_token_difference": {
+          "input_tokens": 108,
+          "output_tokens": -2505,
+          "reasoning_tokens": -1356,
+          "total_tokens": -2397
+        },
+        "categories": {
+          "both_pass": 0,
+          "left_only": 0,
+          "neither_pass": 0,
+          "right_only": 6,
+          "unresolved": 0
+        },
+        "left": "baseline/D_FULL",
+        "net_success_difference_right_minus_left": 6,
+        "paired_success_only": {
+          "excluded": 6,
+          "n": 0,
+          "token_difference": null
+        },
+        "pairs": 6,
+        "right": "baseline/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -269,
+              "reasoning_tokens": 18,
+              "total_tokens": -249
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 14,
+              "output_tokens": -574,
+              "reasoning_tokens": -394,
+              "total_tokens": -560
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -151,
+              "reasoning_tokens": -212,
+              "total_tokens": -130
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": -520,
+              "reasoning_tokens": -209,
+              "total_tokens": -501
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -348,
+              "reasoning_tokens": -95,
+              "total_tokens": -330
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -643,
+              "reasoning_tokens": -464,
+              "total_tokens": -627
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      },
+      "D_MANAGED__vs__I_NATIVE": {
+        "all_attempt_token_difference": {
+          "input_tokens": 97,
+          "output_tokens": 2686,
+          "reasoning_tokens": 855,
+          "total_tokens": 2783
+        },
+        "categories": {
+          "both_pass": 4,
+          "left_only": 0,
+          "neither_pass": 0,
+          "right_only": 2,
+          "unresolved": 0
+        },
+        "left": "baseline/D_MANAGED",
+        "net_success_difference_right_minus_left": 2,
+        "paired_success_only": {
+          "excluded": 2,
+          "n": 4,
+          "token_difference": {
+            "input_tokens": 63,
+            "output_tokens": 2197,
+            "reasoning_tokens": 645,
+            "total_tokens": 2260
+          }
+        },
+        "pairs": 6,
+        "right": "baseline/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 203,
+              "reasoning_tokens": 179,
+              "total_tokens": 222
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 364,
+              "reasoning_tokens": 101,
+              "total_tokens": 379
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 13,
+              "output_tokens": 716,
+              "reasoning_tokens": 84,
+              "total_tokens": 729
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 532,
+              "reasoning_tokens": 279,
+              "total_tokens": 549
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 286,
+              "reasoning_tokens": 31,
+              "total_tokens": 301
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 585,
+              "reasoning_tokens": 181,
+              "total_tokens": 603
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      }
+    },
+    "clarified": {
+      "D_FULL__vs__D_MANAGED": {
+        "all_attempt_token_difference": {
+          "input_tokens": 11,
+          "output_tokens": -6279,
+          "reasoning_tokens": -2931,
+          "total_tokens": -6268
+        },
+        "categories": {
+          "both_pass": 1,
+          "left_only": 0,
+          "neither_pass": 1,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "clarified/D_FULL",
+        "net_success_difference_right_minus_left": 4,
+        "paired_success_only": {
+          "excluded": 5,
+          "n": 1,
+          "token_difference": {
+            "input_tokens": 8,
+            "output_tokens": -1149,
+            "reasoning_tokens": -589,
+            "total_tokens": -1141
+          }
+        },
+        "pairs": 6,
+        "right": "clarified/D_MANAGED",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 1,
+              "output_tokens": -943,
+              "reasoning_tokens": -393,
+              "total_tokens": -942
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": false,
+            "pair": "neither_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": -1,
+              "output_tokens": -1333,
+              "reasoning_tokens": -775,
+              "total_tokens": -1334
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 8,
+              "output_tokens": -1149,
+              "reasoning_tokens": -589,
+              "total_tokens": -1141
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 2,
+              "output_tokens": -413,
+              "reasoning_tokens": 128,
+              "total_tokens": -411
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 3,
+              "output_tokens": -1088,
+              "reasoning_tokens": -522,
+              "total_tokens": -1085
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": -2,
+              "output_tokens": -1353,
+              "reasoning_tokens": -780,
+              "total_tokens": -1355
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      },
+      "D_FULL__vs__I_NATIVE": {
+        "all_attempt_token_difference": {
+          "input_tokens": 108,
+          "output_tokens": -2288,
+          "reasoning_tokens": -936,
+          "total_tokens": -2180
+        },
+        "categories": {
+          "both_pass": 0,
+          "left_only": 1,
+          "neither_pass": 1,
+          "right_only": 4,
+          "unresolved": 0
+        },
+        "left": "clarified/D_FULL",
+        "net_success_difference_right_minus_left": 3,
+        "paired_success_only": {
+          "excluded": 6,
+          "n": 0,
+          "token_difference": null
+        },
+        "pairs": 6,
+        "right": "clarified/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 20,
+              "output_tokens": -340,
+              "reasoning_tokens": -79,
+              "total_tokens": -320
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 14,
+              "output_tokens": -618,
+              "reasoning_tokens": -376,
+              "total_tokens": -604
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 21,
+              "output_tokens": -628,
+              "reasoning_tokens": -339,
+              "total_tokens": -607
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 100,
+              "reasoning_tokens": 353,
+              "total_tokens": 119
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": -64,
+              "reasoning_tokens": -52,
+              "total_tokens": -46
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": false,
+            "pair": "neither_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 16,
+              "output_tokens": -738,
+              "reasoning_tokens": -443,
+              "total_tokens": -722
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      },
+      "D_MANAGED__vs__I_NATIVE": {
+        "all_attempt_token_difference": {
+          "input_tokens": 97,
+          "output_tokens": 3991,
+          "reasoning_tokens": 1995,
+          "total_tokens": 4088
+        },
+        "categories": {
+          "both_pass": 3,
+          "left_only": 2,
+          "neither_pass": 0,
+          "right_only": 1,
+          "unresolved": 0
+        },
+        "left": "clarified/D_MANAGED",
+        "net_success_difference_right_minus_left": -1,
+        "paired_success_only": {
+          "excluded": 3,
+          "n": 3,
+          "token_difference": {
+            "input_tokens": 51,
+            "output_tokens": 2140,
+            "reasoning_tokens": 1009,
+            "total_tokens": 2191
+          }
+        },
+        "pairs": 6,
+        "right": "clarified/I_NATIVE",
+        "task_rows": [
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 19,
+              "output_tokens": 603,
+              "reasoning_tokens": 314,
+              "total_tokens": 622
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-001"
+          },
+          {
+            "left_success": false,
+            "pair": "right_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 715,
+              "reasoning_tokens": 399,
+              "total_tokens": 730
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-002"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 13,
+              "output_tokens": 521,
+              "reasoning_tokens": 250,
+              "total_tokens": 534
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-003"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 17,
+              "output_tokens": 513,
+              "reasoning_tokens": 225,
+              "total_tokens": 530
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-004"
+          },
+          {
+            "left_success": true,
+            "pair": "both_pass",
+            "right_minus_left_tokens": {
+              "input_tokens": 15,
+              "output_tokens": 1024,
+              "reasoning_tokens": 470,
+              "total_tokens": 1039
+            },
+            "right_success": true,
+            "task_id": "OWN-GUIDE-PAIR-005"
+          },
+          {
+            "left_success": true,
+            "pair": "left_only",
+            "right_minus_left_tokens": {
+              "input_tokens": 18,
+              "output_tokens": 615,
+              "reasoning_tokens": 337,
+              "total_tokens": 633
+            },
+            "right_success": false,
+            "task_id": "OWN-GUIDE-PAIR-006"
+          }
+        ]
+      }
+    }
+  },
+  "status": "DESCRIPTIVE_PAIRED_ANALYSIS",
+  "submission_rejections": [
+    {
+      "n": 1,
+      "reason": "Unapproved Python module import",
+      "stage": "PYTHON_PREFLIGHT"
+    },
+    {
+      "n": 1,
+      "reason": "Invalid bounded JSON submission",
+      "stage": "TEXT_EDIT_ENVELOPE"
+    },
+    {
+      "n": 1,
+      "reason": "Invalid file identity",
+      "stage": "TEXT_EDIT_ENVELOPE"
+    },
+    {
+      "n": 2,
+      "reason": "Duplicate native/lifted value",
+      "stage": "XML_SUBMISSION_VALIDATION"
+    },
+    {
+      "n": 2,
+      "reason": "Duplicate object/resource ID",
+      "stage": "XML_SUBMISSION_VALIDATION"
+    },
+    {
+      "n": 8,
+      "reason": "Incomplete or foreign document",
+      "stage": "XML_SUBMISSION_VALIDATION"
+    },
+    {
+      "n": 1,
+      "reason": "Invalid document XML",
+      "stage": "XML_SUBMISSION_VALIDATION"
+    }
+  ],
+  "total": {
+    "failed": 16,
+    "input_tokens": 248674,
+    "output_tokens": 31710,
+    "passed": 20,
+    "reasoning_tokens": 15489,
+    "slots": 36,
+    "total_tokens": 280384,
+    "unresolved": 0
+  }
+}

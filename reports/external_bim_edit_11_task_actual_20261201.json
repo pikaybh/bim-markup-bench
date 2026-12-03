@@ -1,0 +1,611 @@
+{
+  "actual_generation_calls": 33,
+  "by_arm": {
+    "D_FULL": {
+      "input_tokens": 1995879,
+      "mean_itt_score_lower": 0.0,
+      "mean_itt_score_upper": 0.0,
+      "native_ifc_outputs": 0,
+      "output_tokens": 14650,
+      "reasoning_tokens": 5856,
+      "slots": 11,
+      "statuses": {
+        "SUBMISSION_REJECTED": 7,
+        "XML_COMPILER_REJECTED": 4
+      },
+      "strict_fail": 11,
+      "strict_pass": 0,
+      "strict_success_lower": 0.0,
+      "strict_success_upper": 0.0,
+      "strict_unresolved": 0,
+      "total_tokens": 2010529,
+      "unknown_composite_scores": 0
+    },
+    "D_MANAGED": {
+      "input_tokens": 1995132,
+      "mean_itt_score_lower": 0.18181818181818182,
+      "mean_itt_score_upper": 0.18181818181818182,
+      "native_ifc_outputs": 2,
+      "output_tokens": 6662,
+      "reasoning_tokens": 4037,
+      "slots": 11,
+      "statuses": {
+        "INDEPENDENT_IFC_SCORED": 2,
+        "SUBMISSION_REJECTED": 5,
+        "XML_COMPILER_REJECTED": 4
+      },
+      "strict_fail": 9,
+      "strict_pass": 2,
+      "strict_success_lower": 0.18181818181818182,
+      "strict_success_upper": 0.18181818181818182,
+      "strict_unresolved": 0,
+      "total_tokens": 2001794,
+      "unknown_composite_scores": 0
+    },
+    "I_NATIVE": {
+      "input_tokens": 1995323,
+      "mean_itt_score_lower": 0.2981999580408068,
+      "mean_itt_score_upper": 0.6618363216771704,
+      "native_ifc_outputs": 5,
+      "output_tokens": 10988,
+      "reasoning_tokens": 5710,
+      "slots": 11,
+      "statuses": {
+        "INDEPENDENT_IFC_SCORED": 5,
+        "SUBMISSION_REJECTED": 2,
+        "UNRESOLVED": 4
+      },
+      "strict_fail": 6,
+      "strict_pass": 1,
+      "strict_success_lower": 0.09090909090909091,
+      "strict_success_upper": 0.45454545454545453,
+      "strict_unresolved": 4,
+      "total_tokens": 2006311,
+      "unknown_composite_scores": 4
+    }
+  },
+  "by_operation": {
+    "create": {
+      "D_FULL": {
+        "input_tokens": 759907,
+        "mean_itt_score_lower": 0.0,
+        "mean_itt_score_upper": 0.0,
+        "native_ifc_outputs": 0,
+        "output_tokens": 6166,
+        "reasoning_tokens": 2745,
+        "slots": 4,
+        "statuses": {
+          "SUBMISSION_REJECTED": 3,
+          "XML_COMPILER_REJECTED": 1
+        },
+        "strict_fail": 4,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 766073,
+        "unknown_composite_scores": 0
+      },
+      "D_MANAGED": {
+        "input_tokens": 759646,
+        "mean_itt_score_lower": 0.0,
+        "mean_itt_score_upper": 0.0,
+        "native_ifc_outputs": 0,
+        "output_tokens": 2775,
+        "reasoning_tokens": 2114,
+        "slots": 4,
+        "statuses": {
+          "SUBMISSION_REJECTED": 2,
+          "XML_COMPILER_REJECTED": 2
+        },
+        "strict_fail": 4,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 762421,
+        "unknown_composite_scores": 0
+      },
+      "I_NATIVE": {
+        "input_tokens": 759708,
+        "mean_itt_score_lower": 0.010489333089229102,
+        "mean_itt_score_upper": 0.7604893330892291,
+        "native_ifc_outputs": 1,
+        "output_tokens": 4729,
+        "reasoning_tokens": 2227,
+        "slots": 4,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 1,
+          "UNRESOLVED": 3
+        },
+        "strict_fail": 1,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.75,
+        "strict_unresolved": 3,
+        "total_tokens": 764437,
+        "unknown_composite_scores": 3
+      }
+    },
+    "delete": {
+      "D_FULL": {
+        "input_tokens": 511242,
+        "mean_itt_score_lower": 0.0,
+        "mean_itt_score_upper": 0.0,
+        "native_ifc_outputs": 0,
+        "output_tokens": 3609,
+        "reasoning_tokens": 1533,
+        "slots": 3,
+        "statuses": {
+          "SUBMISSION_REJECTED": 2,
+          "XML_COMPILER_REJECTED": 1
+        },
+        "strict_fail": 3,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 514851,
+        "unknown_composite_scores": 0
+      },
+      "D_MANAGED": {
+        "input_tokens": 511032,
+        "mean_itt_score_lower": 0.3333333333333333,
+        "mean_itt_score_upper": 0.3333333333333333,
+        "native_ifc_outputs": 1,
+        "output_tokens": 1372,
+        "reasoning_tokens": 715,
+        "slots": 3,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 1,
+          "SUBMISSION_REJECTED": 1,
+          "XML_COMPILER_REJECTED": 1
+        },
+        "strict_fail": 2,
+        "strict_pass": 1,
+        "strict_success_lower": 0.3333333333333333,
+        "strict_success_upper": 0.3333333333333333,
+        "strict_unresolved": 0,
+        "total_tokens": 512404,
+        "unknown_composite_scores": 0
+      },
+      "I_NATIVE": {
+        "input_tokens": 511089,
+        "mean_itt_score_lower": 0.3333333333333333,
+        "mean_itt_score_upper": 0.6666666666666666,
+        "native_ifc_outputs": 1,
+        "output_tokens": 2579,
+        "reasoning_tokens": 1448,
+        "slots": 3,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 1,
+          "SUBMISSION_REJECTED": 1,
+          "UNRESOLVED": 1
+        },
+        "strict_fail": 1,
+        "strict_pass": 1,
+        "strict_success_lower": 0.3333333333333333,
+        "strict_success_upper": 0.6666666666666666,
+        "strict_unresolved": 1,
+        "total_tokens": 513668,
+        "unknown_composite_scores": 1
+      }
+    },
+    "update": {
+      "D_FULL": {
+        "input_tokens": 724730,
+        "mean_itt_score_lower": 0.0,
+        "mean_itt_score_upper": 0.0,
+        "native_ifc_outputs": 0,
+        "output_tokens": 4875,
+        "reasoning_tokens": 1578,
+        "slots": 4,
+        "statuses": {
+          "SUBMISSION_REJECTED": 2,
+          "XML_COMPILER_REJECTED": 2
+        },
+        "strict_fail": 4,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 729605,
+        "unknown_composite_scores": 0
+      },
+      "D_MANAGED": {
+        "input_tokens": 724454,
+        "mean_itt_score_lower": 0.25,
+        "mean_itt_score_upper": 0.25,
+        "native_ifc_outputs": 1,
+        "output_tokens": 2515,
+        "reasoning_tokens": 1208,
+        "slots": 4,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 1,
+          "SUBMISSION_REJECTED": 2,
+          "XML_COMPILER_REJECTED": 1
+        },
+        "strict_fail": 3,
+        "strict_pass": 1,
+        "strict_success_lower": 0.25,
+        "strict_success_upper": 0.25,
+        "strict_unresolved": 0,
+        "total_tokens": 726969,
+        "unknown_composite_scores": 0
+      },
+      "I_NATIVE": {
+        "input_tokens": 724526,
+        "mean_itt_score_lower": 0.5595605515229894,
+        "mean_itt_score_upper": 0.5595605515229894,
+        "native_ifc_outputs": 3,
+        "output_tokens": 3680,
+        "reasoning_tokens": 2035,
+        "slots": 4,
+        "statuses": {
+          "INDEPENDENT_IFC_SCORED": 3,
+          "SUBMISSION_REJECTED": 1
+        },
+        "strict_fail": 4,
+        "strict_pass": 0,
+        "strict_success_lower": 0.0,
+        "strict_success_upper": 0.0,
+        "strict_unresolved": 0,
+        "total_tokens": 728206,
+        "unknown_composite_scores": 0
+      }
+    }
+  },
+  "cost": {
+    "accounted_micro_usd": 1363088,
+    "count_contingency_usd": "0.5986334",
+    "generation_estimate_usd": "0.764439275",
+    "invoice_reconciled": false,
+    "remaining24_accounted_micro_usd": 988491
+  },
+  "exact_source_hashes": 9,
+  "limitations": [
+    "capacity-selected 11 of original 36, not representative or blind-certified",
+    "9 exact source hashes, not independently certified source families",
+    "masked common observations",
+    "independent IFC scorer not author executable",
+    "rejected submissions scored zero ITT; unresolved kept as bounds",
+    "descriptive paired pilot, no confirmatory statistical claim"
+  ],
+  "new_generation_calls": 24,
+  "official_equivalence": false,
+  "paired_comparisons": {
+    "D_FULL_vs_I_NATIVE": {
+      "pairs": 11,
+      "rows": [
+        {
+          "left_minus_right_output_tokens": 469,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.041957332356916406,
+          "right_strict": false,
+          "task_id": "WIN-CRE-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": 542,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "SLB-CRE-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -15,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "DOR-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": 441,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "ROM-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": 108,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "DOR-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": 321,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "ROM-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": 601,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 1.0,
+          "right_strict": true,
+          "task_id": "COL-DEL-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": 108,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.5337977616475135,
+          "right_strict": false,
+          "task_id": "WIN-UPD-DIR-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": 1394,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-UPD-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -167,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.9377777777777778,
+          "right_strict": false,
+          "task_id": "ROM-UPD-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -140,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.7666666666666666,
+          "right_strict": false,
+          "task_id": "ROM-UPD-TOP-A-003"
+        }
+      ],
+      "strict_categories": {
+        "neither": 6,
+        "right_only": 1,
+        "unresolved": 4
+      }
+    },
+    "D_MANAGED_vs_D_FULL": {
+      "pairs": 11,
+      "rows": [
+        {
+          "left_minus_right_output_tokens": -891,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "WIN-CRE-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -817,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "SLB-CRE-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -870,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "DOR-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -813,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -605,
+          "left_score": 1.0,
+          "left_strict": true,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "DOR-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -862,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -770,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "COL-DEL-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -113,
+          "left_score": 1.0,
+          "left_strict": true,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "WIN-UPD-DIR-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -2093,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-UPD-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -114,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-UPD-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -40,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-UPD-TOP-A-003"
+        }
+      ],
+      "strict_categories": {
+        "left_only": 2,
+        "neither": 9
+      }
+    },
+    "D_MANAGED_vs_I_NATIVE": {
+      "pairs": 11,
+      "rows": [
+        {
+          "left_minus_right_output_tokens": -422,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.041957332356916406,
+          "right_strict": false,
+          "task_id": "WIN-CRE-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -275,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "SLB-CRE-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -885,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "DOR-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -372,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "ROM-CRE-TOP-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -497,
+          "left_score": 1.0,
+          "left_strict": true,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "DOR-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -541,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": null,
+          "right_strict": null,
+          "task_id": "ROM-DEL-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -169,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 1.0,
+          "right_strict": true,
+          "task_id": "COL-DEL-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -5,
+          "left_score": 1.0,
+          "left_strict": true,
+          "right_score": 0.5337977616475135,
+          "right_strict": false,
+          "task_id": "WIN-UPD-DIR-A-002"
+        },
+        {
+          "left_minus_right_output_tokens": -699,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.0,
+          "right_strict": false,
+          "task_id": "ROM-UPD-DIR-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -281,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.9377777777777778,
+          "right_strict": false,
+          "task_id": "ROM-UPD-SPA-A-001"
+        },
+        {
+          "left_minus_right_output_tokens": -180,
+          "left_score": 0.0,
+          "left_strict": false,
+          "right_score": 0.7666666666666666,
+          "right_strict": false,
+          "task_id": "ROM-UPD-TOP-A-003"
+        }
+      ],
+      "strict_categories": {
+        "left_only": 2,
+        "neither": 4,
+        "right_only": 1,
+        "unresolved": 4
+      }
+    }
+  },
+  "prior_collection_sha256": "00aedd8239e36037cce1f4966983fdf1d65dffc885229e5541a5eac43748706f",
+  "prior_evaluation_sha256": "0f2cf8addf07aad1fbaa67dab9bb5a1f2930b0b13054b79dd3603ebcd23137c4",
+  "remaining_collection_sha256": "757f321519515481346ccbdf2efe95b267605e184e0c2981e8835b777f126bab",
+  "remaining_evaluation_sha256": "9e7440393e2b1e70a0bef1907479c1ad95255142efba30a77022fdac301eb31b",
+  "retries": 0,
+  "reused_completed_slots": 9,
+  "scope_screen_counts": {
+    "ALREADY_EVALUATED_NO_REPLAY": 1,
+    "LOCAL_REQUEST_READY_RIGHTS_AND_APPROVAL_PENDING": 11,
+    "MISSING_ORIGINAL_OR_REFERENCE": 6,
+    "REFERENCE_INPUT_CAP_EXCEEDED": 6,
+    "SOURCE_BYTE_CAP_EXCEEDED": 12
+  },
+  "screen_sha256": "25b082663a227ecb8db683065ddb989e9766a2407643bf0e5e4222b0386f8bfc",
+  "separate_prior_smoke_not_pooled": true,
+  "status": "ACTUAL_EXTERNAL_11_TASK_33_SLOT_MATCHED_COHORT",
+  "tasks": 11,
+  "total": {
+    "input_tokens": 5986334,
+    "mean_itt_score_lower": 0.16000604661966286,
+    "mean_itt_score_upper": 0.28121816783178405,
+    "native_ifc_outputs": 7,
+    "output_tokens": 32300,
+    "reasoning_tokens": 15603,
+    "slots": 33,
+    "statuses": {
+      "INDEPENDENT_IFC_SCORED": 7,
+      "SUBMISSION_REJECTED": 14,
+      "UNRESOLVED": 4,
+      "XML_COMPILER_REJECTED": 8
+    },
+    "strict_fail": 26,
+    "strict_pass": 3,
+    "strict_success_lower": 0.09090909090909091,
+    "strict_success_upper": 0.21212121212121213,
+    "strict_unresolved": 4,
+    "total_tokens": 6018634,
+    "unknown_composite_scores": 4
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "additional_api_cost_usd": "0",
+  "additional_provider_calls": 0,
+  "arms": {
+    "D_FULL": {
+      "claim": {
+        "arm": "D_FULL",
+        "authorization": "Owner requested next native-evaluation step 2026-11-30",
+        "candidate_repair": false,
+        "collection_report_sha256": "f843ff5390c1f043b88c35c2d24a97decd8c943c3fb0bfc4c586cb3114f65279",
+        "final_sha256": "5f3d8b8555cb204476ac1cb8b552633a8d8fca8034d8fc1f68ade4514f7c14bc",
+        "provider_calls": 0,
+        "submission_sha256": "ab1b6c4423629577e946c632a98e48855fe638671b1eab35a8fade4e3e0dd8af"
+      },
+      "result": {
+        "actual_provider_receipt_counts": {
+          "actual_provider_receipt": {
+            "input": 11750,
+            "output": 201
+          }
+        },
+        "arm": "D_FULL",
+        "attempts": 1,
+        "candidate_executed": true,
+        "common_evaluation": {
+          "all_other_native_typed_attributes_equal": true,
+          "entity_count": 138,
+          "expected_depth_m": 3.3,
+          "metric_origin": "surrogate",
+          "observed_depth_m": 3.3,
+          "official_score": null,
+          "schema_identifier": "IFC4X3_ADD2",
+          "status": "OWN_EXACT_WALL_HEIGHT_PASS"
+        },
+        "elapsed_seconds": 1.172,
+        "feedback_rounds": 0,
+        "final_document_bytes": 12295,
+        "final_document_sha256": "5f3d8b8555cb204476ac1cb8b552633a8d8fca8034d8fc1f68ade4514f7c14bc",
+        "native_artifact_published": true,
+        "native_worker_isolation_verified": false,
+        "result_sha256": "f4c4703bfbc416d409e696806963ad88bba361768ce91df0d5aa947e2e5edc1f",
+        "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+        "status": "PASS",
+        "submission_bytes": 329,
+        "submission_sha256": "ab1b6c4423629577e946c632a98e48855fe638671b1eab35a8fade4e3e0dd8af",
+        "text_submission_accepted": true
+      }
+    },
+    "D_MANAGED": {
+      "claim": {
+        "arm": "D_MANAGED",
+        "authorization": "Owner requested next native-evaluation step 2026-11-30",
+        "candidate_repair": false,
+        "collection_report_sha256": "f843ff5390c1f043b88c35c2d24a97decd8c943c3fb0bfc4c586cb3114f65279",
+        "final_sha256": "8d2453126a76a6646c809def1b02736a64f526891fd7909f4d46a409c9d6ac2b",
+        "provider_calls": 0,
+        "submission_sha256": "b55534c3d044926b8f7af8f1f12deaf35ebd12f3e9729105c7e5a88b1044fe1d"
+      },
+      "result": {
+        "actual_provider_receipt_counts": {
+          "actual_provider_receipt": {
+            "input": 11756,
+            "output": 223
+          }
+        },
+        "arm": "D_MANAGED",
+        "attempts": 1,
+        "candidate_executed": true,
+        "common_evaluation": {
+          "all_other_native_typed_attributes_equal": true,
+          "entity_count": 138,
+          "expected_depth_m": 3.3,
+          "metric_origin": "surrogate",
+          "observed_depth_m": 3.3,
+          "official_score": null,
+          "schema_identifier": "IFC4X3_ADD2",
+          "status": "OWN_EXACT_WALL_HEIGHT_PASS"
+        },
+        "elapsed_seconds": 1.969,
+        "feedback_rounds": 0,
+        "final_document_bytes": 1406,
+        "final_document_sha256": "8d2453126a76a6646c809def1b02736a64f526891fd7909f4d46a409c9d6ac2b",
+        "native_artifact_published": true,
+        "native_worker_isolation_verified": false,
+        "result_sha256": "c30fee1b2900ab0c8c3f17d846850acd189a717c1558689290cdb1e1fa4b5cdd",
+        "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+        "status": "PASS",
+        "submission_bytes": 339,
+        "submission_sha256": "b55534c3d044926b8f7af8f1f12deaf35ebd12f3e9729105c7e5a88b1044fe1d",
+        "text_submission_accepted": true
+      }
+    },
+    "I_NATIVE": {
+      "claim": {
+        "arm": "I_NATIVE",
+        "authorization": "Owner requested next native-evaluation step 2026-11-30",
+        "candidate_repair": false,
+        "collection_report_sha256": "f843ff5390c1f043b88c35c2d24a97decd8c943c3fb0bfc4c586cb3114f65279",
+        "final_sha256": "a900668c082cc8ec3c3ff461ec443987ec4e976c743bc7494c8194b76607c66e",
+        "provider_calls": 0,
+        "submission_sha256": "2380fd601b38ea99af453286e21f7137a57a4cee033b71bd06bd372db87ea850"
+      },
+      "result": {
+        "candidate_executed": true,
+        "common_evaluation": {
+          "all_other_native_typed_attributes_equal": true,
+          "entity_count": 138,
+          "expected_depth_m": 3.3,
+          "metric_origin": "surrogate",
+          "observed_depth_m": 3.3,
+          "official_score": null,
+          "schema_identifier": "IFC4X3_ADD2",
+          "status": "OWN_EXACT_WALL_HEIGHT_PASS"
+        },
+        "elapsed_seconds": 11.266,
+        "native_artifact_published": true,
+        "native_worker_isolation_verified": true,
+        "result_sha256": "0846754c5cc8b5b7c86c7b1bf0d33b4b5d48b7055dda5346e5c58106711c6cd9",
+        "status": "PASS",
+        "worker_evidence": {
+          "GT_accessible_inside_candidate_container": false,
+          "candidate_host_exec_or_import": false,
+          "candidate_sha256": "a900668c082cc8ec3c3ff461ec443987ec4e976c743bc7494c8194b76607c66e",
+          "independent_own_grader": {
+            "native_wall_count": 1,
+            "official_metric_score": null,
+            "official_tasks_scored": 0,
+            "only_expected_swept_wall_step_changed": true,
+            "original_wall_depth": 3.0,
+            "output_schema": "IFC4X3",
+            "paid_model_calls": 0,
+            "result_wall_depth": 3.3,
+            "root_global_ids_preserved": true,
+            "source_schema": "IFC4X3",
+            "status": "OWN_WALL_EDIT_VERIFIED"
+          },
+          "isolated_own_grader": {
+            "GT_mounted_in_separate_grader_only": true,
+            "candidate_observed_height": 3.3,
+            "candidate_script_mounted_in_grader": false,
+            "official_scores_computed": 0,
+            "only_expected_native_STEP_changed": true,
+            "paid_model_calls": 0,
+            "reference_expected_height": 3.3,
+            "status": "OWN_ISOLATED_GRADER_PASS"
+          },
+          "official_tasks_scored": 0,
+          "original_source_unchanged": true,
+          "output_sha256": "0846754c5cc8b5b7c86c7b1bf0d33b4b5d48b7055dda5346e5c58106711c6cd9",
+          "paid_model_calls": 0,
+          "pilot_ready": false,
+          "run_id": "5de12880228f86ab81a3dd46",
+          "separate_OS_grader_container_verified": true,
+          "separate_grader_process": true,
+          "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+          "status": "OWN_SYNTHETIC_DYNAMIC_CANDIDATE_VERIFIED"
+        }
+      }
+    }
+  },
+  "candidate_repair": false,
+  "collection_report_sha256": "f843ff5390c1f043b88c35c2d24a97decd8c943c3fb0bfc4c586cb3114f65279",
+  "cross_arm_native_parity": {
+    "entity_count": 138,
+    "exact_typed_graph_equal": true
+  },
+  "manifest_sha256": "d920f8e7e82dcb18db2b2d17422ac316387aecf01555a4f23836ea391c8cd53b",
+  "metric_origin": "surrogate",
+  "model": "gpt-6-luna",
+  "native_execution_scope": "EXACT_REVIEWED_ONE_OWN_PYTHON_HASH_ONLY",
+  "official_tasks_scored": 0,
+  "real_generation_requests_prior": 3,
+  "runtime_environment_matched": false,
+  "source_sha256": "10d57d3eeb6e50fb51493b03d7cb508d57eadeb76719afaeb71fa6658c3ecf58",
+  "status": "ALL_THREE_ACTUAL_RESPONSES_NATIVE_PASS"
+}

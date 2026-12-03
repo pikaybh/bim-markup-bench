@@ -1,0 +1,260 @@
+{
+  "additional_provider_calls": 0,
+  "candidate_repair": false,
+  "collection_sha256": "f99f2547379400282b5705f47e095f475df83b803c70953b3424957fce2a24aa",
+  "execution_approval_sha256": "a213a525e0295e43e033ef1b54786ed76548de72a10f81c8b3bcbeb3554f7191",
+  "heldout": false,
+  "manifest_sha256": "71d371e14789f35991a929ba43645536b957fd50849bd23258c800c5a598029e",
+  "official_equivalence": false,
+  "results": {
+    "COL-DEL-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "59c53f1636c45109d78527022619fae4b5107177c6a76d3f6da83a3fb59f2f23",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "0def01456fe07aeae0e2b75afef83e28dce4c6bf96c68ee8f84cb33691f0ead9",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 129268,
+      "result_ifc_sha256": "98cfca71adbef781fc93a1d21823a32e379ecbcf3888578249ce4fd1b25c2312",
+      "reviewed_script_sha256": "7021bd974693f420db13562f883bd49dfac9b89118a6d9e0c3f2768ca382278d",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "DOR-CRE-TOP-A-002/I_NATIVE": {
+      "attempt_sha256": "e844291c970d0a7c62421808f3d6b9e42fd7c5caff731e70e4bca74616b2a305",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.2117074671138817,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.2117074671138817,
+        "geometry": 0.024408115627359478,
+        "ground_truth_ifc_sha256": "c0cdf2edbb5b9e7974187c962450e4cc61ff8e8792c6c572d08bf22792394efc",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.2857142857142857,
+        "strict_pass": false,
+        "topology": 0.32499999999999996
+      },
+      "result_bytes": 184903,
+      "result_ifc_sha256": "cb1029d6496982b828113227fb6476a9b628c6986ddc66965597495ca56eedd4",
+      "reviewed_script_sha256": "059b21314f3bcb4cd063fb3e3211878659260d329d52cb0efb4e0d93e85eb1da",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "DOR-DEL-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "2358f310b252e95a807e345ea226b9c44d2726a17eae7e4b712eeeb6efd71eae",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 1.0,
+      "native_score": {
+        "failure_codes": [],
+        "final_score": 1.0,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "6ad0feb3ad48a617536bead80908f76103e6888c57a48cd98fd6716ddd76f504",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": true,
+        "topology": 1.0
+      },
+      "result_bytes": 131867,
+      "result_ifc_sha256": "d78a038e0fa5f15e6212940124f8a97b444d95d8c95e33286573e7bc5ae4760c",
+      "reviewed_script_sha256": "52b05fba8ec586c4eb6180b17d16159fdc8e3d94b4f9bddedbd3ee5f8bdd02e6",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": true,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-CRE-TOP-A-002/I_NATIVE": {
+      "attempt_sha256": "8a73e0770067b7010e7f5e9f11490894c6ca49e88493a126daf78bebe9f30618",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "f5f958bb399ae2a1fc50a5427a13842f874688564ed6b9c817faccd12b15f8ae",
+      "status": "PYTHON_CANDIDATE_EXCEPTION",
+      "strict_itt": false,
+      "traceback_exception": "AttributeError",
+      "worker_status": "ISOLATED_NONZERO_EXIT"
+    },
+    "ROM-DEL-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "776a149625d9438a6f12e6bb5f1f879b885b0be8da303489ba75478898b418eb",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.7666666666666666,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.7666666666666666,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "f9add09414cccd497e774260d1b3742cc5cdf3c9340da76529258ac141ef45a5",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 0.7999999999999999
+      },
+      "result_bytes": 128287,
+      "result_ifc_sha256": "6e21d2910b3ebda0dcdccc7a4d5988d9af41a90496fd322b50e84281fa48a9e9",
+      "reviewed_script_sha256": "095fb7f1256520632c56e3ed92c3431dac8a87fafa41a719da82170e4eece2bc",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "b4d2f063240f3eb206bf732e475bc72515b0040e34a6a6add6874bee3d5839c6",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.9913580246913579,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE"
+        ],
+        "final_score": 0.9913580246913579,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": false,
+        "topology": 0.9740740740740741
+      },
+      "result_bytes": 126174,
+      "result_ifc_sha256": "f1543554f14644682b337eb55d42705969a71f3d9aaa73ea65070ff7fb06c85c",
+      "reviewed_script_sha256": "afc4d21923f3374e50bfc73807fc115b30dac03f6b89010f2711c006bf9146ad",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "f62bc8f63bbf7ea2aae3eb8d4a297b2c13ca64b3b0703b2b6a0a957c13f4149e",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.972,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE"
+        ],
+        "final_score": 0.972,
+        "geometry": 1.0,
+        "ground_truth_ifc_sha256": "22cf11079c1719c0294dbe3d5452652439456618ed2efe42cf45718c01021c03",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 1.0,
+        "strict_pass": false,
+        "topology": 0.9159999999999999
+      },
+      "result_bytes": 125983,
+      "result_ifc_sha256": "dbcf4ec7996d3b6dc1ad3f6f7b4a6b2c92bf32f7b6003bfb8f9fd2ed677a4ceb",
+      "reviewed_script_sha256": "f0c870adcd7e53f96b1ad586aac00a63e74059ef10a96a4efaf1f14d2a169288",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "ROM-UPD-TOP-A-003/I_NATIVE": {
+      "attempt_sha256": "f6e0499353b39bc6653cdb17e86d9f2523bcb912cd5e6bfb82072db08d12058a",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "f9feb416de502c1a2a4f0f0c05b4c55e4302339fc6d3d9d458f905c75842a906",
+      "status": "NATIVE_TIME_LIMIT",
+      "strict_itt": false,
+      "traceback_exception": null,
+      "worker_status": "WORKER_TIMEOUT"
+    },
+    "SLB-CRE-SPA-A-001/I_NATIVE": {
+      "attempt_sha256": "abe76ea2133aa01addab1747ffcae7eeaff4ca9bd662dec07ac5545def20c869",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.7367180621551114,
+      "native_score": {
+        "failure_codes": [
+          "IFC_TOPOLOGY_DIFFERENCE",
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE"
+        ],
+        "final_score": 0.7367180621551114,
+        "geometry": 0.8934875197986671,
+        "ground_truth_ifc_sha256": "b5eb431842aee686c82efa0a69a1623c7a2c891dd2117470900ed0767d8d2149",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.55,
+        "strict_pass": false,
+        "topology": 0.7666666666666666
+      },
+      "result_bytes": 117247,
+      "result_ifc_sha256": "24fe86c51b77203c187f88675af247bb94faa230dea53cef6d15f0408dd9c903",
+      "reviewed_script_sha256": "e1d95b78667977fb0da6c50b5f55139a72c080446f92c9bb5d5f502ebc8127c2",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    },
+    "WIN-CRE-DIR-A-001/I_NATIVE": {
+      "attempt_sha256": "e172a08048ae133e98926cf092ae3736ab6612e8aecf60ea0b46e5b5a3843fa1",
+      "cleanup_confirmed": true,
+      "compiled": false,
+      "itt_score": 0.0,
+      "native_score": null,
+      "reviewed_script_sha256": "3dd9867214ffc507dce6d19ce98d062b8689dc79eadccd9800fd5881313a2eec",
+      "status": "PYTHON_CANDIDATE_EXCEPTION",
+      "strict_itt": false,
+      "traceback_exception": "AttributeError",
+      "worker_status": "ISOLATED_NONZERO_EXIT"
+    },
+    "WIN-UPD-DIR-A-002/I_NATIVE": {
+      "attempt_sha256": "9e877e40c587cad6fd5823a7a0a42c7a90bbabaf95aaa707e355d74cbd1f57f6",
+      "cleanup_confirmed": true,
+      "compiled": true,
+      "itt_score": 0.5337977616475135,
+      "native_score": {
+        "failure_codes": [
+          "TARGET_GEOMETRY_DIFFERENCE",
+          "TARGET_SEMANTICS_DIFFERENCE",
+          "UNEXPECTED_COLLATERAL_IFC_OBJECT_MUTATION"
+        ],
+        "final_score": 0.5337977616475135,
+        "geometry": 0.10139328494254042,
+        "ground_truth_ifc_sha256": "c10419f4a57123952a0484166215dafc641d089b44cc62590529bd655c6cc97e",
+        "metric_origin": "independent-reimplementation",
+        "semantics": 0.5,
+        "strict_pass": false,
+        "topology": 1.0
+      },
+      "result_bytes": 147645,
+      "result_ifc_sha256": "2d7048939a9d3e1ef907681dc4f8f8962c0b54cb6e2b904d97742df14c361d2e",
+      "reviewed_script_sha256": "30330270d6f327dc502cdf57d77fe5078cc81ee1321fde4f54f887742e5019c4",
+      "status": "INDEPENDENT_IFC_SCORED",
+      "strict_itt": false,
+      "worker_status": "NATIVE_OUTPUT_RECOVERED"
+    }
+  },
+  "retries": 0,
+  "reviewed_script_sha256": {
+    "COL-DEL-SPA-A-001/I_NATIVE": "7021bd974693f420db13562f883bd49dfac9b89118a6d9e0c3f2768ca382278d",
+    "DOR-CRE-TOP-A-002/I_NATIVE": "059b21314f3bcb4cd063fb3e3211878659260d329d52cb0efb4e0d93e85eb1da",
+    "DOR-DEL-DIR-A-001/I_NATIVE": "52b05fba8ec586c4eb6180b17d16159fdc8e3d94b4f9bddedbd3ee5f8bdd02e6",
+    "ROM-CRE-TOP-A-002/I_NATIVE": "f5f958bb399ae2a1fc50a5427a13842f874688564ed6b9c817faccd12b15f8ae",
+    "ROM-DEL-DIR-A-001/I_NATIVE": "095fb7f1256520632c56e3ed92c3431dac8a87fafa41a719da82170e4eece2bc",
+    "ROM-UPD-DIR-A-001/I_NATIVE": "afc4d21923f3374e50bfc73807fc115b30dac03f6b89010f2711c006bf9146ad",
+    "ROM-UPD-SPA-A-001/I_NATIVE": "f0c870adcd7e53f96b1ad586aac00a63e74059ef10a96a4efaf1f14d2a169288",
+    "ROM-UPD-TOP-A-003/I_NATIVE": "f9feb416de502c1a2a4f0f0c05b4c55e4302339fc6d3d9d458f905c75842a906",
+    "SLB-CRE-SPA-A-001/I_NATIVE": "e1d95b78667977fb0da6c50b5f55139a72c080446f92c9bb5d5f502ebc8127c2",
+    "WIN-CRE-DIR-A-001/I_NATIVE": "3dd9867214ffc507dce6d19ce98d062b8689dc79eadccd9800fd5881313a2eec",
+    "WIN-UPD-DIR-A-002/I_NATIVE": "30330270d6f327dc502cdf57d77fe5078cc81ee1321fde4f54f887742e5019c4"
+  },
+  "status": "V2_NATIVE_EXECUTION_AND_SCORING",
+  "xml_report_sha256": "84c796e7b1b271be58c5308e2ec6730e63f5752c1ac8ed04456ced654a6fdc86"
+}

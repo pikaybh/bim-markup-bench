@@ -1,0 +1,1340 @@
+{
+  "cases": {
+    "OWN-REF-TRANS-001": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-001",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "19a5fb8a0949202c244c1611b83cda59892251ea8dc36a2bebeb9fa609f0f3b4",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "53e8e13c46c0b1483aa66d29dc3543d67b23c607d985f82ff24fb888b07161db",
+              "submission_bytes": 1952,
+              "submission_sha256": "6b93ec95f82eeb50eae64f8fce4d79a5659dd5168b4c4bcd376a929679ad822e"
+            },
+            "line": {
+              "final_sha256": "53e8e13c46c0b1483aa66d29dc3543d67b23c607d985f82ff24fb888b07161db",
+              "submission_bytes": 1756,
+              "submission_sha256": "d7062293b174f199cb6bd1d4c6adcc271449b88acb0d739f55f35b19a8ae4251"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-001",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "879291f222c6ebefd316c2b44ad20895e2f9aede7d32b23c6adcaefb4fb1ccfc",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "be2f63760273fe650901b227946b8b776015ee9fae469f57ca7630d722b14af0",
+              "submission_bytes": 328,
+              "submission_sha256": "608c26b7742ef5725df36f4387af286505a12d0b4f3c1ca4b326a6dd84309e40"
+            },
+            "line": {
+              "final_sha256": "be2f63760273fe650901b227946b8b776015ee9fae469f57ca7630d722b14af0",
+              "submission_bytes": 308,
+              "submission_sha256": "63cc6b76a1e8594d2bec4a085bc2acc035f82c1ed985311601ee9b4f6111c1a6"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-001",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "8e86cc9b34596bcf383cacf02d63b6bb1ac933d9cb34a22cf8c63246eaa61253",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "b7296b0d667f169695b0b437537be19a5042658026e62afc0c4bfbd871cb1be2",
+              "submission_bytes": 1024,
+              "submission_sha256": "9e59de6c4dfa09d48d225dd6f60dccd77d5d0339384bf4eb9ae6be299e59918b"
+            },
+            "line": {
+              "final_sha256": "b7296b0d667f169695b0b437537be19a5042658026e62afc0c4bfbd871cb1be2",
+              "submission_bytes": 1034,
+              "submission_sha256": "48493a1dfc7c609a09e8e9a7a34ef36c3c63b5acc1617d1d529a1230164b2aa0"
+            }
+          },
+          "trusted_script_sha256": "b7296b0d667f169695b0b437537be19a5042658026e62afc0c4bfbd871cb1be2"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "6c6ad42d6b9f04315b2641eebcd7777b47c2814ef61c13dab2195d31959ada61"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "551d50b81f117cbd442021e1e8a7bbaa8fa242d899948b17863c7ebb68af72b5"
+      },
+      "source_sha256": "551d50b81f117cbd442021e1e8a7bbaa8fa242d899948b17863c7ebb68af72b5",
+      "task_id": "OWN-REF-TRANS-001"
+    },
+    "OWN-REF-TRANS-002": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-002",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "32bc8bb9638a7c02bfbd6d58bcedcf07c89e205cd6f4c707aef561c71154956d",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "d12b858d9390baec923c993a4436e7f3f335ab3dc7f569e7e321381837b8eb1c",
+              "submission_bytes": 1954,
+              "submission_sha256": "f1fa37956e2b972b5a7d04956e60b65b3503ec90dfecfb97adf08483e7928712"
+            },
+            "line": {
+              "final_sha256": "d12b858d9390baec923c993a4436e7f3f335ab3dc7f569e7e321381837b8eb1c",
+              "submission_bytes": 1758,
+              "submission_sha256": "26ae0334d40531b2797e97b70f4f1b2b2f2e3cb6c85e04b5c5aad92d89546cf8"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-002",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "f9ccf3bd9a69fc63b59a73c390062638a516a2f15bda6ae85cd30e81abf14b38",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "53532ade258feaa5f3bfb399f4522d2a67a9673e38ad26d53887e58cb289f857",
+              "submission_bytes": 346,
+              "submission_sha256": "9ea6290df625781c5180dbf5ef0f7e8d2c733261361f4c122ae17b5fff6bd148"
+            },
+            "line": {
+              "final_sha256": "53532ade258feaa5f3bfb399f4522d2a67a9673e38ad26d53887e58cb289f857",
+              "submission_bytes": 326,
+              "submission_sha256": "d5f5adfc06efec974fc02e79546518d0950a12b706fd4c8e332333defaab1183"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-002",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "76f1265372cfe68bf846235511ec50e5483e3d0a91f255859cfeded1ce910d34",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "02e92df31ac4fb14d74c42ea03e8a8aedd6a9f5fedc3e643676b1bd389ff2984",
+              "submission_bytes": 1026,
+              "submission_sha256": "25496f1c63d9dbf565c0d4bd64558a9f4a0b4d966c0bcdf505b41540eb9586b5"
+            },
+            "line": {
+              "final_sha256": "02e92df31ac4fb14d74c42ea03e8a8aedd6a9f5fedc3e643676b1bd389ff2984",
+              "submission_bytes": 1036,
+              "submission_sha256": "bf837b207a26af4a65d0c83ed0cb8c93e88196288c9b8b47a3a5019450cb90db"
+            }
+          },
+          "trusted_script_sha256": "02e92df31ac4fb14d74c42ea03e8a8aedd6a9f5fedc3e643676b1bd389ff2984"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "00604d4a80ccce66744e3d8fb004ffe3d099ccb0f18729bc3c1bbefd1a357c2e"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "2d43711a65dc31772eb8c69b735beb7b76e76a181c058e9bd38dc65281e4cdb5"
+      },
+      "source_sha256": "2d43711a65dc31772eb8c69b735beb7b76e76a181c058e9bd38dc65281e4cdb5",
+      "task_id": "OWN-REF-TRANS-002"
+    },
+    "OWN-REF-TRANS-003": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-003",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "b7eff15bcefb9ac3d37866d294801e156a89201d0a58c7b49da1e3d8b9a938c0",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4c2c63836585435c90950fd398a5e244a009224e8c8095cfbb8d528819dddc39",
+              "submission_bytes": 1953,
+              "submission_sha256": "55db231f18499817868402d79a45e2f7e9bc8b7dae6ecbd1d88d14493186ff66"
+            },
+            "line": {
+              "final_sha256": "4c2c63836585435c90950fd398a5e244a009224e8c8095cfbb8d528819dddc39",
+              "submission_bytes": 1757,
+              "submission_sha256": "3c4b9f916c79397ec9d67bd8d926307c2692ec10190b0fa8beb226f097e1867d"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-003",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "75babe9f2fcb721ce1a7c47308ac18cf30726f5accba20f77a7f85e992b94b89",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "0d8f6992eed6d1d277e22b635b8c49d5fd016f5ed7244faa02b28c6e6628dfa3",
+              "submission_bytes": 329,
+              "submission_sha256": "3045a776559654727f7c2a4a0d84986f4ccaa620ee7dad31a9ab0a7697623085"
+            },
+            "line": {
+              "final_sha256": "0d8f6992eed6d1d277e22b635b8c49d5fd016f5ed7244faa02b28c6e6628dfa3",
+              "submission_bytes": 309,
+              "submission_sha256": "4d784e97be5c0bc927cb54070a2a3b2183febeccd25f5704054dfbd2fc9e2d63"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-003",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "6bcc5a90940b4b5f84e37a3a514916b732cf6eeecb7ed4e816683bcd3520e68e",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "ce11645d2651e4eb6fe5e6264551ea7ab9d4d7eda99af07e06fc7cbb2ca70385",
+              "submission_bytes": 1025,
+              "submission_sha256": "1a361f36598cffa0ab3d6b8e619aa643f221937ee786a57d7f0051eeaf24a435"
+            },
+            "line": {
+              "final_sha256": "ce11645d2651e4eb6fe5e6264551ea7ab9d4d7eda99af07e06fc7cbb2ca70385",
+              "submission_bytes": 1035,
+              "submission_sha256": "be5a96b07e2e50b13987eae46b5320e8fb84d9d5d62ea081f3502e729dc176c1"
+            }
+          },
+          "trusted_script_sha256": "ce11645d2651e4eb6fe5e6264551ea7ab9d4d7eda99af07e06fc7cbb2ca70385"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "95b66a66e3635c5ffab8b289092e9bff8f49f15d0b6de5d42cc7f29884ebde6b"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "6a29150a27e3097e6ef64601eca6d8d2a75f51e0de0a0206745a3def7a578b04"
+      },
+      "source_sha256": "6a29150a27e3097e6ef64601eca6d8d2a75f51e0de0a0206745a3def7a578b04",
+      "task_id": "OWN-REF-TRANS-003"
+    },
+    "OWN-REF-TRANS-004": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-004",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "b6a0e4ba663ac6c8b17ec45ac529acd499a0f2734ec8a491e119ada577e9a0ee",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "452be425c937b3ca27581325be13855698e192c8804191c169354d29c88329ea",
+              "submission_bytes": 1953,
+              "submission_sha256": "5949c98d5b27c28b23bfa0e45a004f64975a73a1867c18f54adb45bf0a055711"
+            },
+            "line": {
+              "final_sha256": "452be425c937b3ca27581325be13855698e192c8804191c169354d29c88329ea",
+              "submission_bytes": 1757,
+              "submission_sha256": "bcd67fdaa05e9957f028211460bb296b11f065d2e9484ae52af07386b20015bb"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-004",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "3386a56b11be626d2cf75c06a812aecf18d80c66518d0bbaf128e4dce42e4708",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "9cd5ac0bb33bc7ebf595d9e2bb26ad50d43b5160d386cef2b963d1d1794905c9",
+              "submission_bytes": 345,
+              "submission_sha256": "fd30a0b14fc97ab46fc6ac06c7c1584d897e6874dd5b53ef0d6c0d0d3c6b35dc"
+            },
+            "line": {
+              "final_sha256": "9cd5ac0bb33bc7ebf595d9e2bb26ad50d43b5160d386cef2b963d1d1794905c9",
+              "submission_bytes": 325,
+              "submission_sha256": "335a066432176f3ca5ebe50245175a379947e26ad99d1380c9e2d9fb5ccaae34"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-004",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "ce6f0665ca2e800a1921b4bbb91f23e3d970a0770524e97d9e22113c27ec2c44",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4ed1671e882a30f248a267dbbe82e57c2789d01e84ecc4da903115e3ddee27a8",
+              "submission_bytes": 1025,
+              "submission_sha256": "66e342cd446df5e04d3d9ac40c229fbfde2cfba988536392b8954317dfcbcb3b"
+            },
+            "line": {
+              "final_sha256": "4ed1671e882a30f248a267dbbe82e57c2789d01e84ecc4da903115e3ddee27a8",
+              "submission_bytes": 1035,
+              "submission_sha256": "52923102a5eaed4e74143ad631ae76be1f54520d500f3a030a853204dabc186c"
+            }
+          },
+          "trusted_script_sha256": "4ed1671e882a30f248a267dbbe82e57c2789d01e84ecc4da903115e3ddee27a8"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "c792b5519b1d9a0b293d5443715313101a6878ad1b9b964bbe38be794c388537"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "a1b072bb7f5783e3eb05eb44919b0abe1aa7c9cf84aaacb67698fe49062b1763"
+      },
+      "source_sha256": "a1b072bb7f5783e3eb05eb44919b0abe1aa7c9cf84aaacb67698fe49062b1763",
+      "task_id": "OWN-REF-TRANS-004"
+    },
+    "OWN-REF-TRANS-005": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-005",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "9611d635687067916fce3365c18b912907a48288f3c0edb06b9842013bca0491",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "a0cfca80609f09c82348e107ab5c43f27f385d6be5bf6fb550f1044d50d6b1dd",
+              "submission_bytes": 1952,
+              "submission_sha256": "1ec79d748fbe43eb557751c5302591fcca121e1e19c42ab4d4d0b0d66387b799"
+            },
+            "line": {
+              "final_sha256": "a0cfca80609f09c82348e107ab5c43f27f385d6be5bf6fb550f1044d50d6b1dd",
+              "submission_bytes": 1756,
+              "submission_sha256": "ae4dd673c45fadd3e16a7b9f9aa7ff87fa3d2faafc8692f954acc443b6b22076"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-005",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "cadbdb08ee94ee0c31c2939d8721b6acd386a7e1ff39bc6764a1d7fad41045fe",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4bd03d42d392107b2f3e9d624b32594f1ab86f13a44494ca35174ac8ed64dd16",
+              "submission_bytes": 328,
+              "submission_sha256": "903b60fbedb33df28d84524c6ece52fdd6b21914700b35b42f10ec166b93d00d"
+            },
+            "line": {
+              "final_sha256": "4bd03d42d392107b2f3e9d624b32594f1ab86f13a44494ca35174ac8ed64dd16",
+              "submission_bytes": 308,
+              "submission_sha256": "feed944506b5c770b966f01c96752430bfffbb894c114ff566b99f114aa6f467"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-005",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "fa5be07bd376103c5b6cee1af9b374e4a04264e20603802c5eed051e2370879e",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "8233033c21c345d059051d2760973a9703ba242f76ad8ec19cbf0e4e914c5293",
+              "submission_bytes": 1024,
+              "submission_sha256": "ebe329980e3082050bfab1262cdbf4d1f7517c4c421b85a388b5020f61b18d1e"
+            },
+            "line": {
+              "final_sha256": "8233033c21c345d059051d2760973a9703ba242f76ad8ec19cbf0e4e914c5293",
+              "submission_bytes": 1034,
+              "submission_sha256": "65cc0de639a1d4507daa50915f765a3e20df80f06a327b95d2d7cfea565992a9"
+            }
+          },
+          "trusted_script_sha256": "8233033c21c345d059051d2760973a9703ba242f76ad8ec19cbf0e4e914c5293"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "7ec2054a348a1ade5520d85fc7abe2efcefa0209dd19a76429f2f788b73eb082"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "3c070087f384578c1ccf5d99d7a1061880b3fb63ab124b952ac3a0b4cec24c55"
+      },
+      "source_sha256": "3c070087f384578c1ccf5d99d7a1061880b3fb63ab124b952ac3a0b4cec24c55",
+      "task_id": "OWN-REF-TRANS-005"
+    },
+    "OWN-REF-TRANS-006": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-006",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "8fa94bd03e7a54247de33c5be861695bdfc6bc3f0803579f0d99e967daab9a8d",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "7d0f0afa996cfba148ae6a836ed3353a7c97c733bb6ad12a87506f5dc42cd04e",
+              "submission_bytes": 1952,
+              "submission_sha256": "0e4dbd60955ed0956c6166030683fea877957d1486759cef32b8fd5e2e4e8619"
+            },
+            "line": {
+              "final_sha256": "7d0f0afa996cfba148ae6a836ed3353a7c97c733bb6ad12a87506f5dc42cd04e",
+              "submission_bytes": 1756,
+              "submission_sha256": "4fb91bcae234797db214d600e9c44bef4f1f2057b051f8216360ad7d10a49b8a"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-006",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "a1b816f57b55a04720ab60227252fb465d240dad74670030342a2bafe0ebf67c",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4761e60ee915265f536539d7fdafcfcac33e3d94c1899c57021014f0b6269735",
+              "submission_bytes": 328,
+              "submission_sha256": "e981ccc961f75359a2d7353cec2af995a879c624ea64329febd4d43df06fa11e"
+            },
+            "line": {
+              "final_sha256": "4761e60ee915265f536539d7fdafcfcac33e3d94c1899c57021014f0b6269735",
+              "submission_bytes": 308,
+              "submission_sha256": "7ee15f404f978fb04c415433797f8951797373a7864965b1b2dd7143c4cfedc4"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-006",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "f48060c94b9f9e361ec9298dc6ba983323d0e49b5aafaddabf861b96b5a1d281",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "7e842b2f21d324b6705868af2e74b91e4607b87c0796d311ecac0ed8a882757c",
+              "submission_bytes": 1024,
+              "submission_sha256": "6e83d5468d2c678c56a039ea6d75ef8c847d44a43b454c727f69ea55e0ad34d7"
+            },
+            "line": {
+              "final_sha256": "7e842b2f21d324b6705868af2e74b91e4607b87c0796d311ecac0ed8a882757c",
+              "submission_bytes": 1034,
+              "submission_sha256": "490d0160903f319a56cbceffb7576388b99ad861d90dd21f4e865b0de746576a"
+            }
+          },
+          "trusted_script_sha256": "7e842b2f21d324b6705868af2e74b91e4607b87c0796d311ecac0ed8a882757c"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "17a1b88bcbbfafe40c5b139f001f949fd438cd59e49576621babf4012701bff0"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "1dc7b3c1aacf5c8632b5185898dcc24d763dc1f94bfdad0a2bf5ae5b295b1c92"
+      },
+      "source_sha256": "1dc7b3c1aacf5c8632b5185898dcc24d763dc1f94bfdad0a2bf5ae5b295b1c92",
+      "task_id": "OWN-REF-TRANS-006"
+    },
+    "OWN-REF-TRANS-007": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-007",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "8a0050b9b6bc7a3d8f0cbe5e45d4a27e311c786d88ea99fb040773cb89acfa61",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "819558245860dc84d32be5ca37d0e90002dd664e53a58fa825de1d844ccffd2b",
+              "submission_bytes": 1954,
+              "submission_sha256": "c6de05b72d2998913eeaeb8692e8fb9956d4eea92e8ed59ddc25b3a795d71478"
+            },
+            "line": {
+              "final_sha256": "819558245860dc84d32be5ca37d0e90002dd664e53a58fa825de1d844ccffd2b",
+              "submission_bytes": 1758,
+              "submission_sha256": "0a9ca659218ea83c1d54b9ab0e75666fa2e3ee864c4de68164d1c6ca71da19ca"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-007",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "a0393cfb207b59ce8f82672d91ef6fcef5861f5d720885267a857ab28dceb864",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "7863e3de6db1e72a7b9ad6f28a7a8825da56940c3eb7f43b5b2567c90c99845b",
+              "submission_bytes": 345,
+              "submission_sha256": "d3c9b13a3bceb8255b971c6aea57d4aa0ef3ef3b63ec0cfe4c3aa1a1be12d924"
+            },
+            "line": {
+              "final_sha256": "7863e3de6db1e72a7b9ad6f28a7a8825da56940c3eb7f43b5b2567c90c99845b",
+              "submission_bytes": 325,
+              "submission_sha256": "de845208b06a77ca5328024e249791638f18e9afef800fb2adf1203df201ff94"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-007",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "6e83ccf7b23b2b12ba2dff7e65d0183fe714cd12c659e9e61a4b32e94fe4b7e8",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4f18e6dea6062cb25552c7f4d09f6310d79d87944bead2d30a568d025ff57fbd",
+              "submission_bytes": 1026,
+              "submission_sha256": "028c17197dfb315fd427c446e37db1379032b3c4bfa3ab3ff97f381810e846c3"
+            },
+            "line": {
+              "final_sha256": "4f18e6dea6062cb25552c7f4d09f6310d79d87944bead2d30a568d025ff57fbd",
+              "submission_bytes": 1036,
+              "submission_sha256": "396f2d99a2ae1105b92c22b2122fb3ba51762335f591d264f937c592b8f5fe83"
+            }
+          },
+          "trusted_script_sha256": "4f18e6dea6062cb25552c7f4d09f6310d79d87944bead2d30a568d025ff57fbd"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "e503a7704469159a8399eceb501cc9e4f6edc5a7bfc6bd9ba923543d0075dd9e"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "df6d1c21eb9c8d077cfaeda2fc0b6f5839259e1505ab4066b26482ff24e6c445"
+      },
+      "source_sha256": "df6d1c21eb9c8d077cfaeda2fc0b6f5839259e1505ab4066b26482ff24e6c445",
+      "task_id": "OWN-REF-TRANS-007"
+    },
+    "OWN-REF-TRANS-008": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-008",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "d165f6137553f7f6cd482ba16953d3836d509b3b0cbe51c2287d6e22c026540e",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "5f8bf77c1a64e92c9f9004d31bc48fb4fd9fa600fdca0f27ad66671cd7d43096",
+              "submission_bytes": 1953,
+              "submission_sha256": "81d6a278e9b726db5f10da6f3073838b5a7d4d6e36112a9d0a3790774beadb00"
+            },
+            "line": {
+              "final_sha256": "5f8bf77c1a64e92c9f9004d31bc48fb4fd9fa600fdca0f27ad66671cd7d43096",
+              "submission_bytes": 1757,
+              "submission_sha256": "50d7e48a5cf8bd7a3f6b94a57f6313d8c9e152a3ab78a4b5435e1b0858fc4380"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-008",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "a54d673832e2c05f06ac36b25b74551a5e170bba41f84301f7f70bbd47f5b4f6",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "0591e5b2698b3599d9935ae107d5e80baf693cd26b89a317a898a57fae9a50bb",
+              "submission_bytes": 329,
+              "submission_sha256": "52e4e98b0282ed4f3ca632e0c5d19e7c791a96926920773dedd605af7926c585"
+            },
+            "line": {
+              "final_sha256": "0591e5b2698b3599d9935ae107d5e80baf693cd26b89a317a898a57fae9a50bb",
+              "submission_bytes": 309,
+              "submission_sha256": "1840c784840e82fd0f70eed8b414c71d009d1261ba2e9c61aeb7a3a43bcdc8df"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-008",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "1b270e22b206cf92e7cc1fb6cd17168f6fb5d33584c6e6daf3d548ff54abda90",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "a716aa0f3d5b037c19a241ed9ae826acc7b11dc0a593f7cbadb3bc66c1b29740",
+              "submission_bytes": 1025,
+              "submission_sha256": "0ba2a7ba224f0b943fd3d2eb2f4f49a01883bad62a4715c6649327efdf8c633a"
+            },
+            "line": {
+              "final_sha256": "a716aa0f3d5b037c19a241ed9ae826acc7b11dc0a593f7cbadb3bc66c1b29740",
+              "submission_bytes": 1035,
+              "submission_sha256": "546bf53f4676a7c9e338adf57072166d8dd8e7c7a2198cb9774e230b1bbe638f"
+            }
+          },
+          "trusted_script_sha256": "a716aa0f3d5b037c19a241ed9ae826acc7b11dc0a593f7cbadb3bc66c1b29740"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "cd85e2199d9cd5491435561abf1046b787c8f7379f9b87544e697eb90a30e4e0"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "cc23ab57f8521028d81c730a417ba2ed1fc7037e48961ccfc27115f80a2f2dc4"
+      },
+      "source_sha256": "cc23ab57f8521028d81c730a417ba2ed1fc7037e48961ccfc27115f80a2f2dc4",
+      "task_id": "OWN-REF-TRANS-008"
+    },
+    "OWN-REF-TRANS-009": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-009",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "55788eee9cf6309fbca5e9818fc500e0f348a50220855272dbccedb9d1773d2d",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "f0d9be1ef6a43f3b42253d430877cd9190214dd951b8174373df4e26af5ee5d9",
+              "submission_bytes": 1952,
+              "submission_sha256": "808cf1e7e3c457b2ed1beb18814a27a7e8bbcf60d709a205e9b2c167e3d8e175"
+            },
+            "line": {
+              "final_sha256": "f0d9be1ef6a43f3b42253d430877cd9190214dd951b8174373df4e26af5ee5d9",
+              "submission_bytes": 1756,
+              "submission_sha256": "e5d4f9ecc30ee0ff9ee8104011586fee4ee2e79d3d8598eb125203da98689bae"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-009",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "27f3a63e8eda319a32c180404e2bab6275fef237b16a1217309139bd5b89c45f",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "b70976de23b8becdc677b6e2c923b614f6168e524c23b3ad9858c22ae7d74dfd",
+              "submission_bytes": 344,
+              "submission_sha256": "aa71a82f05f198a3c4bce36dfadcbd447a060fd9b06a1c07ba79d73a9837e25e"
+            },
+            "line": {
+              "final_sha256": "b70976de23b8becdc677b6e2c923b614f6168e524c23b3ad9858c22ae7d74dfd",
+              "submission_bytes": 324,
+              "submission_sha256": "fc68ba601316227b403c7b5b3a203b777b1d55dd154664d612ac0f1a5948ba8f"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-009",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "65c2a210a99674dd954d282762530cfed2e4e7c761634f17e40ceac2825691cf",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "d6342375939c7ecc7d86968c08b75655784da3c399142473aa5fd0c813756f5c",
+              "submission_bytes": 1025,
+              "submission_sha256": "672e7cdcc3540c2fdde5e365ad226fc030a06cc333147d600272106eef159706"
+            },
+            "line": {
+              "final_sha256": "d6342375939c7ecc7d86968c08b75655784da3c399142473aa5fd0c813756f5c",
+              "submission_bytes": 1035,
+              "submission_sha256": "49157d09dc94de388981220a762f945e9409228fd9940d72cb980e12c2fef260"
+            }
+          },
+          "trusted_script_sha256": "d6342375939c7ecc7d86968c08b75655784da3c399142473aa5fd0c813756f5c"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "1dd4f8abea32af87566d762ba6239f4925eadfc03e486718b83f857f91d29b45"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "fa65fd73de1718592e0ddb655e6e1732e3765a13233ac62c42f0ac15baa18994"
+      },
+      "source_sha256": "fa65fd73de1718592e0ddb655e6e1732e3765a13233ac62c42f0ac15baa18994",
+      "task_id": "OWN-REF-TRANS-009"
+    },
+    "OWN-REF-TRANS-010": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-010",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "00f422af68ab8262b648af86c0133a435a5e58dfd6a6565face667f8c0477bea",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "a36dabcb486faaf7693809921ed4601ace473a4e32187ad1382d637a4ad4750c",
+              "submission_bytes": 1953,
+              "submission_sha256": "6e4d636071a03ba970d9baf1e9f3431beee642496ed51fa72ecaee359e727eb4"
+            },
+            "line": {
+              "final_sha256": "a36dabcb486faaf7693809921ed4601ace473a4e32187ad1382d637a4ad4750c",
+              "submission_bytes": 1757,
+              "submission_sha256": "53f2550b3e402e6212e0a7b6cb0bc64e12f5cff6cf194ab9b7b95fee3190370f"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-010",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "94ec67e9c423e04b97b675041254034ed98b443ff9a7c5aa3ac5e1c280b144f7",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "3abc38780deb423baa5f78131a150928c3d535bdfcd222d13806c5281ba30966",
+              "submission_bytes": 329,
+              "submission_sha256": "cc80fae60ccbad52513ad3be4c77c506344ff9dbdda4e8fdccc992b957757602"
+            },
+            "line": {
+              "final_sha256": "3abc38780deb423baa5f78131a150928c3d535bdfcd222d13806c5281ba30966",
+              "submission_bytes": 309,
+              "submission_sha256": "ba9820e221c1dd90bdf890604de227f7fafd2de787c7049869e12c2a2fb1df13"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-010",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "5803a8f822cb60ed5f0f2858364a73b7e9ab4b64df21e095efb46dabfd992ac3",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "91b9917464492cc8d79adf7b17473ff59f1cdd2e7da582e09dfc272e4d7bd8ca",
+              "submission_bytes": 1025,
+              "submission_sha256": "fef6120f55c94e1fed34aed0fd5eaacd390d0bcfc105c971d9cb02621f32b405"
+            },
+            "line": {
+              "final_sha256": "91b9917464492cc8d79adf7b17473ff59f1cdd2e7da582e09dfc272e4d7bd8ca",
+              "submission_bytes": 1035,
+              "submission_sha256": "f258f6b21bb0a549a79172284c2d3a25a30899b6bb00db25ee5dd42ba48c5c5b"
+            }
+          },
+          "trusted_script_sha256": "91b9917464492cc8d79adf7b17473ff59f1cdd2e7da582e09dfc272e4d7bd8ca"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "3891afe93eb7111d8c3d2453605b55997afc36b36c8d5cf2a875bf1fd80b5c7e"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "c1530edcd03b4a442e56597c893938a5105f775dd3a5c51e4f4782da713587d6"
+      },
+      "source_sha256": "c1530edcd03b4a442e56597c893938a5105f775dd3a5c51e4f4782da713587d6",
+      "task_id": "OWN-REF-TRANS-010"
+    },
+    "OWN-REF-TRANS-011": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-011",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "9ca7c10f23b5367cf0d261546d5be32f14955da420485102b8b86c4fa213e13d",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "682c4a0c8fbbc29692e9ca69b24365d92971ed61b0394cd95605253c9f86a52f",
+              "submission_bytes": 1954,
+              "submission_sha256": "4becc19dde0c41a4a642c2b54578f0091184e4f9b2c552a7d74d8606fc97594b"
+            },
+            "line": {
+              "final_sha256": "682c4a0c8fbbc29692e9ca69b24365d92971ed61b0394cd95605253c9f86a52f",
+              "submission_bytes": 1758,
+              "submission_sha256": "27c6d1879c0fb7c79564124bcaf4272af3f492830b6d28a430a24ba57e19600a"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-011",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "df9fa2dcd238c4ac6dab0105c180f2237ed0a36bac9ecac3132b43264f350205",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "058a1f345f6810262fa0df093406f325df696c68896dc26c1660273300f0a3a9",
+              "submission_bytes": 346,
+              "submission_sha256": "5202ee314f0a3e2fef35b9f1fb9cb7093679f4cfab79623f5b2465cc79778786"
+            },
+            "line": {
+              "final_sha256": "058a1f345f6810262fa0df093406f325df696c68896dc26c1660273300f0a3a9",
+              "submission_bytes": 326,
+              "submission_sha256": "f916a26829b7ef93d87414ad5eb62673bab33f676d6d30299f3d28bd366ac233"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-011",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "d61880f9098baf7dd208d04afeffb9ef94110bdbd98d59369274a39b73bbec37",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "133bd5318156f581a6834ee167e3db46d7211924e02ea920dca1935357b90ede",
+              "submission_bytes": 1026,
+              "submission_sha256": "7c313b436eb3aa5c43252b985bb4653b3281506f6e749c4958059d0b0c11cec5"
+            },
+            "line": {
+              "final_sha256": "133bd5318156f581a6834ee167e3db46d7211924e02ea920dca1935357b90ede",
+              "submission_bytes": 1036,
+              "submission_sha256": "d9019f313789a1507ff40ae53baa099b138e63194da6c66337d0701c49e5b07a"
+            }
+          },
+          "trusted_script_sha256": "133bd5318156f581a6834ee167e3db46d7211924e02ea920dca1935357b90ede"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "a22f58df4572a32da3bf62e8b84540b841bf8fb0ea308458a35d5366c0d79a0b"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "270e59978ece59441045c546e0aeb87c5bbdf483068ce7f646cff3f2252a9370"
+      },
+      "source_sha256": "270e59978ece59441045c546e0aeb87c5bbdf483068ce7f646cff3f2252a9370",
+      "task_id": "OWN-REF-TRANS-011"
+    },
+    "OWN-REF-TRANS-012": {
+      "arms": {
+        "D_FULL": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 67,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-012",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "31cbd0c481ec059ba1c52a43fe49614a5f42e57ed1c73df35ddf7f640b9568e0",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "4fbb23e4bf68c554113a40b6f6df3bae2c4c0c93b0bb7f005eee0ea7f933ddbe",
+              "submission_bytes": 1953,
+              "submission_sha256": "fa2e4b0f5fb33e4e5602bd70ed1b3866c5ebbe1875d28bb9f5770faf145d97c0"
+            },
+            "line": {
+              "final_sha256": "4fbb23e4bf68c554113a40b6f6df3bae2c4c0c93b0bb7f005eee0ea7f933ddbe",
+              "submission_bytes": 1757,
+              "submission_sha256": "575a6b8d57ba6396215d4aa643165f9e2268952f3b1172726585793d3bb3db78"
+            }
+          }
+        },
+        "D_MANAGED": {
+          "execution": "TRUSTED_HOST_EXACT_DOCUMENT_COMPILER",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-012",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "9d8cc26f3328499546abc2fed33add013be0da63ab0be24d2fd4dd7873768bbc",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "579df4374f9fa9ec3abd2e9af5dba2bdfe54ab33418434a9f95dd97b9df71871",
+              "submission_bytes": 329,
+              "submission_sha256": "e0e20c242dc4f3bc1516ebc24313242aacb7688127744dfc40db844e3561a9c0"
+            },
+            "line": {
+              "final_sha256": "579df4374f9fa9ec3abd2e9af5dba2bdfe54ab33418434a9f95dd97b9df71871",
+              "submission_bytes": 309,
+              "submission_sha256": "3e56e486384dc6ec7bd2011f227e0817bfdd5e370f9b3d7e781e41a523b39899"
+            }
+          }
+        },
+        "I_NATIVE": {
+          "candidate_removed_before_grader": true,
+          "execution": "PINNED_DOCKER_TRUSTED_CONTROL",
+          "grade": {
+            "metric_origin": "surrogate",
+            "official_score": null,
+            "result_native_records": 69,
+            "source_entities": 10,
+            "source_native_records": 52,
+            "status": "OWN_CRUD_NATIVE_PASS",
+            "task_id": "OWN-REF-TRANS-012",
+            "untouched_records_exact": true
+          },
+          "grader_prestart_inspected": true,
+          "host_grade_equal": true,
+          "result_sha256": "8f7c204019e0131fd79dcbdff04678e13a95a407d182762c8d53a3d12420606d",
+          "transport_receipts": {
+            "exact": {
+              "final_sha256": "b7193d3ec9b1bbbe316e1a24be819c79c4652f95f5028301815ba8c7890756c6",
+              "submission_bytes": 1025,
+              "submission_sha256": "e6980596ab405cb3c92c58738a79182a08955e474997302cd8c5a470725846c6"
+            },
+            "line": {
+              "final_sha256": "b7193d3ec9b1bbbe316e1a24be819c79c4652f95f5028301815ba8c7890756c6",
+              "submission_bytes": 1035,
+              "submission_sha256": "4a79ec1b418c2fda9b952a6596043802c97ca99474dbcad74b49057de762f2b6"
+            }
+          },
+          "trusted_script_sha256": "b7193d3ec9b1bbbe316e1a24be819c79c4652f95f5028301815ba8c7890756c6"
+        }
+      },
+      "negative_collateral": {
+        "grade": {
+          "reason": "Unexpected existing record change",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "f2d03abe0f45b0e5e2b6f9f68ce11f852dbb7853fe249facfc16486e47ed92d3"
+      },
+      "negative_unchanged": {
+        "grade": {
+          "reason": "Exactly one new root required",
+          "status": "OWN_CRUD_NATIVE_REJECTED"
+        },
+        "grader_prestart_inspected": true,
+        "host_grade_equal": true,
+        "result_sha256": "e97a3321e31b254f00bda0b531ff06d4b6aecc57294f8622f3c4d92530f3550a"
+      },
+      "source_sha256": "e97a3321e31b254f00bda0b531ff06d4b6aecc57294f8622f3c4d92530f3550a",
+      "task_id": "OWN-REF-TRANS-012"
+    }
+  },
+  "grader_core_sha256": "a33c95eae894e4e8af17569fd053a7deaf8cb614c59c38bd5e9135d17e68d5a9",
+  "manifest_sha256": "ad484d3b872fe3a1ff77696fb9356a1f1b5caffac357ca805c9433d8daad368f",
+  "matched_execution_runtime": false,
+  "model_generated_code_authorized": false,
+  "negative_rejected": 24,
+  "negative_total": 24,
+  "official_tasks_scored": 0,
+  "one_ifc_output_per_identical_state": true,
+  "positive_pass": 36,
+  "positive_total": 36,
+  "provider_calls": 0,
+  "shared_isolated_native_grader": true,
+  "status": "ALL_CONTROLS_PASS",
+  "transport_admissions": 72,
+  "transport_admissions_total": 72,
+  "worker_image_id": "sha256:2ce0d57dff6ea443c7f5ffffd29cf8b1b50a141b77574aae5ca4646f45f3a1ee"
+}

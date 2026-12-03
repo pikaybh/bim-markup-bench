@@ -1,0 +1,696 @@
+{
+  "api": {
+    "aggregate.assign_object": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "products",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "relating_object",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, products: list[ifcopenshell.entity_instance.entity_instance], relating_object: ifcopenshell.entity_instance.entity_instance) -> Optional[ifcopenshell.entity_instance.entity_instance]",
+      "status": "PRESENT"
+    },
+    "feature.add_feature": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "feature",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "element",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, feature: ifcopenshell.entity_instance.entity_instance, element: ifcopenshell.entity_instance.entity_instance) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "feature.add_filling": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "opening",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "element",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, opening: ifcopenshell.entity_instance.entity_instance, element: ifcopenshell.entity_instance.entity_instance) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "feature.remove_feature": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "feature",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, feature: ifcopenshell.entity_instance.entity_instance) -> None",
+      "status": "PRESENT"
+    },
+    "feature.remove_filling": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "element",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, element: ifcopenshell.entity_instance.entity_instance) -> None",
+      "status": "PRESENT"
+    },
+    "geometry.add_door_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "context",
+          "required": true
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "overall_height",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "overall_width",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "operation_type",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "lining_properties",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "panel_properties",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "part_of_product",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "unit_scale",
+          "required": false
+        }
+      ],
+      "signature": "(file: 'ifcopenshell.file', *, context: 'ifcopenshell.entity_instance', overall_height: 'Optional[float]' = None, overall_width: 'Optional[float]' = None, operation_type: 'DOOR_TYPE' = 'SINGLE_SWING_LEFT', lining_properties: 'Optional[Union[DoorLiningProperties, dict[str, Any]]]' = None, panel_properties: 'Optional[Union[DoorPanelProperties, dict[str, Any]]]' = None, part_of_product: 'Optional[ifcopenshell.entity_instance]' = None, unit_scale: 'Optional[float]' = None) -> 'Union[ifcopenshell.entity_instance, None]'",
+      "status": "PRESENT"
+    },
+    "geometry.add_profile_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "context",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "profile",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "depth",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "cardinal_point",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "clippings",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "placement_zx_axes",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, context: ifcopenshell.entity_instance.entity_instance, profile: ifcopenshell.entity_instance.entity_instance, depth: float = 1.0, cardinal_point: Union[Literal[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], Literal['bottom left', 'bottom centre', 'bottom right', 'mid-depth left', 'mid-depth centre', 'mid-depth right', 'top left', 'top centre', 'top right', 'geometric centroid', 'bottom in line with the geometric centroid', 'left in line with the geometric centroid', 'right in line with the geometric centroid', 'top in line with the geometric centroid', 'shear centre', 'bottom in line with the shear centre', 'left in line with the shear centre', 'right in line with the shear centre', 'top in line with the shear centre'], NoneType] = 5, clippings: Optional[list[Union[ifcopenshell.util.data.Clipping, dict[str, Any]]]] = None, placement_zx_axes: tuple[typing.Optional[tuple[float, float, float]], typing.Optional[tuple[float, float, float]]] = (None, None)) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "geometry.add_slab_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "context",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "depth",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "direction_sense",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "offset",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "x_angle",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "clippings",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "polyline",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, context: ifcopenshell.entity_instance.entity_instance, depth: float = 0.2, direction_sense: str = 'POSITIVE', offset: float = 0.0, x_angle: float = 0.0, clippings: Optional[list[Union[ifcopenshell.util.data.Clipping, ifcopenshell.entity_instance.entity_instance]]] = None, polyline: Optional[list[tuple[float, float]]] = None) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "geometry.add_wall_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "context",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "length",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "height",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "direction_sense",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "offset",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "thickness",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "x_angle",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "clippings",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "booleans",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, context: ifcopenshell.entity_instance.entity_instance, length: float = 1.0, height: float = 3.0, direction_sense: str = 'POSITIVE', offset: float = 0.0, thickness: float = 0.2, x_angle: float = 0.0, clippings: Optional[list[Union[ifcopenshell.util.data.Clipping, dict[str, Any]]]] = None, booleans: Optional[list[ifcopenshell.entity_instance.entity_instance]] = None) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "geometry.add_window_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "context",
+          "required": true
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "overall_height",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "overall_width",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "partition_type",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "lining_properties",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "panel_properties",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "part_of_product",
+          "required": false
+        },
+        {
+          "kind": "KEYWORD_ONLY",
+          "name": "unit_scale",
+          "required": false
+        }
+      ],
+      "signature": "(file: 'ifcopenshell.file', *, context: 'ifcopenshell.entity_instance', overall_height: 'Optional[float]' = None, overall_width: 'Optional[float]' = None, partition_type: 'WINDOW_TYPE' = 'SINGLE_PANEL', lining_properties: 'Optional[Union[WindowLiningProperties, dict[str, Any]]]' = None, panel_properties: 'Optional[list[Union[WindowPanelProperties, dict[str, Any]]]]' = None, part_of_product: 'Optional[ifcopenshell.entity_instance]' = None, unit_scale: 'Optional[float]' = None) -> 'ifcopenshell.entity_instance'",
+      "status": "PRESENT"
+    },
+    "geometry.assign_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "representation",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance, representation: ifcopenshell.entity_instance.entity_instance) -> None",
+      "status": "PRESENT"
+    },
+    "geometry.edit_object_placement": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "matrix",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "is_si",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "should_transform_children",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance, matrix: Optional[NDArray[numpy.float64]] = None, is_si: bool = True, should_transform_children: bool = False) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "geometry.remove_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "representation",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "should_keep_named_profiles",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, representation: ifcopenshell.entity_instance.entity_instance, should_keep_named_profiles: bool = True) -> None",
+      "status": "PRESENT"
+    },
+    "geometry.unassign_representation": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "representation",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance, representation: ifcopenshell.entity_instance.entity_instance) -> None",
+      "status": "PRESENT"
+    },
+    "profile.add_arbitrary_profile": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "profile",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, profile: Union[collections.abc.Sequence[Any], numpy.ndarray], name: Optional[str] = None) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "profile.add_parameterized_profile": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "ifc_class",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "profile_type",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, ifc_class: str, profile_type: str = 'AREA') -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "pset.add_pset": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "ifc2x3_subclass",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance, name: str, ifc2x3_subclass: Optional[str] = None) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "pset.add_qto": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance, name: str) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "pset.edit_pset": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "pset",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "properties",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "pset_template",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "should_purge",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, pset: ifcopenshell.entity_instance.entity_instance, name: Optional[str] = None, properties: Optional[dict[str, Any]] = None, pset_template: Optional[ifcopenshell.entity_instance.entity_instance] = None, should_purge: bool = True) -> None",
+      "status": "PRESENT"
+    },
+    "pset.edit_qto": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "qto",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "properties",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "pset_template",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, qto: ifcopenshell.entity_instance.entity_instance, name: Optional[str] = None, properties: Optional[dict[str, Union[ifcopenshell.entity_instance.entity_instance, float, int, dict[str, 'PROP_VALUE_TYPE']]]] = None, pset_template: Optional[ifcopenshell.entity_instance.entity_instance] = None) -> None",
+      "status": "PRESENT"
+    },
+    "root.create_entity": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "ifc_class",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "predefined_type",
+          "required": false
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "name",
+          "required": false
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, ifc_class: str = 'IfcBuildingElementProxy', predefined_type: Optional[str] = None, name: Optional[str] = None) -> ifcopenshell.entity_instance.entity_instance",
+      "status": "PRESENT"
+    },
+    "root.remove_product": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "product",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, product: ifcopenshell.entity_instance.entity_instance) -> None",
+      "status": "PRESENT"
+    },
+    "spatial.assign_container": {
+      "parameters": [
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "file",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "products",
+          "required": true
+        },
+        {
+          "kind": "POSITIONAL_OR_KEYWORD",
+          "name": "relating_structure",
+          "required": true
+        }
+      ],
+      "signature": "(file: ifcopenshell.file.file, products: list[ifcopenshell.entity_instance.entity_instance], relating_structure: ifcopenshell.entity_instance.entity_instance) -> Optional[ifcopenshell.entity_instance.entity_instance]",
+      "status": "PRESENT"
+    },
+    "void.add_opening": {
+      "error": "ModuleNotFoundError",
+      "status": "ABSENT"
+    }
+  },
+  "generic_api_micro_controls": {
+    "feature_and_filling": true,
+    "profile_dimensions": true,
+    "space_aggregation": true
+  },
+  "ground_truth_mounted": false,
+  "ifcopenshell": "0.8.4.post1",
+  "image_id": "sha256:2ce0d57dff6ea443c7f5ffffd29cf8b1b50a141b77574aae5ca4646f45f3a1ee",
+  "model_candidate_executed": false,
+  "numpy": "2.5.4",
+  "probe_sha256": "908409639ad44ce2c8519f617ffa113a5464236403583a908e0aeecac5eb6226",
+  "provider_calls": 0,
+  "python": "3.12.16",
+  "source_ifc_mounted": false,
+  "space_attributes": {
+    "IFC4X3": {
+      "BoundedBy": true,
+      "ContainedInStructure": false,
+      "ContainsElements": true,
+      "Decomposes": true,
+      "IsDecomposedBy": true,
+      "IsDefinedBy": true,
+      "IsTypedBy": true
+    },
+    "IFC4X3_ADD2": {
+      "BoundedBy": true,
+      "ContainedInStructure": false,
+      "ContainsElements": true,
+      "Decomposes": true,
+      "IsDecomposedBy": true,
+      "IsDefinedBy": true,
+      "IsTypedBy": true
+    }
+  },
+  "status": "PINNED_WORKER_API_INVENTORY"
+}
