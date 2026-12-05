@@ -1,0 +1,75 @@
+{
+  "benchmark_grades": 0,
+  "current_protocol_launch_allowed": false,
+  "external_ifc_downloads": 0,
+  "frozen_pins": {
+    "manifests/external_bim_edit_development_v2.json": "71d371e14789f35991a929ba43645536b957fd50849bd23258c800c5a598029e",
+    "reports/bibimbap_v066_synthetic_ifc4_DI_20261119.json": "40149f8f4f86f8e86421926d71d11ccdfb9bb0d99b573c943127395dcebcb378",
+    "reports/bibimbap_v066_synthetic_ifc4_window_DI_20261119.json": "4d95bb260cd8203bf282b2a5fb7293760aa356ff9a234584f34d5324fdc02300",
+    "reports/bibimbap_v066_zenodo_archive_steward_handoff_20261119.json": "f089801dd7131338bc3b45821d319424cbd6ba4dc28287f07346aaf5cd9ed631",
+    "reports/g3_paper_evidence_synthesis_20261202.json": "e7a2303e4ec547d0ba695ef23b339c95069541af054a33dec95d146833a08275"
+  },
+  "native_full_outputs": 8,
+  "negative_admission_checks": 12,
+  "provider_calls": 0,
+  "rows": [
+    {
+      "fixture": "metre-X",
+      "full_metadata_edit_exact_expected_graph": true,
+      "full_noop_exact_entity_graph": true,
+      "managed_projection_rejected": "Current experimental grammar supports IFC4X3 only",
+      "object_graph_bytes": 10092,
+      "schema": "IFC4",
+      "scorer_native_input_rejected": "Current scorer requires IFC4X3",
+      "source_bytes": 6000,
+      "source_preserved": true,
+      "source_sha256": "fc932427e54f5740b879fc17c382963b2188175c9031843a0f107173328b428a",
+      "unit_scale": 1,
+      "wrong_source_hash_rejected": "Original source SHA mismatch"
+    },
+    {
+      "fixture": "metre-Y",
+      "full_metadata_edit_exact_expected_graph": true,
+      "full_noop_exact_entity_graph": true,
+      "managed_projection_rejected": "Current experimental grammar supports IFC4X3 only",
+      "object_graph_bytes": 10092,
+      "schema": "IFC4",
+      "scorer_native_input_rejected": "Current scorer requires IFC4X3",
+      "source_bytes": 6000,
+      "source_preserved": true,
+      "source_sha256": "c1bbfe9000174ddaa97bc1c15bcb70a2182aac26e070569986635a3e6b4ab020",
+      "unit_scale": 1,
+      "wrong_source_hash_rejected": "Original source SHA mismatch"
+    },
+    {
+      "fixture": "millimetre-X",
+      "full_metadata_edit_exact_expected_graph": true,
+      "full_noop_exact_entity_graph": true,
+      "managed_projection_rejected": "Current experimental grammar supports IFC4X3 only",
+      "object_graph_bytes": 10230,
+      "schema": "IFC4",
+      "scorer_native_input_rejected": "Current scorer requires IFC4X3",
+      "source_bytes": 6099,
+      "source_preserved": true,
+      "source_sha256": "370e83184cfb69a9430a021ece1bf069673d0e1b5118eae1a7cbc69bb77eb6f8",
+      "unit_scale": 0.001,
+      "wrong_source_hash_rejected": "Original source SHA mismatch"
+    },
+    {
+      "fixture": "millimetre-Y",
+      "full_metadata_edit_exact_expected_graph": true,
+      "full_noop_exact_entity_graph": true,
+      "managed_projection_rejected": "Current experimental grammar supports IFC4X3 only",
+      "object_graph_bytes": 10230,
+      "schema": "IFC4",
+      "scorer_native_input_rejected": "Current scorer requires IFC4X3",
+      "source_bytes": 6099,
+      "source_preserved": true,
+      "source_sha256": "cc4742e8e65ad36ffe480ad119da09f30fa68ca2b823c68e59bbdf45126b191a",
+      "unit_scale": 0.001,
+      "wrong_source_hash_rejected": "Original source SHA mismatch"
+    }
+  ],
+  "scope": "existing self-authored engineering fixtures; not independent sources or a model trial",
+  "v2_engine_file_pins_verified": 15
+}

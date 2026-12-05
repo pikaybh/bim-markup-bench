@@ -1,0 +1,71 @@
+{
+  "benchmark_grades": 0,
+  "current_protocol_launch_allowed": false,
+  "external_ifc_downloads": 0,
+  "native_outputs": 4,
+  "negative_controls": 4,
+  "provider_calls": 0,
+  "rows": [
+    {
+      "expected_entity_graph_equal": true,
+      "fixture": "metre-X",
+      "invalid_local_origin_rejected_without_output": true,
+      "native_schema_validation_passed": true,
+      "native_world_translation_m": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "opening_and_filling_world_shift_pass": true,
+      "source_bytes_unchanged": true,
+      "source_sha256": "fc932427e54f5740b879fc17c382963b2188175c9031843a0f107173328b428a",
+      "unrelated_product_bounds_unchanged": 3
+    },
+    {
+      "expected_entity_graph_equal": true,
+      "fixture": "metre-Y",
+      "invalid_local_origin_rejected_without_output": true,
+      "native_schema_validation_passed": true,
+      "native_world_translation_m": [
+        0.0,
+        0.25,
+        0.0
+      ],
+      "opening_and_filling_world_shift_pass": true,
+      "source_bytes_unchanged": true,
+      "source_sha256": "c1bbfe9000174ddaa97bc1c15bcb70a2182aac26e070569986635a3e6b4ab020",
+      "unrelated_product_bounds_unchanged": 3
+    },
+    {
+      "expected_entity_graph_equal": true,
+      "fixture": "millimetre-X",
+      "invalid_local_origin_rejected_without_output": true,
+      "native_schema_validation_passed": true,
+      "native_world_translation_m": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "opening_and_filling_world_shift_pass": true,
+      "source_bytes_unchanged": true,
+      "source_sha256": "370e83184cfb69a9430a021ece1bf069673d0e1b5118eae1a7cbc69bb77eb6f8",
+      "unrelated_product_bounds_unchanged": 3
+    },
+    {
+      "expected_entity_graph_equal": true,
+      "fixture": "millimetre-Y",
+      "invalid_local_origin_rejected_without_output": true,
+      "native_schema_validation_passed": true,
+      "native_world_translation_m": [
+        0.0,
+        0.25,
+        0.0
+      ],
+      "opening_and_filling_world_shift_pass": true,
+      "source_bytes_unchanged": true,
+      "source_sha256": "cc4742e8e65ad36ffe480ad119da09f30fa68ca2b823c68e59bbdf45126b191a",
+      "unrelated_product_bounds_unchanged": 3
+    }
+  ],
+  "scope": "source-only synthetic physical edit, not a model trial or benchmark score"
+}
