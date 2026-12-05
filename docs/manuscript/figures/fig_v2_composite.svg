@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img">
+<title>External V2 mean all-attempt composite score</title>
+<desc>Independent geometry/semantics/topology metric; defined pipeline failures contribute zero</desc>
+<rect x="0.000" y="0.000" width="960.000" height="520.000" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" font-size="23" fill="#263238" text-anchor="start" font-weight="700">External V2 mean all-attempt composite score</text>
+<text x="28" y="60" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Independent geometry/semantics/topology metric; defined pipeline failures contribute zero</text>
+<line x1="225.000" y1="92.000" x2="225.000" y2="460.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="225.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">0%</text>
+<line x1="367.500" y1="92.000" x2="367.500" y2="460.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="367.5" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">25%</text>
+<line x1="510.000" y1="92.000" x2="510.000" y2="460.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="510.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">50%</text>
+<line x1="652.500" y1="92.000" x2="652.500" y2="460.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="652.5" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">75%</text>
+<line x1="795.000" y1="92.000" x2="795.000" y2="460.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="795.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">100%</text>
+<text x="28" y="112" font-size="15" fill="#263238" text-anchor="start" font-weight="700">All tasks</text>
+<text x="115" y="132" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="119.000" width="103.636" height="16.000" fill="#176B87"/>
+<text x="815" y="132" font-size="12" fill="#263238" text-anchor="start" font-weight="400">18.18%  (n=11)</text>
+<text x="115" y="154" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="141.000" width="321.907" height="16.000" fill="#B05A28"/>
+<text x="815" y="154" font-size="12" fill="#263238" text-anchor="start" font-weight="400">56.47%  (n=11)</text>
+<text x="115" y="176" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="163.000" width="27.660" height="16.000" fill="#777B88"/>
+<text x="815" y="176" font-size="12" fill="#263238" text-anchor="start" font-weight="400">4.85%  (n=11)</text>
+<text x="28" y="200" font-size="15" fill="#263238" text-anchor="start" font-weight="700">Create</text>
+<text x="115" y="220" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="207.000" width="0.000" height="16.000" fill="#176B87"/>
+<text x="815" y="220" font-size="12" fill="#263238" text-anchor="start" font-weight="400">0.00%  (n=4)</text>
+<text x="115" y="242" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="229.000" width="135.151" height="16.000" fill="#B05A28"/>
+<text x="815" y="242" font-size="12" fill="#263238" text-anchor="start" font-weight="400">23.71%  (n=4)</text>
+<text x="115" y="264" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="251.000" width="0.000" height="16.000" fill="#777B88"/>
+<text x="815" y="264" font-size="12" fill="#263238" text-anchor="start" font-weight="400">0.00%  (n=4)</text>
+<text x="28" y="288" font-size="15" fill="#263238" text-anchor="start" font-weight="700">Delete</text>
+<text x="115" y="308" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="295.000" width="190.000" height="16.000" fill="#176B87"/>
+<text x="815" y="308" font-size="12" fill="#263238" text-anchor="start" font-weight="400">33.33%  (n=3)</text>
+<text x="115" y="330" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="317.000" width="525.667" height="16.000" fill="#B05A28"/>
+<text x="815" y="330" font-size="12" fill="#263238" text-anchor="start" font-weight="400">92.22%  (n=3)</text>
+<text x="115" y="352" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="339.000" width="0.000" height="16.000" fill="#777B88"/>
+<text x="815" y="352" font-size="12" fill="#263238" text-anchor="start" font-weight="400">0.00%  (n=3)</text>
+<text x="28" y="376" font-size="15" fill="#263238" text-anchor="start" font-weight="700">Update</text>
+<text x="115" y="396" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="383.000" width="142.500" height="16.000" fill="#176B87"/>
+<text x="815" y="396" font-size="12" fill="#263238" text-anchor="start" font-weight="400">25.00%  (n=4)</text>
+<text x="115" y="418" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="405.000" width="355.845" height="16.000" fill="#B05A28"/>
+<text x="815" y="418" font-size="12" fill="#263238" text-anchor="start" font-weight="400">62.43%  (n=4)</text>
+<text x="115" y="440" font-size="12" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="427.000" width="76.066" height="16.000" fill="#777B88"/>
+<text x="815" y="440" font-size="12" fill="#263238" text-anchor="start" font-weight="400">13.34%  (n=4)</text>
+<line x1="28.000" y1="476.000" x2="932.000" y2="476.000" stroke="#ADB5BD" stroke-width="1"/>
+<text x="28" y="498" font-size="11" fill="#263238" text-anchor="start" font-weight="400">Operation groups: create n=4, delete n=3, update n=4 per arm. Descriptive small samples, not inferential comparisons.</text>
+</g></svg>
