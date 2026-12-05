@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img">
+<title>Managed XML token savings relative to Python</title>
+<desc>All-attempt reduction = 1 − managed / Python; same 0–100% scale</desc>
+<rect x="0.000" y="0.000" width="960.000" height="410.000" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" font-size="23" fill="#263238" text-anchor="start" font-weight="700">Managed XML token savings relative to Python</text>
+<text x="28" y="60" font-size="13" fill="#263238" text-anchor="start" font-weight="400">All-attempt reduction = 1 − managed / Python; same 0–100% scale</text>
+<line x1="225.000" y1="92.000" x2="225.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="225.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">0%</text>
+<line x1="355.000" y1="92.000" x2="355.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="355.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">20%</text>
+<line x1="485.000" y1="92.000" x2="485.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="485.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">40%</text>
+<line x1="615.000" y1="92.000" x2="615.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="615.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">60%</text>
+<line x1="745.000" y1="92.000" x2="745.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="745.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">80%</text>
+<line x1="875.000" y1="92.000" x2="875.000" y2="350.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="875.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">100%</text>
+<text x="28" y="113" font-size="15" fill="#263238" text-anchor="start" font-weight="700">Internal</text>
+<text x="128" y="136" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Output</text>
+<rect x="225.000" y="122.000" width="384.811" height="17.000" fill="#176B87"/>
+<text x="618.810806937079" y="136" font-size="13" fill="#263238" text-anchor="start" font-weight="700">59.20%</text>
+<text x="128" y="161" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Total</text>
+<rect x="225.000" y="147.000" width="47.093" height="17.000" fill="#A5AAB0"/>
+<text x="281.0932281924601" y="161" font-size="13" fill="#263238" text-anchor="start" font-weight="700">7.25%</text>
+<text x="28" y="196" font-size="15" fill="#263238" text-anchor="start" font-weight="700">External V1</text>
+<text x="128" y="219" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Output</text>
+<rect x="225.000" y="205.000" width="255.906" height="17.000" fill="#176B87"/>
+<text x="489.90644339279214" y="219" font-size="13" fill="#263238" text-anchor="start" font-weight="700">39.37%</text>
+<text x="128" y="244" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Total</text>
+<rect x="225.000" y="230.000" width="1.463" height="17.000" fill="#A5AAB0"/>
+<text x="235.46340721852195" y="244" font-size="13" fill="#263238" text-anchor="start" font-weight="700">0.225%</text>
+<text x="28" y="279" font-size="15" fill="#263238" text-anchor="start" font-weight="700">External V2</text>
+<text x="128" y="302" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Output</text>
+<rect x="225.000" y="288.000" width="201.756" height="17.000" fill="#176B87"/>
+<text x="435.7559418233416" y="302" font-size="13" fill="#263238" text-anchor="start" font-weight="700">31.04%</text>
+<text x="128" y="327" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Total</text>
+<rect x="225.000" y="313.000" width="1.184" height="17.000" fill="#A5AAB0"/>
+<text x="235.18392177820945" y="327" font-size="13" fill="#263238" text-anchor="start" font-weight="700">0.182%</text>
+<line x1="28.000" y1="366.000" x2="932.000" y2="366.000" stroke="#ADB5BD" stroke-width="1"/>
+<text x="28" y="388" font-size="11" fill="#263238" text-anchor="start" font-weight="400">Reasoning tokens are included in output. External shared input dominates totals; token savings are not invoice savings.</text>
+</g></svg>

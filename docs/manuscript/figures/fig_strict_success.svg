@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="546" viewBox="0 0 960 546" role="img">
+<title>Strict editing success by study</title>
+<desc>Confirmed successes; gray extension = unresolved-outcome identification bound</desc>
+<rect x="0.000" y="0.000" width="960.000" height="546.000" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" font-size="23" fill="#263238" text-anchor="start" font-weight="700">Strict editing success by study</text>
+<text x="28" y="60" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Confirmed successes; gray extension = unresolved-outcome identification bound</text>
+<line x1="225.000" y1="92.000" x2="225.000" y2="476.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="225.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">0%</text>
+<line x1="360.000" y1="92.000" x2="360.000" y2="476.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="360.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">25%</text>
+<line x1="495.000" y1="92.000" x2="495.000" y2="476.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="495.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">50%</text>
+<line x1="630.000" y1="92.000" x2="630.000" y2="476.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="630.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">75%</text>
+<line x1="765.000" y1="92.000" x2="765.000" y2="476.000" stroke="#E0E5E8" stroke-width="1"/>
+<text x="765.0" y="85" font-size="12" fill="#263238" text-anchor="middle" font-weight="400">100%</text>
+<text x="28" y="116" font-size="15" fill="#263238" text-anchor="start" font-weight="700">Internal</text>
+<text x="28" y="144" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="130.000" width="517.500" height="19.000" fill="#176B87"/>
+<text x="790" y="144" font-size="12" fill="#263238" text-anchor="start" font-weight="400">46/48 | 95.8%</text>
+<text x="28" y="172" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="158.000" width="427.500" height="19.000" fill="#B05A28"/>
+<rect x="652.500" y="158.000" width="33.750" height="19.000" fill="#D9DDE0"/>
+<line x1="686.250" y1="156.000" x2="686.250" y2="179.000" stroke="#40474C" stroke-width="2"/>
+<text x="790" y="172" font-size="12" fill="#263238" text-anchor="start" font-weight="400">38/48 | 79.2–85.4%</text>
+<text x="28" y="200" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="186.000" width="326.250" height="19.000" fill="#777B88"/>
+<text x="790" y="200" font-size="12" fill="#263238" text-anchor="start" font-weight="400">29/48 | 60.4%</text>
+<text x="28" y="242" font-size="15" fill="#263238" text-anchor="start" font-weight="700">External V1</text>
+<text x="28" y="270" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="256.000" width="98.182" height="19.000" fill="#176B87"/>
+<text x="790" y="270" font-size="12" fill="#263238" text-anchor="start" font-weight="400">2/11 | 18.2%</text>
+<text x="28" y="298" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="284.000" width="49.091" height="19.000" fill="#B05A28"/>
+<rect x="274.091" y="284.000" width="196.364" height="19.000" fill="#D9DDE0"/>
+<line x1="470.455" y1="282.000" x2="470.455" y2="305.000" stroke="#40474C" stroke-width="2"/>
+<text x="790" y="298" font-size="12" fill="#263238" text-anchor="start" font-weight="400">1/11 | 9.1–45.5%</text>
+<text x="28" y="326" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="312.000" width="0.000" height="19.000" fill="#777B88"/>
+<text x="790" y="326" font-size="12" fill="#263238" text-anchor="start" font-weight="400">0/11 | 0.0%</text>
+<text x="28" y="368" font-size="15" fill="#263238" text-anchor="start" font-weight="700">External V2</text>
+<text x="28" y="396" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Managed XML</text>
+<rect x="225.000" y="382.000" width="98.182" height="19.000" fill="#176B87"/>
+<text x="790" y="396" font-size="12" fill="#263238" text-anchor="start" font-weight="400">2/11 | 18.2%</text>
+<text x="28" y="424" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Python</text>
+<rect x="225.000" y="410.000" width="98.182" height="19.000" fill="#B05A28"/>
+<text x="790" y="424" font-size="12" fill="#263238" text-anchor="start" font-weight="400">2/11 | 18.2%</text>
+<text x="28" y="452" font-size="13" fill="#263238" text-anchor="start" font-weight="400">Full XML</text>
+<rect x="225.000" y="438.000" width="0.000" height="19.000" fill="#777B88"/>
+<text x="790" y="452" font-size="12" fill="#263238" text-anchor="start" font-weight="400">0/11 | 0.0%</text>
+<line x1="28.000" y1="502.000" x2="932.000" y2="502.000" stroke="#ADB5BD" stroke-width="1"/>
+<text x="28" y="524" font-size="11" fill="#263238" text-anchor="start" font-weight="400">Internal: 12 repeated tasks, 48 slots/arm. V1/V2: same 11 tasks, independent scorer. No pooled comparison.</text>
+</g></svg>
